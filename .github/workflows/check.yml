@@ -1,11 +1,11 @@
-name: Denetim
+name: Check
 
 on:
   pull_request:
     paths: ["data/**", "scripts/**"]
 
 jobs:
-  sema:
+  schema:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4

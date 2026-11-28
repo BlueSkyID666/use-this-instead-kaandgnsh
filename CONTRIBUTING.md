@@ -1,38 +1,44 @@
-# Katkı rehberi
+# Contributing
 
-Liste tek bir kaynaktan üretilir: `data/software_alternatives.json`. README ve site (`docs/`) elle düzenlenmez.
+<p align="right"><b>English</b> · <a href="CONTRIBUTING.tr.md">Türkçe</a></p>
 
-## Girdi ekleme
+The list is generated from a single source: `data/software_alternatives.json`. Do not edit `README.md`, `README.tr.md` or `docs/index.html` by hand.
 
-İlgili kategorinin `items` dizisine ekle:
+## Adding an entry
+
+Add it to the `items` array of the matching category:
 
 ```json
 {
-  "for": "Ücretli yazılım adı, varsa ikincisi",
-  "use": "Alternatifin adı",
-  "repo": "sahip/repo",
-  "desc": "Bir cümlelik Türkçe açıklama: ne işe yarar, neden iyi.",
+  "for": "Paid product, optionally a second one",
+  "use": "Alternative name",
+  "repo": "owner/repo",
+  "desc": "One English sentence: what it does and why it is good.",
+  "desc_tr": "Aynı cümlenin Türkçesi.",
   "tags": ["self-host", "web"]
 }
 ```
 
-- `repo`: GitHub `sahip/repo`. Proje GitHub'da değilse `repo` yerine `url` ver (GitLab, Codeberg, KDE Invent…).
-- `tags`: `self-host`, `web`, `masaüstü`, `mobil`, `cli` değerlerinden uygun olanlar.
-- Yıldız, lisans ve güncellik bilgisini yazma; betik GitHub API'den çeker.
+- `repo`: GitHub `owner/repo`. If the project is not on GitHub, use `url` instead (GitLab, Codeberg, KDE Invent…).
+- `tags`: any of `self-host`, `web`, `desktop`, `mobile`, `cli`.
+- `re: true`: the project was built by reverse engineering a paid product's protocol, file format, driver or engine.
+- `for_tr` / `use_tr`: only when the Turkish text differs from the English one.
+- Do not write stars, license or activity; the script pulls them from the GitHub API.
 
-## Kabul ölçütleri
+## Acceptance rules
 
-- Açık kaynak ya da kaynağı açık ve ücretsiz kullanılabilir olmalı.
-- Arşivlenmiş projeler eklenmez. 2 yıldır kod gelmeyen projeler listede "durgun" diye işaretlenir.
-- Ücretli yazılımın kendi SDK'sı, CLI'si ya da istemci kütüphanesi alternatif sayılmaz.
-- Aynı kategoride aynı proje iki kez yer almaz.
+- Open source, or source-available and free to use.
+- No archived projects. Projects without code for 2 years are flagged as stale.
+- A paid product's own SDK, CLI or client library is not an alternative.
+- Reverse-engineered projects must be interoperability or clean-room work. No cracks, keygens or DRM removal tools.
+- No duplicate project within a category.
 
-## Denetleme
+## Checking
 
 ```sh
-python3 scripts/build.py --check                        # şema denetimi
-GITHUB_TOKEN=$(gh auth token) python3 scripts/build.py --verify   # repo doğrulama + üretim
-python3 -m http.server -d docs                          # siteyi yerelde aç
+python3 scripts/build.py --check                                  # schema check
+GITHUB_TOKEN=$(gh auth token) python3 scripts/build.py --verify   # verify repos + regenerate
+python3 -m http.server -d docs                                    # preview the site locally
 ```
 
-`--verify` bulunamayan repoları `BULUNAMADI`, taşınanları `TAŞINDI` diye yazar; taşınan adresler kaynağa kendiliğinden işlenir.
+`--verify` prints `NOT FOUND`, `MOVED` and `ARCHIVED` lines; moved repos are written back to the source automatically.

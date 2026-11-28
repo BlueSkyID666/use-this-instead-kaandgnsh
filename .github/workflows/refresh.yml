@@ -1,8 +1,8 @@
-name: Listeyi tazele
+name: Refresh list
 
 on:
   schedule:
-    - cron: "17 4 * * 1"   # her pazartesi 04:17 UTC
+    - cron: "17 4 * * 1"   # every Monday 04:17 UTC
   workflow_dispatch:
   push:
     branches: [main]
@@ -12,20 +12,20 @@ permissions:
   contents: write
 
 jobs:
-  tazele:
+  refresh:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: GitHub verisini doğrula ve README'yi üret
+      - name: Verify GitHub data and regenerate
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/build.py --verify
-      - name: Değişiklik varsa işle
+      - name: Commit changes
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A README.md docs/index.html data/
-          git diff --cached --quiet || { git commit -m "chore: yıldız ve lisans bilgisini tazele"; git push; }
+          git add -A README.md README.tr.md docs/index.html data/
+          git diff --cached --quiet || { git commit -m "chore: refresh stars and license data"; git push; }
