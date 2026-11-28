@@ -2,7 +2,7 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=is)
 
-304 entries, sorted by GitHub stars.
+333 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -13,6 +13,7 @@
 | [**ERPNext**](https://github.com/frappe/erpnext) ★ | Complete ERP: manufacturing, accounting, projects. | SAP Business One | 41.7k | GPL-3.0 | `SH` `W` |
 | [**Actual Budget**](https://github.com/actualbudget/actual) ★ | Local-first envelope budgeting. | YNAB, Mint | 30.5k | MIT | `SH` `W` |
 | [**Firefly III**](https://github.com/firefly-iii/firefly-iii) ★ | Personal finance manager. | Mint, Monarch | 25.4k | AGPL-3.0 | `SH` `W` |
+| [**Krayin**](https://github.com/krayin/laravel-crm) | CRM solution for SMEs and Enterprises for complete customer lifecycle management. | — | 24.2k | MIT | `SH` |
 | [**Sure**](https://github.com/we-promise/sure) | Personal finance application for everyone (fork of Maybe). | — | 18.2k | AGPL-3.0 | `SH` |
 | [**Snipe-IT**](https://github.com/grokability/snipe-it) ★ | IT asset and inventory management. | Snipe-IT SaaS, Asset Panda | 15.3k | AGPL-3.0 | `SH` `W` |
 | [**Mealie**](https://github.com/mealie-recipes/mealie) ★ | Recipe manager and meal planner. | Grocy Pro, Mealime | 14k | AGPL-3.0 | `SH` `W` |
@@ -28,28 +29,38 @@
 | [**Inventree**](https://github.com/inventree/InvenTree) | Inventory management system which provides intuitive parts management and stock control. | — | 7.9k | MIT | `SH` |
 | [**Dolibarr**](https://github.com/Dolibarr/dolibarr) ★ | ERP/CRM for small businesses and freelancers. | SAP (small business) | 7.9k | GPL-3.0 | `SH` `W` |
 | [**OctoBot**](https://github.com/Drakkar-Software/OctoBot) | Cryptocurrency trading bot. | — | 7k | GPL-3.0 | `SH` |
+| [**aptos**](https://github.com/aptos-labs/aptos-core) | Layer 1 blockchain built to support fair access to decentralized assets for all | — | 6.4k | Other | `CLI` |
 | [**ezbookkeeping**](https://github.com/mayswind/ezbookkeeping) | Lightweight personal bookkeeping app hosted by yourself. | — | 6.2k | MIT | `SH` |
+| [**ledger**](https://github.com/ledger/ledger) | Command-line, double-entry accounting tool | — | 6.1k | Other | `CLI` |
 | [**SuiteCRM**](https://github.com/SuiteCRM/SuiteCRM) ★ | Enterprise-grade CRM. | Salesforce, Microsoft Dynamics | 5.9k | AGPL-3.0 | `SH` `W` |
 | [**Kill Bill**](https://github.com/killbill/killbill) | Subscription billing & payments platform. Have access to real-time analytics and financial reports. | — | 5.9k | Apache-2.0 | `SH` |
+| [**hledger**](https://github.com/hledgerorg/hledger) | Easy plain text accounting with command-line, terminal and web UIs | — | 4.8k | GPL-3.0 | `CLI` |
 | [**GnuCash**](https://github.com/Gnucash/gnucash) ★ | Double-entry accounting for personal and small business use. | QuickBooks Desktop | 4.4k | Other | `D` |
 | [**Bigcapital**](https://github.com/bigcapitalhq/bigcapital) | Financial accounting and inventory management software for small to medium businesses. | — | 4.3k | AGPL-3.0 | `SH` |
 | [**Portfolio Performance**](https://github.com/portfolio-performance/portfolio) | Track the performance of an investment portfolio | — | 4.2k | EPL-1.0 | `D` |
+| [**ord**](https://github.com/ordinals/ord) | Index, block explorer, and command-line wallet | — | 4k | CC0-1.0 | `CLI` |
 | [**KitchenOwl**](https://github.com/TomBursch/kitchenowl) | KitchenOwl helps you organize your grocery life. | — | 3.9k | AGPL-3.0 | `Mob` |
 | [**EspoCRM**](https://github.com/espocrm/espocrm) ★ | Flexible CRM for sales, customers and campaigns. | Salesforce | 3.7k | AGPL-3.0 | `SH` `W` |
+| [**lighthouse**](https://github.com/sigp/lighthouse) | Rust Ethereum 2.0 Client | — | 3.5k | Apache-2.0 | `CLI` |
 | [**InvoicePlane**](https://github.com/InvoicePlane/InvoicePlane) | Manage quotes, invoices, payments and customers for your small business. | — | 3.3k | Other | `SH` |
 | [**Spliit**](https://github.com/spliit-app/spliit) ★ | Split group expenses. | Splitwise | 3.1k | MIT | `SH` `W` |
 | [**Spoolman**](https://github.com/Donkie/Spoolman) | Keep track of your inventory of 3D-printer filament spools. | — | 3.1k | MIT | `SH` |
+| [**bagels**](https://github.com/EnhancedJax/Bagels) | Powerful expense tracker that lives in your terminal | — | 2.9k | GPL-3.0 | `CLI` |
 | [**CNCjs**](https://github.com/cncjs/cncjs) | Web interface for CNC milling controllers running Grbl, Smoothieware, or TinyG. | — | 2.7k | MIT | `SH` |
 | [**Fava**](https://github.com/beancount/fava) | Web frontend of Beancount, a text based double-entry accounting system. | — | 2.6k | MIT | `SH` |
 | [**LinuxCNC**](https://github.com/LinuxCNC/linuxcnc) | Linux based CNC machine controller. It can drive milling machines, lathes, 3D printers, laser cutters, plasma cutters, robot arms, hexapods, and more. | — | 2.6k | GPL-2.0 | `SH` |
+| [**OneKey**](https://github.com/OneKeyHQ/app-monorepo) | All-in-one crypto wallet. | — | 2.5k | Other | `D` |
 | [**Monero GUI**](https://github.com/monero-project/monero-gui) | Monero: the secure, private, untraceable cryptocurrency | — | 2.4k | Other | `D` |
 | [**Manyfold**](https://github.com/manyfold3d/manyfold) | Digital asset manager for 3d print files; STL, OBJ, 3MF and more. | — | 2.3k | AGPL-3.0 | `SH` |
 | [**Mainsail**](https://github.com/mainsail-crew/mainsail) | Modern and responsive user interface for the Klipper 3D printer firmware. Control and monitor your printer from everywhere, from any device. | — | 2.3k | GPL-3.0 | `SH` |
+| [**invoice**](https://github.com/maaslalani/invoice) | Command-line invoice generator | — | 2.2k | MIT | `CLI` |
 | [**InvoiceShelf**](https://github.com/InvoiceShelf/InvoiceShelf) | Track expenses, payments & create professional invoices & estimates (fork of Crater). | — | 2.1k | AGPL-3.0 | `SH` |
+| [**solana**](https://github.com/anza-xyz/agave) | Web-Scale Blockchain for decentralized apps and marketplaces | — | 2k | Apache-2.0 | `CLI` |
 | [**Part-DB**](https://github.com/Part-DB/Part-DB-server) | Inventory management system for your electronic components. | — | 1.9k | AGPL-3.0 | `SH` |
 | [**Fluidd**](https://github.com/fluidd-core/fluidd) | Lightweight & responsive user interface for Klipper, the 3D printer firmware. | — | 1.9k | GPL-3.0 | `SH` |
 | [**FOSSBilling**](https://github.com/FOSSBilling/FOSSBilling) | Hosting and billing automation. Integrates with WHM, CWP, cPanel and HestiaCP. Full API and easily extensible. | — | 1.8k | Apache-2.0 | `SH` |
 | [**Catima — Loyalty Card Wallet**](https://github.com/CatimaLoyalty/Android) | For your barcodes, memberships, loyalty programs, coupons and tickets. | — | 1.8k | GPL-3.0 | `Mob` |
+| [**ioctl**](https://github.com/iotexproject/iotex-core) | Command-line interface for interacting with the IoTeX blockchain | — | 1.6k | Apache-2.0 | `CLI` |
 | [**CookCLI**](https://github.com/cooklang/CookCLI) | Command-line tool for automating meal planning and shopping with Cooklang recipes, scriptable for UNIX workflows, includes web server. | — | 1.5k | MIT | `CLI` `SH` |
 | [**Sossoldi**](https://github.com/RIP-Comm/sossoldi) | Sossoldi is a wealth management and tracking app | — | 1.4k | MIT | `Mob` |
 | [**IHateMoney**](https://github.com/spiral-project/ihatemoney) | Manage your shared expenses, easily. | — | 1.4k | Other | `SH` |
@@ -57,6 +68,7 @@
 | [**Unstoppable Crypto Wallet**](https://github.com/horizontalsystems/unstoppable-wallet-android) | Bitcoin, Ethereum, DeFi | — | 1.3k | MIT | `Mob` |
 | [**Grocy: Self-hosted Grocery Management**](https://github.com/patzly/grocy-android) | ERP beyond your fridge, now on your phone – An awesome companion app for grocy | — | 1.2k | GPL-3.0 | `Mob` |
 | [**My Expenses**](https://github.com/mtotschnig/MyExpenses) | Easy to use personal finance manager: rich functionality and Open Source | — | 1.2k | GPL-3.0 | `Mob` |
+| [**lan-orangutan**](https://github.com/291-Group/LAN-Orangutan) | Self-hosted network scanner and device inventory with a web dashboard | — | 1.2k | MIT | `CLI` |
 | [**OrangeHRM**](https://github.com/orangehrm/orangehrm) ★ | Human resources management. | BambooHR | 1.2k | GPL-3.0 | `SH` `W` |
 | [**Bar Assistant**](https://github.com/karlomikus/bar-assistant) | Manage your home bar while adding your ingredients, searching for cocktails and creating custom cocktail recipes. | — | 1.1k | MIT | `SH` |
 | [**RecipeSage**](https://github.com/julianpoy/recipesage) | Recipe keeper, meal plan organizer, and shopping list manager that can import recipes directly from any URL. | — | 1k | Other | `SH` |
@@ -68,19 +80,24 @@
 | [**Buckwheat: Budget manager**](https://github.com/danilkinkin/buckwheat) | App that helps you spend money wisely | — | 847 | GPL-3.0 | `Mob` |
 | [**GreenStash: Track Your Savings**](https://github.com/Pool-Of-Tears/GreenStash) | Plan, manage, and achieve your savings goals easily | — | 793 | MIT | `Mob` |
 | [**OpenCATS**](https://github.com/opencats/OpenCATS) ★ | Recruiting and applicant tracking system. | Greenhouse, Lever | 789 | Other | `SH` `W` |
+| [**Kitshn (for Tandoor)**](https://github.com/kitshn-app/kitshn) | An unofficial client for the self-hosted Tandoor recipe management software. | — | 762 | GPL-3.0 | `Mob` |
 | [**Waterfly III**](https://github.com/dreautall/waterfly-iii) | Unofficial App for Firefly III, an open source personal finance manager. | — | 742 | MIT | `Mob` |
 | [**Money Manager Ex**](https://github.com/moneymanagerex/android-money-manager-ex) | Manage your finances on-the-go, encrypted for security, sync via your storage | — | 727 | GPL-3.0 | `Mob` |
+| [**dateutils**](https://github.com/hroptatyr/dateutils) | Tools to manipulate dates with a focus on financial data | — | 665 | Other | `CLI` |
 | [**SHKeeper**](https://github.com/vsys-host/shkeeper.io) | Cryptocurrency payment processor with the unique combination of gateway and merchant allowing you to accept payments in multiple cryptocurrencies without fees and intermediaries. | — | 654 | GPL-3.0 | `SH` |
 | [**MoneyWallet**](https://github.com/AndreAle94/moneywallet) | Expense Manager | — | 638 | GPL-3.0 | `Mob` |
 | [**REI3**](https://github.com/r3-team/r3) | Manage tasks, time, assets and much more within your business. | — | 587 | Other | `SH` |
 | [**Ocular**](https://github.com/simonwep/ocular) | Simplistic and straightforward budgeting app to track your budget across months and years. | — | 584 | MIT | `SH` |
 | [**Today Stocks**](https://github.com/premnirmal/StockTicker) | Stock market ticker widget | — | 583 | GPL-3.0 | `Mob` |
+| [**LedgerSMB**](https://github.com/ledgersmb/LedgerSMB) | Integrated accounting and ERP system for small and midsize businesses, with double entry accounting, budgeting, invoicing, quotations, projects, orders and inventory management, shipping and more. | — | 579 | Other | `SH` |
 | [**VoucherVault**](https://github.com/l4rm4nd/VoucherVault) | Store and manage vouchers, coupons, loyalty and gift cards digitally. Supports expiry notifications, transaction histories, file uploads and OIDC SSO. | — | 516 | GPL-3.0 | `SH` |
 | [**Oinkoin**](https://github.com/emavgl/oinkoin) | Oinkoin Money Manager makes managing personal finances easy and secure. | — | 490 | GPL-3.0 | `Mob` |
+| [**floresta**](https://github.com/getfloresta/Floresta) | Lightweight and embeddable Bitcoin client, built for sovereignty | — | 457 | Other | `CLI` |
 | [**Gem Wallet: Bitcoin, USDT, BNB**](https://github.com/gemwalletcom/wallet) | Secure crypto wallet for 100+ blockchains: Bitcoin, USDT, ETH, Solana, and more. | — | 422 | GPL-3.0 | `Mob` |
 | [**Recipya**](https://github.com/reaper47/recipya) | Clean, simple and powerful recipe manager your whole family will enjoy. | — | 413 | GPL-3.0 | `SH` |
 | [**Recurring Expense Tracker**](https://github.com/DennisBauer/RecurringExpenseTracker) | Keep track of your monthly spending | — | 408 | GPL-3.0 | `Mob` |
 | [**Electron Cash**](https://github.com/Electron-Cash/Electron-Cash) | Lightweight Bitcoin Cash Client | — | 392 | MIT | `D` |
+| [**budget-tracker**](https://github.com/Feromond/budget-tracker-tui) | Feature rich TUI budget tracker app | — | 390 | GPL-3.0 | `CLI` |
 | [**Family Accounting Tool**](https://github.com/nymanjens/facto) | Web-based finance management tool for partners with partially shared expenses. | — | 382 | Other | `SH` |
 | [**Foodsoft**](https://github.com/foodcoops/foodsoft) | Manage a non-profit food coop (product catalog, ordering, accounting, job scheduling). | — | 361 | Other | `SH` |
 | [**Currencies: Exchange Rate Calculator**](https://github.com/sal0max/currencies) | An exchange rates currency converter for Android | — | 355 | GPL-3.0 | `Mob` |
@@ -95,7 +112,9 @@
 | [**CoinTrend: Private Crypto Tracker**](https://github.com/CoinTrend/CoinTrend) | Lightweight, fast and private cryptocurrencies monitor | — | 274 | GPL-3.0 | `Mob` |
 | [**Blockstream**](https://github.com/blockstream/green_qt) | A simple and secure Bitcoin and Liquid Network wallet | — | 267 | GPL-3.0 | `D` |
 | [**Wallet**](https://github.com/sidhant947/wallet) | Offline card vault with AES-256-GCM encryption. Zero internet, total privacy. | — | 214 | AGPL-3.0 | `Mob` |
+| [**grin-wallet**](https://github.com/mimblewimble/grin-wallet) | Official wallet for the cryptocurrency Grin | — | 196 | Apache-2.0 | `CLI` |
 | [**Fridgey**](https://github.com/NielsLee/FoodRecords) | A Fridgey to help recording your food! | — | 186 | Apache-2.0 | `Mob` |
+| [**mercury-cli**](https://github.com/MercuryTechnologies/mercury-cli) | CLI interface for Mercury banking | — | 184 | Apache-2.0 | `CLI` |
 | [**ABCore**](https://github.com/greenaddress/abcore) | Bitcoin Core wrapper | — | 174 | MIT | `Mob` |
 | [**Broccoli: The Green Recipe App**](https://github.com/flauschtrud/broccoli) | Recipe manager, cooking assistant, seasonal calendar: the eco-friendly cookbook. | — | 167 | GPL-3.0 | `Mob` |
 | [**Grisbi**](https://github.com/grisbi/grisbi) | Personal finances manager | — | 163 | GPL-2.0 | `D` |
@@ -123,6 +142,7 @@
 | [**Pro Expense - Daily Finance Tracker**](https://github.com/arduia/ProExpense) | A simple free finance note to safely record daily expense without any Ads. | — | 104 | GPL-3.0 | `Mob` |
 | [**Currency**](https://github.com/billthefarmer/currency) | Currency conversion | — | 94 | GPL-3.0 | `Mob` |
 | [**Galette**](https://github.com/galette/galette) | Membership management web application aimed towards non profit organizations. | — | 90 | GPL-3.0 | `SH` |
+| [**GLPI Agent**](https://github.com/glpi-project/android-inventory-agent) | GLPI Android Inventory Agent | — | 85 | GPL-3.0 | `Mob` |
 | [**ACP Admin**](https://github.com/csa-admin-org/csa-admin) | CSA administration. Manage members, subscriptions, deliveries, drop-off locations, member participation, invoices and emails (documentation in French). | — | 82 | Other | `SH` |
 | [**Open QuarterMaster**](https://github.com/Epic-Breakfast-Productions/OpenQuarterMaster) | Powerful inventory management system, designed to be flexible and scalable. | — | 80 | GPL-3.0 | `SH` |
 | [**GEstimator**](https://github.com/manuvarkey/GEstimator) | Cost estimates with rate analysis for civil and electrical works | — | 76 | GPL-3.0 | `D` |
@@ -130,9 +150,13 @@
 | [**XPENC**](https://github.com/PATILYASHH/XPENC) | Offline expense tracker — accounts, budgets, dues and insights, all on-device | — | 75 | MIT | `Mob` |
 | [**OpenCook**](https://github.com/oliexdev/openCook) | Recipe manager to scan cookbook photos, plan your week and share the list | — | 74 | GPL-3.0 | `Mob` |
 | [**MarketMonk: Stock Tracker**](https://github.com/brandonp2412/MarketMonk) | Track stocks, build a portfolio, and view performance charts. | — | 71 | MIT | `Mob` |
+| [**DoliDroid**](https://github.com/DoliCloud/dolidroid) | Front-end application to use any Dolibarr ERP CRM instances | — | 70 | GPL-3.0 | `Mob` |
 | [**Fork Recipes**](https://github.com/mikebgrep/fork.recipes) | Manage your food recipes with simplicity. | — | 70 | BSD-3-Clause | `SH` |
+| [**firefly**](https://github.com/hyperledger-firefly/cli) | Create and manage the Hyperledger FireFly stack for blockchain interaction | — | 66 | Apache-2.0 | `CLI` |
 | [**teikei**](https://github.com/teikei/teikei) | Web application that maps out community-supported agriculture based on crowdsourced data. | — | 66 | AGPL-3.0 | `SH` |
+| [**cobo-cli**](https://github.com/CoboGlobal/cobo-cli) | Build, test, and manage your integration with Cobo Wallet-as-a-Service | — | 64 | MIT | `CLI` |
 | [**ManageMeals**](https://github.com/managemeals/manage-meals-web) | Manage recipes, import recipes by URL and organize them without any ads or unnecessary text. | — | 64 | GPL-3.0 | `SH` |
+| [**Tournant**](https://github.com/zimbelstern/Tournant) | Recipe manager and cookbook for your cooking and baking recipes | — | 63 | Other | `Mob` |
 | [**TripleCamel**](https://github.com/ebaschiera/TripleCamel) | Check price history of Amazon products | — | 61 | GPL-3.0 | `Mob` |
 | [**Expensave**](https://github.com/algirdasc/expensave) | Expense tracker for personal and family budget management. Track spending on a shared calendar, import bank statements and monitor finances with reports. | — | 60 | GPL-3.0 | `SH` |
 | [**Cardabase**](https://github.com/GeorgeYT9769/cardabase-app) | Lightweight digital wallet to securely scan, store, and manage loyalty cards off | — | 59 | MIT | `Mob` |
@@ -173,6 +197,7 @@
 | [**Money Tracker**](https://github.com/xorum-io/open_money_tracker) | Track your money easily and fully free | — | 27 | MIT | `Mob` |
 | [**Watermarking**](https://github.com/free-watermark/mobile-app) | Easy watermarking tool for your sensitive images | — | 27 | MIT | `Mob` |
 | [**Cone**](https://github.com/bradyt/cone) | Data entry tool for the plain text accounting ledger format | — | 26 | — | `Mob` |
+| [**EFatura**](https://github.com/keyiflerolsun/eFatura) | E-Invoice Usage Inquiry from Tax or TR Identity Number | — | 26 | — | `D` |
 | [**Bold Bitcoin Wallet**](https://github.com/BoldBitcoinWallet/BoldWallet) | Seedless, secure Bitcoin wallet using Threshold Signatures. | — | 24 | Apache-2.0 | `Mob` |
 | [**Goldcoin**](https://github.com/goldcoin/goldcoin) | Discover the Gold Standard of Digital Currency | — | 24 | MIT | `D` |
 | [**My Price Log**](https://github.com/ZornsLemma/my-price-log) | Track and compare prices at local shops, offline | — | 24 | MIT | `Mob` |
@@ -209,6 +234,7 @@
 | [**OpenOdo**](https://github.com/cyberengma/openodo) | Private offline vehicle logs, reminders, fuel and expense history | — | 11 | GPL-3.0 | `Mob` |
 | [**STARGW FX**](https://github.com/StarGW-net/stargw-fx) | A simple Foreign Exchange Rate Currency app. Free rates and no adverts. | — | 11 | Apache-2.0 | `Mob` |
 | [**Twili Recipes**](https://github.com/kandrelczyk/twili-recipes) | Recipe manager and cooking assistant app with ChatGPT and Next Cloud integration | — | 11 | Other | `Mob` |
+| [**Amethyst Miner**](https://github.com/C-Yassin/AmethystMiner) | Mine the Monero cryptocurrency | — | 10 | MIT | `D` |
 | [**Monly**](https://github.com/asafonov/monly.apk) | Monly is an awesome budget planner | — | 10 | MIT | `Mob` |
 | [**Nexus Command Center**](https://github.com/Limecore-Studio/nexus-command-center) | One Life Score for finance, fitness, study, work and habits | — | 10 | MIT | `Mob` |
 | [**CellarBoss**](https://github.com/CellarBoss/cellarboss) | Wine inventory management system. | — | 9 | GPL-3.0 | `SH` |
@@ -216,6 +242,7 @@
 | [**KMySync**](https://github.com/PerFermat/KMySync) | Mobile companion for KMyMoney — record cash expenses on the go | — | 9 | GPL-3.0 | `Mob` |
 | [**Simple Money Tracker**](https://github.com/xvzan/SimpleMoneyTracker) | Yet another personal accounting app | — | 9 | MIT | `Mob` |
 | [**UPI Expense Tracker**](https://github.com/xxwarwolfxx/UPI-Expense-Tracker) | Offline UPI expense tracker: auto-captures payments, no cloud or tracking | — | 9 | GPL-3.0 | `Mob` |
+| [**Recipe Scribe**](https://github.com/cerebralnomad/Recipe-Scribe) | A program for writing recipes | — | 8 | GPL-3.0 | `D` |
 | [**Shopt**](https://github.com/domob1812/shopt2) | A simple shopping list app with shop grouping and item ordering. | — | 8 | GPL-3.0 | `Mob` |
 | [**Simple Random Stock**](https://github.com/WillWcchan/Simple-Random-Stock) | Randomly select a stock from one of the three US indexes | — | 8 | MIT | `Mob` |
 | [**Suivi compteurs: meter tracker**](https://github.com/doolieSoft/suivi_compteurs_project) | Read your meters and forecast your consumption, weather-adjusted. | — | 8 | GPL-3.0 | `Mob` |
@@ -269,6 +296,7 @@
 | [**BitAC - Bitcoin Address Checker**](https://gitlab.com/ademar111190/BitAC) | An easy and quick way to check the balance of bitcoin addresses. | — | — | — | `Mob` |
 | [**Bitcoin Wallet**](https://gitlab.com/bitcoin-wallet/bitcoin-wallet) | Your own Bitcoins, in your own pocket! | — | — | — | `Mob` |
 | [**Boxorg**](https://codeberg.org/anderslum/boxorg) | Declutter meditatively — photograph, frame, pack, find it again. | — | — | — | `Mob` |
+| [**Calculator**](https://gitlab.gnome.org/GNOME/gnome-calculator) | Perform arithmetic, scientific or financial calculations | — | — | — | `D` |
 | [**Candle**](https://gitlab.com/cosmosapps/candle) | Real-time stock market watcher. | — | — | — | `Mob` |
 | [**Cannery**](https://gitlab.com/shibaobun/cannery) | Firearm and ammunition tracker app. | — | — | — | `SH` |
 | [**Cheese BTC Widget**](https://github.com/AbelLykens/org.cheeserobot.btcwidget) | Tiny home-screen widget showing the latest Bitcoin price in USD or EUR. | — | 0 | MIT | `Mob` |
@@ -283,6 +311,7 @@
 | [**Het Saldo**](https://gitlab.com/meyskens/het-saldo) | A cross-platform De Lijn "smart"ticket saldo checking application. | — | — | — | `Mob` |
 | [**Huallet**](https://github.com/ChihuahuaChain/huallet) | Self-custodial wallet for Chihuahua Chain and the Cosmos ecosystem | — | 0 | Apache-2.0 | `Mob` |
 | [**Inventaire**](https://codeberg.org/inventaire/inventaire) | Collaborative resources mapper project, while yet only focused on exploring books mapping with wikidata and ISBNs. | — | — | — | `SH` |
+| [**Karoto Shopping List**](https://codeberg.org/DrRac27/karoto) | A shopping list app for Linux mobile | — | — | — | `D` |
 | [**Ladefuchs**](https://codeberg.org/Ladefuchs/ladefuchs-react-native) | Shows the cheapest charging card - with only one swipe at the charging point. | — | — | — | `Mob` |
 | [**LaundryNotes**](https://codeberg.org/minardil/laundrynotes) | Store washing information and symbols for all fabrics, making laundry easier! | — | — | — | `Mob` |
 | [**LibreHealth Cost Of Care Explorer**](https://gitlab.com/librehealth/toolkit/cost-of-care/lh-toolkit-cost-of-care-app) | Compare costs of medical procedures of US Hospitals | — | — | — | `Mob` |

@@ -6,7 +6,7 @@
 
 **Free and open-source alternatives to paid software.**
 
-12,779 open-source apps · 593 hand-picked alternatives · 41 categories · 62 reverse-engineered · 41.9M GitHub stars
+12,779 open-source apps · 593 hand-picked alternatives · 44 categories · 62 reverse-engineered · 41.9M GitHub stars
 
 [**Open the searchable site →**](https://kaandgnsh.github.io/use-this-instead/)
 
@@ -26,47 +26,50 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 
 | Category | Hand-picked | All entries |
 |---|--:|--:|
-| Command-line tools | — | [4,511](catalog/cli.md) |
-| Games | — | [861](catalog/games.md) |
-| Media servers, photos & books | [14](#media-servers-photos--books) | [791](catalog/medya.md) |
-| Utilities | — | [585](catalog/utility.md) |
-| Science, engineering & education | [30](#science-engineering--education) | [430](catalog/bilim.md) |
-| Code editors & developer tools | [28](#code-editors--developer-tools) | [420](catalog/editor.md) |
-| VPN, networking & remote access | [21](#vpn-networking--remote-access) | [412](catalog/ag.md) |
-| System tools & virtualization | [27](#system-tools--virtualization) | [380](catalog/sistem.md) |
-| Mobile system & customization | — | [370](catalog/phone.md) |
-| CRM, ERP, finance & HR | [19](#crm-erp-finance--hr) | [304](catalog/is.md) |
-| Notes & knowledge management | [18](#notes--knowledge-management) | [294](catalog/notlar.md) |
-| Security & privacy | [18](#security--privacy) | [254](catalog/guvenlik.md) |
-| Home automation & self-hosting | [15](#home-automation--self-hosting) | [251](catalog/ev.md) |
-| Maps, travel & weather | — | [245](catalog/maps.md) |
-| Office suites & PDF | [17](#office-suites--pdf) | [243](catalog/ofis.md) |
-| Health & fitness | — | [242](catalog/health.md) |
-| Team chat & messaging | [16](#team-chat--messaging) | [227](catalog/iletisim.md) |
-| Graphics & photo | [12](#graphics--photo) | [201](catalog/grafik.md) |
-| Browsers & internet | — | [193](catalog/internet.md) |
-| Audio & music | [15](#audio--music) | [186](catalog/ses.md) |
-| Email, calendar & newsletters | [13](#email-calendar--newsletters) | [180](catalog/eposta.md) |
-| Project management & tasks | [18](#project-management--tasks) | [170](catalog/proje.md) |
-| Cloud storage & file sharing | [13](#cloud-storage--file-sharing) | [169](catalog/bulut.md) |
-| Game development & gaming tools | [31](#game-development--gaming-tools) | [157](catalog/oyun.md) |
-| Social media & community | [15](#social-media--community) | [113](catalog/sosyal.md) |
-| Passwords & identity | [14](#passwords--identity) | [90](catalog/parola.md) |
-| Websites, CMS & e-commerce | [19](#websites-cms--e-commerce) | [64](catalog/cms.md) |
-| Monitoring, logging & analytics | [23](#monitoring-logging--analytics) | [60](catalog/izleme.md) |
-| AI & machine learning | [29](#ai--machine-learning) | [60](catalog/ai.md) |
-| No-code, forms & automation | [17](#no-code-forms--automation) | [55](catalog/nocode.md) |
-| Backend, databases & hosting | [34](#backend-databases--hosting) | [53](catalog/backend.md) |
-| Translation & localization | [5](#translation--localization) | [33](catalog/yerel.md) |
-| Video editing & effects | [13](#video-editing--effects) | [31](catalog/video.md) |
-| Video conferencing & webinars | [7](#video-conferencing--webinars) | [29](catalog/konferans.md) |
-| Git hosting & CI/CD | [14](#git-hosting--cicd) | [29](catalog/git-ci.md) |
+| Terminal & shell utilities | — | [1,954](catalog/cli.md) |
+| Games | — | [904](catalog/games.md) |
+| System tools & virtualization | [24](#system-tools--virtualization) | [557](catalog/sistem.md) |
+| Mobile system & customization | — | [505](catalog/phone.md) |
+| VPN, networking & remote access | [21](#vpn-networking--remote-access) | [502](catalog/ag.md) |
+| Science, engineering & education | [30](#science-engineering--education) | [493](catalog/bilim.md) |
+| Code editors & developer tools | [28](#code-editors--developer-tools) | [480](catalog/editor.md) |
+| Audio & music | [15](#audio--music) | [437](catalog/ses.md) |
+| Programming languages & build tools | — | [381](catalog/lang.md) |
+| Security & privacy | [18](#security--privacy) | [337](catalog/guvenlik.md) |
+| Notes & knowledge management | [18](#notes--knowledge-management) | [336](catalog/notlar.md) |
+| CRM, ERP, finance & HR | [19](#crm-erp-finance--hr) | [333](catalog/is.md) |
+| Office suites & PDF | [16](#office-suites--pdf) | [332](catalog/ofis.md) |
+| Cloud, containers & DevOps | [16](#cloud-containers--devops) | [315](catalog/devops.md) |
+| Utilities | — | [308](catalog/utility.md) |
+| Graphics & photo | [12](#graphics--photo) | [298](catalog/grafik.md) |
+| Team chat & messaging | [16](#team-chat--messaging) | [288](catalog/iletisim.md) |
+| Maps, travel & weather | — | [288](catalog/maps.md) |
+| Health & fitness | — | [262](catalog/health.md) |
+| Cloud storage & file sharing | [13](#cloud-storage--file-sharing) | [241](catalog/bulut.md) |
+| Books, comics & reading | [5](#books-comics--reading) | [239](catalog/reading.md) |
+| Backend, databases & search | [24](#backend-databases--search) | [235](catalog/backend.md) |
+| Project management & tasks | [18](#project-management--tasks) | [230](catalog/proje.md) |
+| Email, calendar & newsletters | [13](#email-calendar--newsletters) | [229](catalog/eposta.md) |
+| Media servers, players & photos | [10](#media-servers-players--photos) | [229](catalog/medya.md) |
+| Git hosting & CI/CD | [11](#git-hosting--cicd) | [227](catalog/git-ci.md) |
+| AI & machine learning | [29](#ai--machine-learning) | [227](catalog/ai.md) |
+| Video editing & effects | [13](#video-editing--effects) | [191](catalog/video.md) |
+| Monitoring, logging & analytics | [23](#monitoring-logging--analytics) | [182](catalog/izleme.md) |
+| Game development & gaming tools | [31](#game-development--gaming-tools) | [182](catalog/oyun.md) |
+| Home automation & self-hosting | [15](#home-automation--self-hosting) | [164](catalog/ev.md) |
+| Browsers & internet | — | [160](catalog/internet.md) |
+| Passwords & identity | [14](#passwords--identity) | [133](catalog/parola.md) |
+| Social media & community | [15](#social-media--community) | [128](catalog/sosyal.md) |
+| Websites, CMS & e-commerce | [19](#websites-cms--e-commerce) | [87](catalog/cms.md) |
+| No-code, forms & automation | [17](#no-code-forms--automation) | [77](catalog/nocode.md) |
+| UI & product design | [8](#ui--product-design) | [68](catalog/tasarim.md) |
+| Backup & recovery | [9](#backup--recovery) | [54](catalog/yedek.md) |
+| Translation & localization | [5](#translation--localization) | [50](catalog/yerel.md) |
+| Video conferencing & webinars | [7](#video-conferencing--webinars) | [35](catalog/konferans.md) |
+| Screen capture & streaming | [10](#screen-capture--streaming) | [30](catalog/kayit.md) |
+| 3D modeling & animation | [9](#3d-modeling--animation) | [29](catalog/3d.md) |
 | Hardware & vendor apps | [25](#hardware--vendor-apps) | [25](catalog/donanim.md) |
-| 3D modeling & animation | [9](#3d-modeling--animation) | [17](catalog/3d.md) |
 | Compatibility layers & reimplementations | [17](#compatibility-layers--reimplementations) | [17](catalog/uyumluluk.md) |
-| Screen capture & streaming | [10](#screen-capture--streaming) | [10](catalog/kayit.md) |
-| Backup & recovery | [9](#backup--recovery) | [9](catalog/yedek.md) |
-| UI & product design | [8](#ui--product-design) | [8](catalog/tasarim.md) |
 
 ## Hand-picked alternatives
 
@@ -85,7 +88,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | Visio, Lucidchart | [**draw.io**](https://github.com/jgraph/drawio) | Flowcharts, network and architecture diagrams; offline desktop app available. | 9.6k | Apache-2.0 | `W` `D` `SH` |
 | Framer, Webflow | [**Webstudio**](https://github.com/webstudio-is/webstudio) | Visual website builder, Webflow-like and self-hostable. | 9.2k | AGPL-3.0 | `W` `SH` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/tasarim.md">all 8 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/tasarim.md">all 68 in this category</a></div>
 
 ### Graphics & photo
 
@@ -104,7 +107,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | Illustrator, CorelDRAW | [**Inkscape**](https://gitlab.com/inkscape/inkscape) | Professional vector drawing; native SVG, PDF/AI import. | — | — | `D` |
 | Lightroom (catalog) | [**digiKam**](https://invent.kde.org/graphics/digikam) | Tagging, face recognition and search for large photo libraries. | — | — | `D` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/grafik.md">all 201 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/grafik.md">all 298 in this category</a></div>
 
 ### 3D modeling & animation
 
@@ -120,7 +123,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | KeyShot, V-Ray | [**LuxCoreRender**](https://github.com/LuxCoreRender/LuxCore) | Physically based, unbiased render engine. | 1.4k | Apache-2.0 | `D` |
 | Marvelous Designer | [**Seamly2D**](https://github.com/FashionFreedom/Seamly2D) | Parametric garment pattern design. | 1.1k | GPL-3.0 | `D` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/3d.md">all 17 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/3d.md">all 29 in this category</a></div>
 
 ### Video editing & effects
 
@@ -140,7 +143,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | After Effects | [**Natron**](https://github.com/NatronGitHub/Natron) | Node-based compositing and visual effects. | 5.8k | GPL-2.0 | `D` |
 | After Effects (motion graphics) | [**Glaxnimate**](https://gitlab.com/mattbas/glaxnimate) | Vector motion graphics and Lottie animations. | — | — | `D` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/video.md">all 31 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/video.md">all 191 in this category</a></div>
 
 ### Audio & music
 
@@ -162,7 +165,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | Guitar Pro | [**TuxGuitar**](https://github.com/helge17/tuxguitar) | Tablature editor that opens Guitar Pro files. | 1.7k | — | `D` `RE` |
 | Adobe Audition | [**Tenacity**](https://codeberg.org/tenacityteam/tenacity) | Audacity fork without telemetry. | — | — | `D` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/ses.md">all 186 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/ses.md">all 437 in this category</a></div>
 
 ### Screen capture & streaming
 
@@ -179,7 +182,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | Snagit | [**ksnip**](https://github.com/ksnip/ksnip) | Cross-platform annotated screenshots. | 3.4k | GPL-3.0 | `D` |
 | Twitch Studio | [**Chatterino**](https://github.com/Chatterino/chatterino2) | Advanced Twitch chat client. | 2.6k | MIT | `D` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/kayit.md">all 10 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/kayit.md">all 30 in this category</a></div>
 
 ### Office suites & PDF
 
@@ -190,7 +193,6 @@ Each one is matched to the paid product it replaces and described by hand.
 | PowerPoint, Prezi | [**reveal.js**](https://github.com/hakimel/reveal.js) | HTML presentation framework with transitions and speaker notes. | 72.6k | MIT | `W` |
 | PowerPoint, Keynote | [**Slidev**](https://github.com/slidevjs/slidev) | Developer-friendly presentations in Markdown. | 49.7k | MIT | `CLI` `W` |
 | Acrobat OCR, ABBYY FineReader | [**OCRmyPDF**](https://github.com/ocrmypdf/OCRmyPDF) | Adds a searchable text layer to scanned PDFs. | 35.4k | MPL-2.0 | `CLI` |
-| Adobe Digital Editions, Kindle desktop | [**Calibre**](https://github.com/kovidgoyal/calibre) | E-book library, conversion and reader. | 26.5k | GPL-3.0 | `D` |
 | DocuSign | [**DocuSeal**](https://github.com/docusealco/docuseal) | Form filling and e-signatures. | 19.2k | AGPL-3.0 | `W` `SH` |
 | Google Docs (shared notes) | [**Etherpad**](https://github.com/ether/etherpad) | Real-time collaborative text editing. | 18.6k | Apache-2.0 | `W` `SH` |
 | Adobe Acrobat Reader | [**SumatraPDF**](https://github.com/sumatrapdfreader/sumatrapdf) | Very lightweight PDF/EPUB reader (Windows). | 18.1k | GPL-3.0 | `D` |
@@ -203,14 +205,14 @@ Each one is matched to the paid product it replaces and described by hand.
 | Microsoft 365 | [**Collabora Online**](https://github.com/CollaboraOnline/online) | LibreOffice-based web office, integrates with Nextcloud. | 3.4k | Other | `W` `SH` |
 | Adobe Acrobat Reader, Foxit | [**Okular**](https://github.com/KDE/okular) | PDF, EPUB and DjVu viewing, annotation and signing. | 1.6k | — | `D` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/ofis.md">all 243 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/ofis.md">all 332 in this category</a></div>
 
 ### Notes & knowledge management
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
 | Notion | [**AppFlowy**](https://github.com/AppFlowy-IO/AppFlowy) | Notion-like docs, databases and kanban; local-first. | 79.7k | AGPL-3.0 | `D` `Mob` `SH` |
-| Google Keep | [**Memos**](https://github.com/usememos/memos) | Quick notes and a timeline; lightweight self-hosting. | 64.7k | MIT | `W` `SH` |
+| Google Keep | [**Memos**](https://github.com/usememos/memos) | Quick notes and a timeline; lightweight self-hosting. | 64.8k | MIT | `W` `SH` |
 | Bear, Typora | [**MarkText**](https://github.com/marktext/marktext) | Markdown editor with live preview. | 64.5k | MIT | `D` |
 | Evernote, OneNote | [**Joplin**](https://github.com/laurent22/joplin) | Markdown notes, end-to-end encrypted sync, web clipper. | 57.4k | Other | `D` `Mob` `SH` |
 | Obsidian (Sync) | [**SiYuan**](https://github.com/siyuan-note/siyuan) | Block-based, privacy-first knowledge management. | 47.4k | AGPL-3.0 | `D` `Mob` `SH` |
@@ -228,7 +230,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | Notion | [**AnyType**](https://github.com/anyproto/anytype-ts) | End-to-end encrypted, local-first, object-based workspace. | 9.2k | Other | `D` `Mob` |
 | Evernote, Apple Notes | [**Standard Notes**](https://github.com/standardnotes/app) | Simple, end-to-end encrypted notes. | 6.7k | AGPL-3.0 | `D` `Mob` `W` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/notlar.md">all 294 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/notlar.md">all 336 in this category</a></div>
 
 ### Project management & tasks
 
@@ -253,7 +255,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | Calendly | [**Easy!Appointments**](https://github.com/alextselegidis/easyappointments) | Service-based appointment booking. | 4.5k | GPL-3.0 | `W` `SH` |
 | Jira | [**Taiga**](https://github.com/taigaio/taiga-back) | Simple agile tool for Scrum and Kanban. | 858 | MPL-2.0 | `W` `SH` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/proje.md">all 170 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/proje.md">all 230 in this category</a></div>
 
 ### Team chat & messaging
 
@@ -276,7 +278,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | Telegram (desktop) | [**Delta Chat**](https://github.com/deltachat/deltachat-desktop) | Encrypted chat over email infrastructure. | 1.7k | GPL-3.0 | `D` `Mob` |
 | WhatsApp | [**Session**](https://github.com/session-foundation/session-android) | Onion-routed messaging without a phone number. | 968 | GPL-3.0 | `Mob` `D` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/iletisim.md">all 227 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/iletisim.md">all 288 in this category</a></div>
 
 ### Video conferencing & webinars
 
@@ -290,7 +292,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | Slido, Mentimeter | [**Claper**](https://github.com/ClaperCo/Claper) | Live polls and Q&A for presentations. | 835 | AGPL-3.0 | `W` `SH` |
 | Kahoot | [**ClassQuiz**](https://github.com/mawoka-myblock/ClassQuiz) | Live classroom quizzes. | 739 | MPL-2.0 | `W` `SH` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/konferans.md">all 29 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/konferans.md">all 35 in this category</a></div>
 
 ### Email, calendar & newsletters
 
@@ -310,7 +312,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | SimpleLogin, Firefox Relay | [**addy.io**](https://github.com/anonaddy/anonaddy) | Unlimited email aliases for privacy. | 5k | AGPL-3.0 | `W` `SH` |
 | Gmail (webmail) | [**SnappyMail**](https://github.com/the-djmaze/snappymail) | Fast, modern webmail. | 1.8k | AGPL-3.0 | `W` `SH` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/eposta.md">all 180 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/eposta.md">all 229 in this category</a></div>
 
 ### Cloud storage & file sharing
 
@@ -330,9 +332,9 @@ Each one is matched to the paid product it replaces and described by hand.
 | WeTransfer | [**PsiTransfer**](https://github.com/psi-4ward/psitransfer) | Account-free large file sharing. | 2k | BSD-2-Clause | `W` `SH` |
 | Amazon S3, Google Cloud Storage | [**Garage**](https://git.deuxfleurs.fr/Deuxfleurs/garage) | Geo-distributed S3 storage for small clusters. | — | — | `SH` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/bulut.md">all 169 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/bulut.md">all 241 in this category</a></div>
 
-### Media servers, photos & books
+### Media servers, players & photos
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -342,16 +344,24 @@ Each one is matched to the paid product it replaces and described by hand.
 | uTorrent, BitTorrent | [**qBittorrent**](https://github.com/qbittorrent/qBittorrent) | Ad-free torrent client with a web UI. | 42k | Other | `D` `SH` |
 | YouTube app | [**NewPipe**](https://github.com/TeamNewPipe/NewPipe) | Ad-free YouTube client without Google services (Android). | 41k | GPL-3.0 | `Mob` `RE` |
 | Google Photos | [**PhotoPrism**](https://github.com/photoprism/photoprism) | AI-powered photo library. | 40.5k | Other | `SH` `W` |
-| Kindle app | [**KOReader**](https://github.com/koreader/koreader) | Document reader for e-ink devices. | 31.4k | AGPL-3.0 | `Mob` |
 | Google Photos | [**Ente**](https://github.com/ente/ente) | End-to-end encrypted photo backup. | 30.6k | AGPL-3.0 | `Mob` `W` `SH` |
 | YouTube app | [**FreeTube**](https://github.com/FreeTubeApp/FreeTube) | Privacy-focused desktop YouTube client. | 22.6k | AGPL-3.0 | `D` `RE` |
-| Kindle (library) | [**Calibre-Web**](https://github.com/janeczku/calibre-web) | Web interface for a Calibre library. | 18.6k | GPL-3.0 | `SH` `W` |
-| Audible | [**Audiobookshelf**](https://github.com/advplyr/audiobookshelf) | Audiobook and podcast server. | 15.1k | GPL-3.0 | `SH` `Mob` `W` |
-| Kindle Unlimited, Comixology | [**Kavita**](https://github.com/Kareadita/Kavita) | Reading server for comics, manga and e-books. | 12.2k | GPL-3.0 | `SH` `W` |
 | Spotify Podcast, Pocket Casts | [**AntennaPod**](https://github.com/AntennaPod/AntennaPod) | Podcast manager for Android. | 8.4k | GPL-3.0 | `Mob` |
 | Letterboxd, Goodreads | [**Ryot**](https://github.com/IgnisDa/ryot) | Track movies, shows, books and games in one place. | 3.7k | GPL-3.0 | `SH` `W` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/medya.md">all 791 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/medya.md">all 229 in this category</a></div>
+
+### Books, comics & reading
+
+| Instead of | Use | What it does | Stars | License | Type |
+|---|---|---|--:|---|---|
+| Kindle app | [**KOReader**](https://github.com/koreader/koreader) | Document reader for e-ink devices. | 31.4k | AGPL-3.0 | `Mob` |
+| Adobe Digital Editions, Kindle desktop | [**Calibre**](https://github.com/kovidgoyal/calibre) | E-book library, conversion and reader. | 26.5k | GPL-3.0 | `D` |
+| Kindle (library) | [**Calibre-Web**](https://github.com/janeczku/calibre-web) | Web interface for a Calibre library. | 18.6k | GPL-3.0 | `SH` `W` |
+| Audible | [**Audiobookshelf**](https://github.com/advplyr/audiobookshelf) | Audiobook and podcast server. | 15.1k | GPL-3.0 | `SH` `Mob` `W` |
+| Kindle Unlimited, Comixology | [**Kavita**](https://github.com/Kareadita/Kavita) | Reading server for comics, manga and e-books. | 12.2k | GPL-3.0 | `SH` `W` |
+
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/reading.md">all 239 in this category</a></div>
 
 ### Passwords & identity
 
@@ -359,7 +369,7 @@ Each one is matched to the paid product it replaces and described by hand.
 |---|---|---|--:|---|---|
 | 1Password Teams (server) | [**Vaultwarden**](https://github.com/dani-garcia/vaultwarden) | Lightweight Bitwarden-compatible server in Rust. | 71.7k | AGPL-3.0 | `SH` `RE` |
 | Auth0, Okta | [**Keycloak**](https://github.com/keycloak/keycloak) | Enterprise SSO: OAuth2/OIDC/SAML identity provider. | 38.1k | Apache-2.0 | `SH` |
-| Doppler, HashiCorp Vault | [**Infisical**](https://github.com/Infisical/infisical) | Secrets management for teams. | 30.8k | Other | `SH` `W` `CLI` |
+| Doppler, HashiCorp Vault | [**Infisical**](https://github.com/Infisical/infisical) | Secrets management for teams. | 30.9k | Other | `SH` `W` `CLI` |
 | 1Password, Dashlane | [**KeePassXC**](https://github.com/keepassxreboot/keepassxc) | Offline local password database. | 30.2k | Other | `D` |
 | Cloudflare Access | [**Authelia**](https://github.com/authelia/authelia) | 2FA and SSO gate in front of a reverse proxy. | 29.8k | Apache-2.0 | `SH` |
 | Okta, Azure AD | [**authentik**](https://github.com/goauthentik/authentik) | Flexible identity provider and SSO. | 26.5k | Other | `SH` |
@@ -372,7 +382,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | 1Password, Proton Pass | [**Padloc**](https://github.com/padloc/padloc) | Simple password manager with team sharing. | 2.9k | Other | `W` `SH` |
 | Authy | [**2FAS**](https://github.com/twofas/2fas-android) | 2FA app with backups. | 1.6k | GPL-3.0 | `Mob` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/parola.md">all 90 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/parola.md">all 133 in this category</a></div>
 
 ### VPN, networking & remote access
 
@@ -400,7 +410,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | Citrix, VMware Horizon | [**Apache Guacamole**](https://github.com/apache/guacamole-server) | Clientless, in-browser remote desktop gateway. | 4.1k | Apache-2.0 | `W` `SH` |
 | Royal TS, Remote Desktop Manager | [**Remmina**](https://gitlab.com/Remmina/Remmina) | RDP, VNC, SSH and SPICE client (Linux). | — | — | `D` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/ag.md">all 412 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/ag.md">all 502 in this category</a></div>
 
 ### Security & privacy
 
@@ -425,7 +435,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | Splunk | [**Security Onion**](https://github.com/Security-Onion-Solutions/securityonion) | Distribution for threat hunting and network security monitoring. | 5k | Other | `SH` |
 | Nessus, Qualys | [**OpenVAS**](https://github.com/greenbone/openvas-scanner) | Network vulnerability scanner. | 5k | GPL-2.0 | `SH` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/guvenlik.md">all 254 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/guvenlik.md">all 337 in this category</a></div>
 
 ### Backup & recovery
 
@@ -441,7 +451,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | Norton Ghost, Macrium Reflect | [**Clonezilla**](https://github.com/stevenshiau/clonezilla) | Disk cloning and imaging. | 1k | GPL-2.0 | `D` |
 | Veeam (server backup) | [**UrBackup**](https://github.com/uroni/urbackup_backend) | Client-server network backup system. | 956 | AGPL-3.0 | `SH` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/yedek.md">all 9 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/yedek.md">all 54 in this category</a></div>
 
 ### System tools & virtualization
 
@@ -451,7 +461,6 @@ Each one is matched to the paid product it replaces and described by hand.
 | DisplayFusion, Bulk Rename Utility Pro | [**PowerToys**](https://github.com/microsoft/PowerToys) | FancyZones, color picker, bulk rename and more. | 141.5k | MIT | `D` |
 | UltraISO, PowerISO | [**Ventoy**](https://github.com/ventoy/Ventoy) | Boot many ISOs from a single USB drive. | 81.2k | GPL-3.0 | `D` |
 | Task Manager Pro, iStat Menus | [**btop**](https://github.com/aristocratos/btop) | Beautiful resource monitor for the terminal. | 35.6k | Apache-2.0 | `CLI` |
-| Docker Desktop (macOS) | [**Colima**](https://github.com/abiosoft/colima) | Lightweight container runtime for macOS/Linux. | 31.9k | MIT | `CLI` |
 | Synergy, ShareMouse | [**Deskflow**](https://github.com/deskflow/deskflow) | Share one keyboard and mouse across computers (Synergy core). | 31.8k | GPL-2.0 | `D` |
 | Magnet, Rectangle Pro | [**Rectangle**](https://github.com/rxhanson/Rectangle) | Window snapping shortcuts for macOS. | 30.4k | Other | `D` |
 | Bartender | [**Ice**](https://github.com/jordanbaird/Ice) | Menu bar item manager for macOS. | 30.1k | GPL-3.0 | `D` |
@@ -460,9 +469,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | Alfred, Raycast (Windows) | [**Flow Launcher**](https://github.com/Flow-Launcher/Flow.Launcher) | Fast launcher and file search for Windows. | 16.1k | MIT | `D` |
 | VMware Workstation | [**QEMU**](https://github.com/qemu/qemu) | Hardware emulator and KVM virtualizer. | 14.1k | Other | `CLI` |
 | MSI Afterburner (overlay) | [**MangoHud**](https://github.com/flightlessmango/MangoHud) | In-game FPS, temperature and load overlay. | 9.3k | MIT | `D` |
-| Docker Desktop | [**Podman Desktop**](https://github.com/podman-desktop/podman-desktop) | Desktop UI for containers and Kubernetes. | 8.2k | Apache-2.0 | `D` |
 | WinRAR, WinZip | [**PeaZip**](https://github.com/peazip/PeaZip) | 200+ formats, encrypted archives, polished UI. | 8.2k | LGPL-3.0 | `D` |
-| Docker Desktop | [**Rancher Desktop**](https://github.com/rancher-sandbox/rancher-desktop) | Container management and Kubernetes on the desktop. | 7.4k | Apache-2.0 | `D` |
 | WinDirStat Pro, DaisyDisk | [**gdu**](https://github.com/dundee/gdu) | Fast disk usage analyzer. | 6.2k | MIT | `CLI` |
 | WinRAR, WinZip | [**7-Zip**](https://github.com/ip7z/7zip) | Archiver with a high compression ratio. | 4.6k | — | `D` `CLI` |
 | Everything Pro, Listary | [**FSearch**](https://github.com/cboxdoerfer/fsearch) | Instant file name search for Linux. | 4.6k | GPL-2.0 | `D` |
@@ -475,7 +482,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | Partition Magic, EaseUS Partition | [**GParted**](https://gitlab.gnome.org/GNOME/gparted) | Create, move and resize disk partitions. | — | — | `D` |
 | UltraISO | [**Impression**](https://gitlab.com/adhami3310/Impression) | Simple bootable USB creator. | — | — | `D` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/sistem.md">all 380 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/sistem.md">all 557 in this category</a></div>
 
 ### Code editors & developer tools
 
@@ -510,7 +517,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | Qt Creator (commercial), CLion | [**KDevelop**](https://github.com/KDE/kdevelop) | IDE for C/C++, Python and PHP. | 599 | Other | `D` |
 | Kaleidoscope, Beyond Compare | [**Meld**](https://gitlab.gnome.org/GNOME/meld) | File and folder diff and merge. | — | — | `D` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/editor.md">all 420 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/editor.md">all 480 in this category</a></div>
 
 ### Git hosting & CI/CD
 
@@ -518,61 +525,71 @@ Each one is matched to the paid product it replaces and described by hand.
 |---|---|---|--:|---|---|
 | GitHub Actions (local runs) | [**act**](https://github.com/nektos/act) | Run GitHub Actions workflows locally. | 72.8k | MIT | `CLI` |
 | GitHub, Bitbucket | [**Gitea**](https://github.com/go-gitea/gitea) | Lightweight self-hosted git service with Actions-compatible CI. | 59.3k | MIT | `W` `SH` |
-| Docker Hub, Artifactory | [**Harbor**](https://github.com/goharbor/harbor) | Container image registry with signing and scanning. | 29.8k | Apache-2.0 | `SH` `W` |
 | CircleCI, GitHub Actions | [**Jenkins**](https://github.com/jenkinsci/jenkins) | Automation server with thousands of plugins. | 26.8k | MIT | `SH` `W` |
-| Argo CD Enterprise, Harness | [**Argo CD**](https://github.com/argoproj/argo-cd) | GitOps continuous delivery for Kubernetes. | 24.7k | Apache-2.0 | `SH` |
 | Renovate Pro, Dependabot | [**Renovate**](https://github.com/renovatebot/renovate) | Automates dependency update pull requests. | 23.3k | AGPL-3.0 | `CLI` `SH` |
 | SonarQube Enterprise, CodeClimate | [**Semgrep**](https://github.com/semgrep/semgrep) | Fast static analysis and security rules. | 18k | LGPL-2.1 | `CLI` |
 | JFrog Artifactory | [**Verdaccio**](https://github.com/verdaccio/verdaccio) | Private npm registry and proxy. | 18k | MIT | `SH` |
 | GitHub | [**OneDev**](https://github.com/theonedev/onedev) | Git server with built-in CI/CD and code search. | 15.4k | MIT | `W` `SH` |
-| Harness, Spinnaker | [**Flux**](https://github.com/fluxcd/flux2) | GitOps toolkit. | 8.6k | Apache-2.0 | `SH` |
 | CircleCI, Travis CI | [**Woodpecker CI**](https://github.com/woodpecker-ci/woodpecker) | Simple, container-based CI engine. | 8.3k | Apache-2.0 | `SH` |
 | CircleCI | [**Concourse**](https://github.com/concourse/concourse) | Pipeline-centric CI. | 7.9k | Apache-2.0 | `SH` |
 | GitHub | [**Forgejo**](https://codeberg.org/forgejo/forgejo) | Community-governed Gitea fork aiming for federation. | — | — | `W` `SH` |
 | GitHub Enterprise | [**GitLab CE**](https://gitlab.com/gitlab-org/gitlab-foss) | Complete DevOps platform: git, CI/CD, issues, registry. | — | — | `W` `SH` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/git-ci.md">all 29 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/git-ci.md">all 227 in this category</a></div>
 
-### Backend, databases & hosting
+### Backend, databases & search
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
 | Firebase | [**Supabase**](https://github.com/supabase/supabase) | Postgres, auth, storage, realtime and edge functions. | 115.5k | Apache-2.0 | `SH` `W` |
-| Heroku, Vercel, Netlify | [**Coolify**](https://github.com/coollabsio/coolify) | Heroku/Vercel experience on your own server. | 66.8k | Apache-2.0 | `SH` `W` |
 | Algolia | [**Meilisearch**](https://github.com/meilisearch/meilisearch) | Search engine with instant search-as-you-type. | 60k | Other | `SH` |
 | Firebase | [**Appwrite**](https://github.com/appwrite/appwrite) | Complete backend server for web and mobile. | 58.6k | BSD-3-Clause | `SH` |
 | Snowflake, BigQuery | [**ClickHouse**](https://github.com/ClickHouse/ClickHouse) | Column-oriented analytical database. | 51.2k | Apache-2.0 | `SH` |
 | Snowflake (local analytics) | [**DuckDB**](https://github.com/duckdb/duckdb) | Embedded, very fast analytical SQL engine. | 43.4k | MIT | `CLI` |
-| Docker Desktop (management), Portainer BE | [**Portainer CE**](https://github.com/portainer/portainer) | Management UI for Docker and Kubernetes. | 38.9k | Zlib | `SH` `W` |
-| Vercel, Railway | [**Dokploy**](https://github.com/Dokploy/dokploy) | Deployment platform for apps and Docker Compose. | 38.7k | Other | `SH` `W` |
 | Pinecone, Weaviate Cloud | [**Qdrant**](https://github.com/qdrant/qdrant) | Vector search database. | 35.7k | Apache-2.0 | `SH` |
-| Heroku | [**Dokku**](https://github.com/dokku/dokku) | Mini PaaS that deploys with git push. | 32.2k | MIT | `SH` `CLI` |
 | Hasura Cloud | [**Hasura GraphQL Engine**](https://github.com/hasura/graphql-engine) | Instant GraphQL API from your database. | 32.1k | Apache-2.0 | `SH` |
 | Redis | [**Dragonfly**](https://github.com/dragonflydb/dragonfly) | High-performance in-memory store compatible with Redis and Memcached. | 32k | Other | `SH` |
-| Terraform (BSL) | [**OpenTofu**](https://github.com/opentofu/opentofu) | Openly licensed fork of Terraform. | 31k | MPL-2.0 | `CLI` |
 | Pinecone | [**Chroma**](https://github.com/chroma-core/chroma) | Embeddable vector database for AI apps. | 29.8k | Apache-2.0 | `SH` |
 | Redis (after the license change) | [**Valkey**](https://github.com/valkey-io/valkey) | BSD-licensed Redis fork under the Linux Foundation. | 27.9k | BSD-3-Clause | `SH` |
 | Algolia | [**Typesense**](https://github.com/typesense/typesense) | Fast, typo-tolerant search. | 27.2k | GPL-3.0 | `SH` |
-| AWS Lambda | [**OpenFaaS**](https://github.com/openfaas/faas) | Serverless functions on Kubernetes. | 26.3k | Other | `SH` |
-| Terraform Cloud | [**Pulumi**](https://github.com/pulumi/pulumi) | Infrastructure as code in real programming languages. | 25.9k | Apache-2.0 | `CLI` |
 | Bitly | [**Dub**](https://github.com/dubinc/dub.link) | Modern link management and analytics. | 25.2k | Other | `SH` `W` |
 | Oracle, SQL Server | [**PostgreSQL**](https://github.com/postgres/postgres) | Advanced relational database. | 23k | Other | `SH` |
 | Firebase, Parse | [**Parse Server**](https://github.com/parse-community/parse-server) | Node.js application backend. | 21.4k | Apache-2.0 | `SH` |
 | Kafka (Confluent Cloud) | [**NATS**](https://github.com/nats-io/nats-server) | Lightweight, high-performance messaging system. | 21.2k | Apache-2.0 | `SH` |
 | cPanel | [**Cockpit**](https://github.com/cockpit-project/cockpit) | Modern web interface for Linux servers. | 15.4k | — | `SH` `W` |
-| Heroku, Render | [**CapRover**](https://github.com/caprover/caprover) | Docker-based one-click app server. | 15.2k | Other | `SH` `W` |
-| Ansible Tower | [**Semaphore UI**](https://github.com/semaphoreui/semaphore) | Web UI for Ansible, Terraform and OpenTofu. | 14.5k | MIT | `SH` `W` |
 | LaunchDarkly | [**Unleash**](https://github.com/Unleash/unleash) | Feature flags and gradual rollouts. | 14.3k | AGPL-3.0 | `SH` `W` |
 | Elastic Cloud | [**OpenSearch**](https://github.com/opensearch-project/OpenSearch) | Elasticsearch fork for search and log analytics. | 14.1k | Apache-2.0 | `SH` |
 | MongoDB Atlas | [**FerretDB**](https://github.com/FerretDB/FerretDB) | MongoDB-compatible database on top of Postgres. | 11.1k | Apache-2.0 | `SH` |
 | LaunchDarkly | [**Flagsmith**](https://github.com/Flagsmith/flagsmith) | Feature flags and remote config. | 10.4k | BSD-3-Clause | `SH` `W` |
-| LocalStack Pro | [**Moto**](https://github.com/getmoto/moto) | Mocks AWS services in tests and as a local server. | 8.8k | Apache-2.0 | `CLI` |
 | LaunchDarkly, Optimizely | [**GrowthBook**](https://github.com/growthbook/growthbook) | Feature flags and A/B testing. | 8.7k | Other | `SH` `W` |
 | cPanel (server administration) | [**Webmin**](https://github.com/webmin/webmin) | Manage a Linux server from the browser. | 6.1k | BSD-3-Clause | `SH` `W` |
 | Bitly, Rebrandly | [**Shlink**](https://github.com/shlinkio/shlink) | URL shortener with your own domain and stats. | 5.5k | MIT | `SH` |
 | cPanel, Plesk | [**HestiaCP**](https://github.com/hestiacp/hestiacp) | Web, mail and DNS hosting control panel. | 4.6k | GPL-3.0 | `SH` `W` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/backend.md">all 53 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/backend.md">all 235 in this category</a></div>
+
+### Cloud, containers & DevOps
+
+| Instead of | Use | What it does | Stars | License | Type |
+|---|---|---|--:|---|---|
+| Heroku, Vercel, Netlify | [**Coolify**](https://github.com/coollabsio/coolify) | Heroku/Vercel experience on your own server. | 66.9k | Apache-2.0 | `SH` `W` |
+| Docker Desktop (management), Portainer BE | [**Portainer CE**](https://github.com/portainer/portainer) | Management UI for Docker and Kubernetes. | 38.9k | Zlib | `SH` `W` |
+| Vercel, Railway | [**Dokploy**](https://github.com/Dokploy/dokploy) | Deployment platform for apps and Docker Compose. | 38.7k | Other | `SH` `W` |
+| Heroku | [**Dokku**](https://github.com/dokku/dokku) | Mini PaaS that deploys with git push. | 32.2k | MIT | `SH` `CLI` |
+| Docker Desktop (macOS) | [**Colima**](https://github.com/abiosoft/colima) | Lightweight container runtime for macOS/Linux. | 31.9k | MIT | `CLI` |
+| Terraform (BSL) | [**OpenTofu**](https://github.com/opentofu/opentofu) | Openly licensed fork of Terraform. | 31k | MPL-2.0 | `CLI` |
+| Docker Hub, Artifactory | [**Harbor**](https://github.com/goharbor/harbor) | Container image registry with signing and scanning. | 29.8k | Apache-2.0 | `SH` `W` |
+| AWS Lambda | [**OpenFaaS**](https://github.com/openfaas/faas) | Serverless functions on Kubernetes. | 26.3k | Other | `SH` |
+| Terraform Cloud | [**Pulumi**](https://github.com/pulumi/pulumi) | Infrastructure as code in real programming languages. | 25.9k | Apache-2.0 | `CLI` |
+| Argo CD Enterprise, Harness | [**Argo CD**](https://github.com/argoproj/argo-cd) | GitOps continuous delivery for Kubernetes. | 24.7k | Apache-2.0 | `SH` |
+| Heroku, Render | [**CapRover**](https://github.com/caprover/caprover) | Docker-based one-click app server. | 15.2k | Other | `SH` `W` |
+| Ansible Tower | [**Semaphore UI**](https://github.com/semaphoreui/semaphore) | Web UI for Ansible, Terraform and OpenTofu. | 14.5k | MIT | `SH` `W` |
+| LocalStack Pro | [**Moto**](https://github.com/getmoto/moto) | Mocks AWS services in tests and as a local server. | 8.8k | Apache-2.0 | `CLI` |
+| Harness, Spinnaker | [**Flux**](https://github.com/fluxcd/flux2) | GitOps toolkit. | 8.6k | Apache-2.0 | `SH` |
+| Docker Desktop | [**Podman Desktop**](https://github.com/podman-desktop/podman-desktop) | Desktop UI for containers and Kubernetes. | 8.2k | Apache-2.0 | `D` |
+| Docker Desktop | [**Rancher Desktop**](https://github.com/rancher-sandbox/rancher-desktop) | Container management and Kubernetes on the desktop. | 7.4k | Apache-2.0 | `D` |
+
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/devops.md">all 315 in this category</a></div>
 
 ### Monitoring, logging & analytics
 
@@ -602,7 +619,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | Looker Studio | [**Evidence**](https://github.com/evidence-dev/evidence) | BI reports as code with SQL and Markdown. | 7.2k | MIT | `W` `CLI` |
 | Sentry (SaaS), Bugsnag | [**GlitchTip**](https://gitlab.com/glitchtip/glitchtip-backend) | Error tracking compatible with Sentry SDKs. | — | — | `SH` `W` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/izleme.md">all 60 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/izleme.md">all 182 in this category</a></div>
 
 ### No-code, forms & automation
 
@@ -626,7 +643,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | Linktree | [**LittleLink**](https://github.com/sethcottle/littlelink) | Single-page link list. | 3.1k | MIT | `W` |
 | Airtable | [**Baserow**](https://gitlab.com/baserow/baserow) | No-code database and application builder. | — | — | `SH` `W` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/nocode.md">all 55 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/nocode.md">all 77 in this category</a></div>
 
 ### Websites, CMS & e-commerce
 
@@ -652,7 +669,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | Gumroad | [**Hi.Events**](https://github.com/HiEventsDev/Hi.Events) | Event ticket sales and management. | 4.2k | Other | `SH` `W` |
 | Eventbrite | [**pretix**](https://github.com/pretix/pretix) | Ticket sales and check-in. | 2.6k | Other | `SH` `W` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/cms.md">all 64 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/cms.md">all 87 in this category</a></div>
 
 ### CRM, ERP, finance & HR
 
@@ -678,7 +695,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | BambooHR | [**OrangeHRM**](https://github.com/orangehrm/orangehrm) | Human resources management. | 1.2k | GPL-3.0 | `SH` `W` |
 | Greenhouse, Lever | [**OpenCATS**](https://github.com/opencats/OpenCATS) | Recruiting and applicant tracking system. | 789 | Other | `SH` `W` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/is.md">all 304 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/is.md">all 333 in this category</a></div>
 
 ### AI & machine learning
 
@@ -690,7 +707,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | OpenAI Assistants, Botpress Cloud | [**Dify**](https://github.com/langgenius/dify) | Visual platform for LLM apps and agents. | 162k | Other | `SH` `W` |
 | ChatGPT (web UI) | [**Open WebUI**](https://github.com/open-webui/open-webui) | Rich chat UI for Ollama and OpenAI-compatible APIs. | 159.7k | Other | `SH` `W` |
 | Midjourney, DALL·E | [**ComfyUI**](https://github.com/Comfy-Org/ComfyUI) | Node-based image generation with Stable Diffusion and Flux. | 148.9k | GPL-3.0 | `SH` `W` |
-| OpenAI API (local) | [**llama.cpp**](https://github.com/ggml-org/llama.cpp) | Efficient engine for running GGUF models on CPU/GPU. | 136.4k | MIT | `CLI` `SH` |
+| OpenAI API (local) | [**llama.cpp**](https://github.com/ggml-org/llama.cpp) | Efficient engine for running GGUF models on CPU/GPU. | 136.5k | MIT | `CLI` `SH` |
 | Otter.ai, Rev | [**Whisper**](https://github.com/openai/whisper) | Multilingual speech recognition model. | 113.6k | MIT | `CLI` |
 | MATLAB Deep Learning Toolbox | [**PyTorch**](https://github.com/pytorch/pytorch) | Deep learning framework. | 105.7k | Other | `CLI` |
 | OpenAI API (serving) | [**vLLM**](https://github.com/vllm-project/vllm) | High-throughput LLM serving engine. | 97.7k | Apache-2.0 | `SH` |
@@ -714,7 +731,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | ElevenLabs | [**Piper**](https://github.com/OHF-Voice/piper1-gpl) | Fast local text-to-speech in many languages. | 6.4k | GPL-3.0 | `CLI` |
 | ElevenLabs (voice cloning) | [**GPT-SoVITS**](https://github.com/RVC-Boss/GPT-SoVITS) | Voice cloning from a few seconds of audio. | 53 | MIT | `SH` `W` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/ai.md">all 60 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/ai.md">all 227 in this category</a></div>
 
 ### Science, engineering & education
 
@@ -751,7 +768,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | Altium, OrCAD, Eagle | [**KiCad**](https://gitlab.com/kicad/code/kicad) | Professional-grade schematic and PCB design. | — | — | `D` |
 | MATLAB, Simulink | [**Scilab**](https://gitlab.com/scilab/scilab) | Numerical computing with Xcos block-diagram simulation. | — | — | `D` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/bilim.md">all 430 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/bilim.md">all 493 in this category</a></div>
 
 ### Game development & gaming tools
 
@@ -789,7 +806,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | FMOD, Wwise (sound effects) | [**jsfxr**](https://github.com/chr15m/jsfxr) | Retro game sound effect generator. | 472 | Unlicense | `W` |
 | The Elder Scrolls III: Morrowind (original engine) | [**OpenMW**](https://gitlab.com/OpenMW/openmw) | Open engine reimplementation; needs the original game data. | — | — | `D` `RE` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/oyun.md">all 157 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/oyun.md">all 182 in this category</a></div>
 
 ### Social media & community
 
@@ -799,7 +816,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | Twitter/X | [**Mastodon**](https://github.com/mastodon/mastodon) | Federated, ad-free microblogging network. | 50.6k | AGPL-3.0 | `SH` `W` `Mob` |
 | vBulletin, Circle.so | [**Discourse**](https://github.com/discourse/discourse) | Modern community forum. | 48.1k | GPL-2.0 | `SH` `W` |
 | Google Chrome | [**Zen Browser**](https://github.com/zen-browser/desktop) | Firefox-based browser with vertical tabs. | 46.1k | MPL-2.0 | `D` |
-| Hootsuite, Buffer | [**Postiz**](https://github.com/gitroomhq/postiz-app) | Social media post scheduling. | 42.5k | AGPL-3.0 | `SH` `W` |
+| Hootsuite, Buffer | [**Postiz**](https://github.com/gitroomhq/postiz-app) | Social media post scheduling. | 42.6k | AGPL-3.0 | `SH` `W` |
 | Google Search | [**SearXNG**](https://github.com/searxng/searxng) | Privacy-respecting metasearch engine. | 40k | AGPL-3.0 | `SH` `W` |
 | Google Chrome | [**Ungoogled Chromium**](https://github.com/ungoogled-software/ungoogled-chromium) | Chromium without Google services. | 28.4k | BSD-3-Clause | `D` |
 | Twitter/X | [**Bluesky Social App**](https://github.com/bluesky-social/social-app) | Open social network client on the AT Protocol. | 18.4k | MIT | `W` `Mob` |
@@ -811,7 +828,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | vBulletin, XenForo | [**Flarum**](https://github.com/flarum/framework) | Lightweight, elegant forum software. | 6.8k | MIT | `SH` `W` |
 | Facebook Events, Meetup | [**Mobilizon**](https://framagit.org/framasoft/mobilizon) | Federated events and groups platform. | — | — | `SH` `W` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/sosyal.md">all 113 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/sosyal.md">all 128 in this category</a></div>
 
 ### Home automation & self-hosting
 
@@ -833,7 +850,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | SmartThings | [**openHAB**](https://github.com/openhab/openhab-core) | Vendor-neutral home automation. | 1.2k | EPL-2.0 | `SH` `W` |
 | Alexa, Siri | [**Home Assistant Assist (Wyoming)**](https://github.com/OHF-Voice/wyoming) | Protocol for a local voice assistant. | 422 | MIT | `SH` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/ev.md">all 251 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/ev.md">all 164 in this category</a></div>
 
 ### Translation & localization
 
@@ -845,7 +862,7 @@ Each one is matched to the paid product it replaces and described by hand.
 | Poedit Pro | [**Lokalize**](https://github.com/KDE/lokalize) | Gettext/XLIFF translation editor. | 32 | — | `D` |
 | SDL Trados | [**OmegaT**](https://sourceforge.net/projects/omegat/) | Translation memory (CAT) tool. | — | — | `D` |
 
-<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/yerel.md">all 33 in this category</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/yerel.md">all 50 in this category</a></div>
 
 ### Hardware & vendor apps
 

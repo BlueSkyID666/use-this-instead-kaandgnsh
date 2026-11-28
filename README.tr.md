@@ -6,7 +6,7 @@
 
 **Ücretli yazılımların yerine kullanabileceğin ücretsiz, açık kaynak alternatifler.**
 
-12,779 açık kaynak uygulama · 593 elle seçilmiş alternatif · 41 kategori · 62 tersine mühendislik · 41.9M GitHub yıldızı
+12,779 açık kaynak uygulama · 593 elle seçilmiş alternatif · 44 kategori · 62 tersine mühendislik · 41.9M GitHub yıldızı
 
 [**Aranabilir siteyi aç →**](https://kaandgnsh.github.io/use-this-instead/?lang=tr)
 
@@ -26,47 +26,50 @@ Her girdi GitHub API ile doğrulanır: repo gerçekten var mı, kaç yıldızı 
 
 | Kategori | Elle seçilmiş | Tümü |
 |---|--:|--:|
-| Komut satırı araçları | — | [4,511](catalog/cli.md) |
-| Oyunlar | — | [861](catalog/games.md) |
-| Medya sunucusu, fotoğraf ve kitap | [14](#medya-sunucusu-fotoğraf-ve-kitap) | [791](catalog/medya.md) |
-| Yardımcı araçlar | — | [585](catalog/utility.md) |
-| Bilim, mühendislik ve eğitim | [30](#bilim-mühendislik-ve-eğitim) | [430](catalog/bilim.md) |
-| Kod editörü ve geliştirici araçları | [28](#kod-editörü-ve-geliştirici-araçları) | [420](catalog/editor.md) |
-| VPN, ağ ve uzak erişim | [21](#vpn-ağ-ve-uzak-erişim) | [412](catalog/ag.md) |
-| Sistem araçları ve sanallaştırma | [27](#sistem-araçları-ve-sanallaştırma) | [380](catalog/sistem.md) |
-| Mobil sistem ve kişiselleştirme | — | [370](catalog/phone.md) |
-| CRM, ERP, finans ve insan kaynakları | [19](#crm-erp-finans-ve-insan-kaynakları) | [304](catalog/is.md) |
-| Not alma ve bilgi yönetimi | [18](#not-alma-ve-bilgi-yönetimi) | [294](catalog/notlar.md) |
-| Güvenlik ve gizlilik | [18](#güvenlik-ve-gizlilik) | [254](catalog/guvenlik.md) |
-| Ev otomasyonu ve kendi sunucun | [15](#ev-otomasyonu-ve-kendi-sunucun) | [251](catalog/ev.md) |
-| Harita, seyahat ve hava durumu | — | [245](catalog/maps.md) |
-| Ofis paketi ve PDF | [17](#ofis-paketi-ve-pdf) | [243](catalog/ofis.md) |
-| Sağlık ve spor | — | [242](catalog/health.md) |
-| Ekip iletişimi ve mesajlaşma | [16](#ekip-iletişimi-ve-mesajlaşma) | [227](catalog/iletisim.md) |
-| Grafik ve fotoğraf | [12](#grafik-ve-fotoğraf) | [201](catalog/grafik.md) |
-| Tarayıcılar ve internet | — | [193](catalog/internet.md) |
-| Ses ve müzik | [15](#ses-ve-müzik) | [186](catalog/ses.md) |
-| E-posta, takvim ve bülten | [13](#e-posta-takvim-ve-bülten) | [180](catalog/eposta.md) |
-| Proje yönetimi ve görev takibi | [18](#proje-yönetimi-ve-görev-takibi) | [170](catalog/proje.md) |
-| Bulut depolama ve dosya paylaşımı | [13](#bulut-depolama-ve-dosya-paylaşımı) | [169](catalog/bulut.md) |
-| Oyun geliştirme ve oyun araçları | [31](#oyun-geliştirme-ve-oyun-araçları) | [157](catalog/oyun.md) |
-| Sosyal medya ve topluluk | [15](#sosyal-medya-ve-topluluk) | [113](catalog/sosyal.md) |
-| Parola ve kimlik yönetimi | [14](#parola-ve-kimlik-yönetimi) | [90](catalog/parola.md) |
-| Web sitesi, CMS ve e-ticaret | [19](#web-sitesi-cms-ve-e-ticaret) | [64](catalog/cms.md) |
-| Sunucu izleme, günlük ve analitik | [23](#sunucu-izleme-günlük-ve-analitik) | [60](catalog/izleme.md) |
-| Yapay zekâ ve makine öğrenimi | [29](#yapay-zekâ-ve-makine-öğrenimi) | [60](catalog/ai.md) |
-| No-code, form ve otomasyon | [17](#no-code-form-ve-otomasyon) | [55](catalog/nocode.md) |
-| Backend, veritabanı ve barındırma | [34](#backend-veritabanı-ve-barındırma) | [53](catalog/backend.md) |
-| Çeviri ve yerelleştirme | [5](#çeviri-ve-yerelleştirme) | [33](catalog/yerel.md) |
-| Video kurgu ve efekt | [13](#video-kurgu-ve-efekt) | [31](catalog/video.md) |
-| Video konferans ve webinar | [7](#video-konferans-ve-webinar) | [29](catalog/konferans.md) |
-| Git barındırma ve CI/CD | [14](#git-barındırma-ve-cicd) | [29](catalog/git-ci.md) |
+| Terminal ve kabuk araçları | — | [1,954](catalog/cli.md) |
+| Oyunlar | — | [904](catalog/games.md) |
+| Sistem araçları ve sanallaştırma | [24](#sistem-araçları-ve-sanallaştırma) | [557](catalog/sistem.md) |
+| Mobil sistem ve kişiselleştirme | — | [505](catalog/phone.md) |
+| VPN, ağ ve uzak erişim | [21](#vpn-ağ-ve-uzak-erişim) | [502](catalog/ag.md) |
+| Bilim, mühendislik ve eğitim | [30](#bilim-mühendislik-ve-eğitim) | [493](catalog/bilim.md) |
+| Kod editörü ve geliştirici araçları | [28](#kod-editörü-ve-geliştirici-araçları) | [480](catalog/editor.md) |
+| Ses ve müzik | [15](#ses-ve-müzik) | [437](catalog/ses.md) |
+| Programlama dilleri ve derleme araçları | — | [381](catalog/lang.md) |
+| Güvenlik ve gizlilik | [18](#güvenlik-ve-gizlilik) | [337](catalog/guvenlik.md) |
+| Not alma ve bilgi yönetimi | [18](#not-alma-ve-bilgi-yönetimi) | [336](catalog/notlar.md) |
+| CRM, ERP, finans ve insan kaynakları | [19](#crm-erp-finans-ve-insan-kaynakları) | [333](catalog/is.md) |
+| Ofis paketi ve PDF | [16](#ofis-paketi-ve-pdf) | [332](catalog/ofis.md) |
+| Bulut, konteyner ve DevOps | [16](#bulut-konteyner-ve-devops) | [315](catalog/devops.md) |
+| Yardımcı araçlar | — | [308](catalog/utility.md) |
+| Grafik ve fotoğraf | [12](#grafik-ve-fotoğraf) | [298](catalog/grafik.md) |
+| Ekip iletişimi ve mesajlaşma | [16](#ekip-iletişimi-ve-mesajlaşma) | [288](catalog/iletisim.md) |
+| Harita, seyahat ve hava durumu | — | [288](catalog/maps.md) |
+| Sağlık ve spor | — | [262](catalog/health.md) |
+| Bulut depolama ve dosya paylaşımı | [13](#bulut-depolama-ve-dosya-paylaşımı) | [241](catalog/bulut.md) |
+| Kitap, çizgi roman ve okuma | [5](#kitap-çizgi-roman-ve-okuma) | [239](catalog/reading.md) |
+| Backend, veritabanı ve arama | [24](#backend-veritabanı-ve-arama) | [235](catalog/backend.md) |
+| Proje yönetimi ve görev takibi | [18](#proje-yönetimi-ve-görev-takibi) | [230](catalog/proje.md) |
+| E-posta, takvim ve bülten | [13](#e-posta-takvim-ve-bülten) | [229](catalog/eposta.md) |
+| Medya sunucuları, oynatıcılar ve fotoğraf | [10](#medya-sunucuları-oynatıcılar-ve-fotoğraf) | [229](catalog/medya.md) |
+| Git barındırma ve CI/CD | [11](#git-barındırma-ve-cicd) | [227](catalog/git-ci.md) |
+| Yapay zekâ ve makine öğrenimi | [29](#yapay-zekâ-ve-makine-öğrenimi) | [227](catalog/ai.md) |
+| Video kurgu ve efekt | [13](#video-kurgu-ve-efekt) | [191](catalog/video.md) |
+| Sunucu izleme, günlük ve analitik | [23](#sunucu-izleme-günlük-ve-analitik) | [182](catalog/izleme.md) |
+| Oyun geliştirme ve oyun araçları | [31](#oyun-geliştirme-ve-oyun-araçları) | [182](catalog/oyun.md) |
+| Ev otomasyonu ve kendi sunucun | [15](#ev-otomasyonu-ve-kendi-sunucun) | [164](catalog/ev.md) |
+| Tarayıcılar ve internet | — | [160](catalog/internet.md) |
+| Parola ve kimlik yönetimi | [14](#parola-ve-kimlik-yönetimi) | [133](catalog/parola.md) |
+| Sosyal medya ve topluluk | [15](#sosyal-medya-ve-topluluk) | [128](catalog/sosyal.md) |
+| Web sitesi, CMS ve e-ticaret | [19](#web-sitesi-cms-ve-e-ticaret) | [87](catalog/cms.md) |
+| No-code, form ve otomasyon | [17](#no-code-form-ve-otomasyon) | [77](catalog/nocode.md) |
+| Arayüz ve ürün tasarımı | [8](#arayüz-ve-ürün-tasarımı) | [68](catalog/tasarim.md) |
+| Yedekleme ve kurtarma | [9](#yedekleme-ve-kurtarma) | [54](catalog/yedek.md) |
+| Çeviri ve yerelleştirme | [5](#çeviri-ve-yerelleştirme) | [50](catalog/yerel.md) |
+| Video konferans ve webinar | [7](#video-konferans-ve-webinar) | [35](catalog/konferans.md) |
+| Ekran kaydı, görüntü ve yayın | [10](#ekran-kaydı-görüntü-ve-yayın) | [30](catalog/kayit.md) |
+| 3B modelleme ve animasyon | [9](#3b-modelleme-ve-animasyon) | [29](catalog/3d.md) |
 | Donanım ve üretici uygulamaları | [25](#donanım-ve-üretici-uygulamaları) | [25](catalog/donanim.md) |
-| 3B modelleme ve animasyon | [9](#3b-modelleme-ve-animasyon) | [17](catalog/3d.md) |
 | Uyumluluk katmanları ve yeniden yazımlar | [17](#uyumluluk-katmanları-ve-yeniden-yazımlar) | [17](catalog/uyumluluk.md) |
-| Ekran kaydı, görüntü ve yayın | [10](#ekran-kaydı-görüntü-ve-yayın) | [10](catalog/kayit.md) |
-| Yedekleme ve kurtarma | [9](#yedekleme-ve-kurtarma) | [9](catalog/yedek.md) |
-| Arayüz ve ürün tasarımı | [8](#arayüz-ve-ürün-tasarımı) | [8](catalog/tasarim.md) |
 
 ## Elle seçilmiş alternatifler
 
@@ -85,7 +88,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | Visio, Lucidchart | [**draw.io**](https://github.com/jgraph/drawio) | Akış şeması, ağ ve mimari diyagramları; çevrimdışı masaüstü sürümü var. | 9.6k | Apache-2.0 | `W` `D` `SH` |
 | Framer, Webflow | [**Webstudio**](https://github.com/webstudio-is/webstudio) | Görsel web sitesi oluşturucu; Webflow benzeri, self-host edilebilir. | 9.2k | AGPL-3.0 | `W` `SH` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/tasarim.md">bu kategorideki 8 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/tasarim.md">bu kategorideki 68 girdinin tamamı</a></div>
 
 ### Grafik ve fotoğraf
 
@@ -104,7 +107,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | Illustrator, CorelDRAW | [**Inkscape**](https://gitlab.com/inkscape/inkscape) | Profesyonel vektör çizim; SVG yerel biçim, PDF/AI içe aktarma. | — | — | `D` |
 | Lightroom (katalog) | [**digiKam**](https://invent.kde.org/graphics/digikam) | Büyük fotoğraf arşivleri için etiketleme, yüz tanıma ve arama. | — | — | `D` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/grafik.md">bu kategorideki 201 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/grafik.md">bu kategorideki 298 girdinin tamamı</a></div>
 
 ### 3B modelleme ve animasyon
 
@@ -120,7 +123,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | KeyShot, V-Ray | [**LuxCoreRender**](https://github.com/LuxCoreRender/LuxCore) | Fizik tabanlı gerçekçi render motoru. | 1.4k | Apache-2.0 | `D` |
 | Marvelous Designer | [**Seamly2D**](https://github.com/FashionFreedom/Seamly2D) | Parametrik giysi kalıbı tasarımı. | 1.1k | GPL-3.0 | `D` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/3d.md">bu kategorideki 17 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/3d.md">bu kategorideki 29 girdinin tamamı</a></div>
 
 ### Video kurgu ve efekt
 
@@ -140,7 +143,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | After Effects | [**Natron**](https://github.com/NatronGitHub/Natron) | Düğüm tabanlı kompozit ve görsel efekt. | 5.8k | GPL-2.0 | `D` |
 | After Effects (motion) | [**Glaxnimate**](https://gitlab.com/mattbas/glaxnimate) | Vektör hareketli grafik ve Lottie animasyonları. | — | — | `D` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/video.md">bu kategorideki 31 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/video.md">bu kategorideki 191 girdinin tamamı</a></div>
 
 ### Ses ve müzik
 
@@ -162,7 +165,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | Guitar Pro | [**TuxGuitar**](https://github.com/helge17/tuxguitar) | Tablatür editörü; GP dosyalarını açar. | 1.7k | — | `D` `RE` |
 | Adobe Audition | [**Tenacity**](https://codeberg.org/tenacityteam/tenacity) | Audacity çatallaması; telemetrisiz. | — | — | `D` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/ses.md">bu kategorideki 186 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/ses.md">bu kategorideki 437 girdinin tamamı</a></div>
 
 ### Ekran kaydı, görüntü ve yayın
 
@@ -179,7 +182,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | Snagit | [**ksnip**](https://github.com/ksnip/ksnip) | Platformlar arası açıklamalı ekran görüntüsü. | 3.4k | GPL-3.0 | `D` |
 | Twitch Studio | [**Chatterino**](https://github.com/Chatterino/chatterino2) | Gelişmiş Twitch sohbet istemcisi. | 2.6k | MIT | `D` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/kayit.md">bu kategorideki 10 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/kayit.md">bu kategorideki 30 girdinin tamamı</a></div>
 
 ### Ofis paketi ve PDF
 
@@ -190,7 +193,6 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | PowerPoint, Prezi | [**reveal.js**](https://github.com/hakimel/reveal.js) | HTML sunum çatısı; geçişler ve sunucu notları. | 72.6k | MIT | `W` |
 | PowerPoint, Keynote | [**Slidev**](https://github.com/slidevjs/slidev) | Markdown ile geliştirici dostu sunumlar. | 49.7k | MIT | `CLI` `W` |
 | Acrobat OCR, ABBYY FineReader | [**OCRmyPDF**](https://github.com/ocrmypdf/OCRmyPDF) | Taranmış PDF'lere aranabilir metin katmanı ekler. | 35.4k | MPL-2.0 | `CLI` |
-| Adobe Digital Editions, Kindle masaüstü | [**Calibre**](https://github.com/kovidgoyal/calibre) | E-kitap kütüphanesi, dönüştürme ve okuyucu. | 26.5k | GPL-3.0 | `D` |
 | DocuSign | [**DocuSeal**](https://github.com/docusealco/docuseal) | Form doldurma ve e-imza. | 19.2k | AGPL-3.0 | `W` `SH` |
 | Google Docs (ortak not) | [**Etherpad**](https://github.com/ether/etherpad) | Gerçek zamanlı ortak metin düzenleme. | 18.6k | Apache-2.0 | `W` `SH` |
 | Adobe Acrobat Reader | [**SumatraPDF**](https://github.com/sumatrapdfreader/sumatrapdf) | Çok hafif PDF/EPUB okuyucu (Windows). | 18.1k | GPL-3.0 | `D` |
@@ -203,14 +205,14 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | Microsoft 365 | [**Collabora Online**](https://github.com/CollaboraOnline/online) | LibreOffice tabanlı web ofis; Nextcloud ile tümleşik. | 3.4k | Diğer | `W` `SH` |
 | Adobe Acrobat Reader, Foxit | [**Okular**](https://github.com/KDE/okular) | PDF, EPUB, DjVu görüntüleme, not ve imza. | 1.6k | — | `D` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/ofis.md">bu kategorideki 243 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/ofis.md">bu kategorideki 332 girdinin tamamı</a></div>
 
 ### Not alma ve bilgi yönetimi
 
 | Yerine | Kullan | Ne işe yarar | Yıldız | Lisans | Tür |
 |---|---|---|--:|---|---|
 | Notion | [**AppFlowy**](https://github.com/AppFlowy-IO/AppFlowy) | Notion benzeri belge, veritabanı ve kanban; yerel öncelikli. | 79.7k | AGPL-3.0 | `D` `Mob` `SH` |
-| Google Keep | [**Memos**](https://github.com/usememos/memos) | Kısa notlar ve zaman akışı; hafif self-host. | 64.7k | MIT | `W` `SH` |
+| Google Keep | [**Memos**](https://github.com/usememos/memos) | Kısa notlar ve zaman akışı; hafif self-host. | 64.8k | MIT | `W` `SH` |
 | Bear, Typora | [**MarkText**](https://github.com/marktext/marktext) | Canlı önizlemeli Markdown editörü. | 64.5k | MIT | `D` |
 | Evernote, OneNote | [**Joplin**](https://github.com/laurent22/joplin) | Markdown not, uçtan uca şifreli eşitleme, web kırpıcı. | 57.4k | Diğer | `D` `Mob` `SH` |
 | Obsidian (sync) | [**SiYuan**](https://github.com/siyuan-note/siyuan) | Blok tabanlı, gizlilik öncelikli bilgi yönetimi. | 47.4k | AGPL-3.0 | `D` `Mob` `SH` |
@@ -228,7 +230,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | Notion | [**AnyType**](https://github.com/anyproto/anytype-ts) | Uçtan uca şifreli, yerel öncelikli nesne tabanlı çalışma alanı. | 9.2k | Diğer | `D` `Mob` |
 | Evernote, Apple Notes | [**Standard Notes**](https://github.com/standardnotes/app) | Uçtan uca şifreli, sade not uygulaması. | 6.7k | AGPL-3.0 | `D` `Mob` `W` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/notlar.md">bu kategorideki 294 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/notlar.md">bu kategorideki 336 girdinin tamamı</a></div>
 
 ### Proje yönetimi ve görev takibi
 
@@ -253,7 +255,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | Calendly | [**Easy!Appointments**](https://github.com/alextselegidis/easyappointments) | Hizmet bazlı randevu sistemi. | 4.5k | GPL-3.0 | `W` `SH` |
 | Jira | [**Taiga**](https://github.com/taigaio/taiga-back) | Scrum ve Kanban için sade ajile aracı. | 858 | MPL-2.0 | `W` `SH` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/proje.md">bu kategorideki 170 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/proje.md">bu kategorideki 230 girdinin tamamı</a></div>
 
 ### Ekip iletişimi ve mesajlaşma
 
@@ -276,7 +278,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | Telegram (masaüstü) | [**Delta Chat**](https://github.com/deltachat/deltachat-desktop) | E-posta altyapısı üzerinde şifreli sohbet. | 1.7k | GPL-3.0 | `D` `Mob` |
 | WhatsApp | [**Session**](https://github.com/session-foundation/session-android) | Telefon numarası istemeyen, onion yönlendirmeli mesajlaşma. | 968 | GPL-3.0 | `Mob` `D` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/iletisim.md">bu kategorideki 227 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/iletisim.md">bu kategorideki 288 girdinin tamamı</a></div>
 
 ### Video konferans ve webinar
 
@@ -290,7 +292,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | Slido, Mentimeter | [**Claper**](https://github.com/ClaperCo/Claper) | Sunumlara canlı anket ve soru-cevap. | 835 | AGPL-3.0 | `W` `SH` |
 | Kahoot | [**ClassQuiz**](https://github.com/mawoka-myblock/ClassQuiz) | Canlı sınıf içi yarışmalar. | 739 | MPL-2.0 | `W` `SH` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/konferans.md">bu kategorideki 29 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/konferans.md">bu kategorideki 35 girdinin tamamı</a></div>
 
 ### E-posta, takvim ve bülten
 
@@ -310,7 +312,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | SimpleLogin, Firefox Relay | [**addy.io**](https://github.com/anonaddy/anonaddy) | Sınırsız e-posta takma adı ile gizlilik. | 5k | AGPL-3.0 | `W` `SH` |
 | Gmail (web arayüzü) | [**SnappyMail**](https://github.com/the-djmaze/snappymail) | Hızlı, modern web posta. | 1.8k | AGPL-3.0 | `W` `SH` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/eposta.md">bu kategorideki 180 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/eposta.md">bu kategorideki 229 girdinin tamamı</a></div>
 
 ### Bulut depolama ve dosya paylaşımı
 
@@ -330,9 +332,9 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | WeTransfer | [**PsiTransfer**](https://github.com/psi-4ward/psitransfer) | Hesapsız büyük dosya paylaşımı. | 2k | BSD-2-Clause | `W` `SH` |
 | Amazon S3, Google Cloud Storage | [**Garage**](https://git.deuxfleurs.fr/Deuxfleurs/garage) | Küçük kümeler için coğrafi dağıtık S3 depolama. | — | — | `SH` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/bulut.md">bu kategorideki 169 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/bulut.md">bu kategorideki 241 girdinin tamamı</a></div>
 
-### Medya sunucusu, fotoğraf ve kitap
+### Medya sunucuları, oynatıcılar ve fotoğraf
 
 | Yerine | Kullan | Ne işe yarar | Yıldız | Lisans | Tür |
 |---|---|---|--:|---|---|
@@ -342,16 +344,24 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | uTorrent, BitTorrent | [**qBittorrent**](https://github.com/qbittorrent/qBittorrent) | Reklamsız torrent istemcisi; web arayüzü. | 42k | Diğer | `D` `SH` |
 | YouTube uygulaması | [**NewPipe**](https://github.com/TeamNewPipe/NewPipe) | Reklamsız, Google servissiz YouTube istemcisi (Android). | 41k | GPL-3.0 | `Mob` `RE` |
 | Google Photos | [**PhotoPrism**](https://github.com/photoprism/photoprism) | Yapay zekâ destekli fotoğraf arşivi. | 40.5k | Diğer | `SH` `W` |
-| Kindle uygulaması | [**KOReader**](https://github.com/koreader/koreader) | E-mürekkep cihazlar için belge okuyucu. | 31.4k | AGPL-3.0 | `Mob` |
 | Google Photos | [**Ente**](https://github.com/ente/ente) | Uçtan uca şifreli fotoğraf yedekleme. | 30.6k | AGPL-3.0 | `Mob` `W` `SH` |
 | YouTube uygulaması | [**FreeTube**](https://github.com/FreeTubeApp/FreeTube) | Gizlilik odaklı masaüstü YouTube istemcisi. | 22.6k | AGPL-3.0 | `D` `RE` |
-| Kindle (kütüphane) | [**Calibre-Web**](https://github.com/janeczku/calibre-web) | Calibre kütüphanesine web arayüzü. | 18.6k | GPL-3.0 | `SH` `W` |
-| Audible | [**Audiobookshelf**](https://github.com/advplyr/audiobookshelf) | Sesli kitap ve podcast sunucusu. | 15.1k | GPL-3.0 | `SH` `Mob` `W` |
-| Kindle Unlimited, Comixology | [**Kavita**](https://github.com/Kareadita/Kavita) | Çizgi roman, manga ve e-kitap okuma sunucusu. | 12.2k | GPL-3.0 | `SH` `W` |
 | Spotify Podcast, Pocket Casts | [**AntennaPod**](https://github.com/AntennaPod/AntennaPod) | Android podcast yöneticisi. | 8.4k | GPL-3.0 | `Mob` |
 | Letterboxd, Goodreads | [**Ryot**](https://github.com/IgnisDa/ryot) | Film, dizi, kitap, oyun takibi tek yerde. | 3.7k | GPL-3.0 | `SH` `W` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/medya.md">bu kategorideki 791 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/medya.md">bu kategorideki 229 girdinin tamamı</a></div>
+
+### Kitap, çizgi roman ve okuma
+
+| Yerine | Kullan | Ne işe yarar | Yıldız | Lisans | Tür |
+|---|---|---|--:|---|---|
+| Kindle uygulaması | [**KOReader**](https://github.com/koreader/koreader) | E-mürekkep cihazlar için belge okuyucu. | 31.4k | AGPL-3.0 | `Mob` |
+| Adobe Digital Editions, Kindle masaüstü | [**Calibre**](https://github.com/kovidgoyal/calibre) | E-kitap kütüphanesi, dönüştürme ve okuyucu. | 26.5k | GPL-3.0 | `D` |
+| Kindle (kütüphane) | [**Calibre-Web**](https://github.com/janeczku/calibre-web) | Calibre kütüphanesine web arayüzü. | 18.6k | GPL-3.0 | `SH` `W` |
+| Audible | [**Audiobookshelf**](https://github.com/advplyr/audiobookshelf) | Sesli kitap ve podcast sunucusu. | 15.1k | GPL-3.0 | `SH` `Mob` `W` |
+| Kindle Unlimited, Comixology | [**Kavita**](https://github.com/Kareadita/Kavita) | Çizgi roman, manga ve e-kitap okuma sunucusu. | 12.2k | GPL-3.0 | `SH` `W` |
+
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/reading.md">bu kategorideki 239 girdinin tamamı</a></div>
 
 ### Parola ve kimlik yönetimi
 
@@ -359,7 +369,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 |---|---|---|--:|---|---|
 | 1Password Teams (sunucu) | [**Vaultwarden**](https://github.com/dani-garcia/vaultwarden) | Hafif, Bitwarden uyumlu Rust sunucu. | 71.7k | AGPL-3.0 | `SH` `RE` |
 | Auth0, Okta | [**Keycloak**](https://github.com/keycloak/keycloak) | Kurumsal SSO, OAuth2/OIDC/SAML kimlik sağlayıcı. | 38.1k | Apache-2.0 | `SH` |
-| Doppler, HashiCorp Vault | [**Infisical**](https://github.com/Infisical/infisical) | Ekipler için gizli anahtar yönetimi. | 30.8k | Diğer | `SH` `W` `CLI` |
+| Doppler, HashiCorp Vault | [**Infisical**](https://github.com/Infisical/infisical) | Ekipler için gizli anahtar yönetimi. | 30.9k | Diğer | `SH` `W` `CLI` |
 | 1Password, Dashlane | [**KeePassXC**](https://github.com/keepassxreboot/keepassxc) | Çevrimdışı yerel parola veritabanı. | 30.2k | Diğer | `D` |
 | Cloudflare Access | [**Authelia**](https://github.com/authelia/authelia) | Ters vekil önünde 2FA ve SSO kapısı. | 29.8k | Apache-2.0 | `SH` |
 | Okta, Azure AD | [**authentik**](https://github.com/goauthentik/authentik) | Esnek kimlik sağlayıcı ve SSO. | 26.5k | Diğer | `SH` |
@@ -372,7 +382,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | 1Password, Proton Pass | [**Padloc**](https://github.com/padloc/padloc) | Sade, ekip paylaşımlı parola yöneticisi. | 2.9k | Diğer | `W` `SH` |
 | Authy | [**2FAS**](https://github.com/twofas/2fas-android) | Yedeklemeli 2FA uygulaması. | 1.6k | GPL-3.0 | `Mob` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/parola.md">bu kategorideki 90 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/parola.md">bu kategorideki 133 girdinin tamamı</a></div>
 
 ### VPN, ağ ve uzak erişim
 
@@ -400,7 +410,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | Citrix, VMware Horizon | [**Apache Guacamole**](https://github.com/apache/guacamole-server) | İstemcisiz, tarayıcı içi uzak masaüstü ağ geçidi. | 4.1k | Apache-2.0 | `W` `SH` |
 | Royal TS, Remote Desktop Manager | [**Remmina**](https://gitlab.com/Remmina/Remmina) | RDP, VNC, SSH, SPICE istemcisi (Linux). | — | — | `D` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/ag.md">bu kategorideki 412 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/ag.md">bu kategorideki 502 girdinin tamamı</a></div>
 
 ### Güvenlik ve gizlilik
 
@@ -425,7 +435,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | Splunk | [**Security Onion**](https://github.com/Security-Onion-Solutions/securityonion) | Tehdit avı, ağ güvenliği izleme dağıtımı. | 5k | Diğer | `SH` |
 | Nessus, Qualys | [**OpenVAS**](https://github.com/greenbone/openvas-scanner) | Ağ açık tarayıcısı. | 5k | GPL-2.0 | `SH` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/guvenlik.md">bu kategorideki 254 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/guvenlik.md">bu kategorideki 337 girdinin tamamı</a></div>
 
 ### Yedekleme ve kurtarma
 
@@ -441,7 +451,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | Norton Ghost, Macrium Reflect | [**Clonezilla**](https://github.com/stevenshiau/clonezilla) | Disk klonlama ve imaj alma. | 1k | GPL-2.0 | `D` |
 | Veeam (sunucu yedekleme) | [**UrBackup**](https://github.com/uroni/urbackup_backend) | İstemci-sunucu ağ yedekleme sistemi. | 956 | AGPL-3.0 | `SH` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/yedek.md">bu kategorideki 9 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/yedek.md">bu kategorideki 54 girdinin tamamı</a></div>
 
 ### Sistem araçları ve sanallaştırma
 
@@ -451,7 +461,6 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | DisplayFusion, Bulk Rename Utility Pro | [**PowerToys**](https://github.com/microsoft/PowerToys) | FancyZones, renk seçici, toplu yeniden adlandırma ve fazlası. | 141.5k | MIT | `D` |
 | UltraISO, PowerISO | [**Ventoy**](https://github.com/ventoy/Ventoy) | Çoklu ISO'yu tek USB'den önyükleme. | 81.2k | GPL-3.0 | `D` |
 | Task Manager Pro, iStat Menus | [**btop**](https://github.com/aristocratos/btop) | Terminalde şık kaynak izleyici. | 35.6k | Apache-2.0 | `CLI` |
-| Docker Desktop (macOS) | [**Colima**](https://github.com/abiosoft/colima) | macOS/Linux için hafif konteyner çalışma ortamı. | 31.9k | MIT | `CLI` |
 | Synergy, ShareMouse | [**Deskflow**](https://github.com/deskflow/deskflow) | Tek klavye/fareyi birden çok bilgisayarda paylaş (Synergy çekirdeği). | 31.8k | GPL-2.0 | `D` |
 | Magnet, Rectangle Pro | [**Rectangle**](https://github.com/rxhanson/Rectangle) | macOS pencere döşeme kısayolları. | 30.4k | Diğer | `D` |
 | Bartender | [**Ice**](https://github.com/jordanbaird/Ice) | macOS menü çubuğu öğe yöneticisi. | 30.1k | GPL-3.0 | `D` |
@@ -460,9 +469,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | Alfred, Raycast (Windows) | [**Flow Launcher**](https://github.com/Flow-Launcher/Flow.Launcher) | Windows için hızlı başlatıcı ve dosya arama. | 16.1k | MIT | `D` |
 | VMware Workstation | [**QEMU**](https://github.com/qemu/qemu) | Donanım emülatörü ve KVM sanallaştırıcı. | 14.1k | Diğer | `CLI` |
 | MSI Afterburner (izleme) | [**MangoHud**](https://github.com/flightlessmango/MangoHud) | Oyunlarda FPS, sıcaklık, yük göstergesi. | 9.3k | MIT | `D` |
-| Docker Desktop | [**Podman Desktop**](https://github.com/podman-desktop/podman-desktop) | Konteyner ve Kubernetes için masaüstü arayüz. | 8.2k | Apache-2.0 | `D` |
 | WinRAR, WinZip | [**PeaZip**](https://github.com/peazip/PeaZip) | 200+ biçim, şifreli arşiv; şık arayüz. | 8.2k | LGPL-3.0 | `D` |
-| Docker Desktop | [**Rancher Desktop**](https://github.com/rancher-sandbox/rancher-desktop) | Masaüstünde konteyner yönetimi ve Kubernetes. | 7.4k | Apache-2.0 | `D` |
 | WinDirStat Pro, DaisyDisk | [**gdu**](https://github.com/dundee/gdu) | Hızlı disk kullanım çözümleyici. | 6.2k | MIT | `CLI` |
 | WinRAR, WinZip | [**7-Zip**](https://github.com/ip7z/7zip) | Yüksek sıkıştırma oranlı arşivleyici. | 4.6k | — | `D` `CLI` |
 | Everything Pro, Listary | [**FSearch**](https://github.com/cboxdoerfer/fsearch) | Linux için anlık dosya adı arama. | 4.6k | GPL-2.0 | `D` |
@@ -475,7 +482,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | Partition Magic, EaseUS Partition | [**GParted**](https://gitlab.gnome.org/GNOME/gparted) | Disk bölümü oluşturma, taşıma, boyutlandırma. | — | — | `D` |
 | UltraISO | [**Impression**](https://gitlab.com/adhami3310/Impression) | Sade önyüklenebilir USB oluşturucu. | — | — | `D` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/sistem.md">bu kategorideki 380 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/sistem.md">bu kategorideki 557 girdinin tamamı</a></div>
 
 ### Kod editörü ve geliştirici araçları
 
@@ -510,7 +517,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | Qt Creator (ticari), CLion | [**KDevelop**](https://github.com/KDE/kdevelop) | C/C++, Python, PHP için IDE. | 599 | Diğer | `D` |
 | Kaleidoscope, Beyond Compare | [**Meld**](https://gitlab.gnome.org/GNOME/meld) | Dosya ve klasör karşılaştırma, birleştirme. | — | — | `D` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/editor.md">bu kategorideki 420 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/editor.md">bu kategorideki 480 girdinin tamamı</a></div>
 
 ### Git barındırma ve CI/CD
 
@@ -518,61 +525,71 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 |---|---|---|--:|---|---|
 | GitHub Actions (yerel test) | [**act**](https://github.com/nektos/act) | GitHub Actions iş akışlarını yerelde çalıştır. | 72.8k | MIT | `CLI` |
 | GitHub, Bitbucket | [**Gitea**](https://github.com/go-gitea/gitea) | Hafif self-host git servisi; Actions uyumlu CI. | 59.3k | MIT | `W` `SH` |
-| Docker Hub, Artifactory | [**Harbor**](https://github.com/goharbor/harbor) | İmzalı, taranmış konteyner imaj kayıt defteri. | 29.8k | Apache-2.0 | `SH` `W` |
 | CircleCI, GitHub Actions | [**Jenkins**](https://github.com/jenkinsci/jenkins) | Binlerce eklentili otomasyon sunucusu. | 26.8k | MIT | `SH` `W` |
-| Argo CD Enterprise, Harness | [**Argo CD**](https://github.com/argoproj/argo-cd) | Kubernetes için GitOps sürekli teslim. | 24.7k | Apache-2.0 | `SH` |
 | Renovate Pro, Dependabot | [**Renovate**](https://github.com/renovatebot/renovate) | Bağımlılık güncelleme PR'larını otomatikleştirir. | 23.3k | AGPL-3.0 | `CLI` `SH` |
 | SonarQube Enterprise, CodeClimate | [**Semgrep**](https://github.com/semgrep/semgrep) | Hızlı statik analiz ve güvenlik kuralları. | 18k | LGPL-2.1 | `CLI` |
 | JFrog Artifactory | [**Verdaccio**](https://github.com/verdaccio/verdaccio) | Özel npm kayıt defteri ve vekil. | 18k | MIT | `SH` |
 | GitHub | [**OneDev**](https://github.com/theonedev/onedev) | Yerleşik CI/CD ve kod arama ile git sunucusu. | 15.4k | MIT | `W` `SH` |
-| Harness, Spinnaker | [**Flux**](https://github.com/fluxcd/flux2) | GitOps araç takımı. | 8.6k | Apache-2.0 | `SH` |
 | CircleCI, Travis CI | [**Woodpecker CI**](https://github.com/woodpecker-ci/woodpecker) | Basit, konteyner tabanlı CI motoru. | 8.3k | Apache-2.0 | `SH` |
 | CircleCI | [**Concourse**](https://github.com/concourse/concourse) | Boru hattı odaklı CI. | 7.9k | Apache-2.0 | `SH` |
 | GitHub | [**Forgejo**](https://codeberg.org/forgejo/forgejo) | Topluluk yönetimli Gitea çatallaması; federasyon hedefli. | — | — | `W` `SH` |
 | GitHub Enterprise | [**GitLab CE**](https://gitlab.com/gitlab-org/gitlab-foss) | Tam DevOps platformu: git, CI/CD, issue, registry. | — | — | `W` `SH` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/git-ci.md">bu kategorideki 29 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/git-ci.md">bu kategorideki 227 girdinin tamamı</a></div>
 
-### Backend, veritabanı ve barındırma
+### Backend, veritabanı ve arama
 
 | Yerine | Kullan | Ne işe yarar | Yıldız | Lisans | Tür |
 |---|---|---|--:|---|---|
 | Firebase | [**Supabase**](https://github.com/supabase/supabase) | Postgres, kimlik, depolama, gerçek zamanlı, edge fonksiyonlar. | 115.5k | Apache-2.0 | `SH` `W` |
-| Heroku, Vercel, Netlify | [**Coolify**](https://github.com/coollabsio/coolify) | Kendi sunucunda Heroku/Vercel deneyimi. | 66.8k | Apache-2.0 | `SH` `W` |
 | Algolia | [**Meilisearch**](https://github.com/meilisearch/meilisearch) | Yazarken anında sonuç veren arama motoru. | 60k | Diğer | `SH` |
 | Firebase | [**Appwrite**](https://github.com/appwrite/appwrite) | Web ve mobil için eksiksiz backend sunucusu. | 58.6k | BSD-3-Clause | `SH` |
 | Snowflake, BigQuery | [**ClickHouse**](https://github.com/ClickHouse/ClickHouse) | Sütun tabanlı analitik veritabanı. | 51.2k | Apache-2.0 | `SH` |
 | Snowflake (yerel analiz) | [**DuckDB**](https://github.com/duckdb/duckdb) | Gömülü, süper hızlı analitik SQL motoru. | 43.4k | MIT | `CLI` |
-| Docker Desktop (yönetim), Portainer BE | [**Portainer CE**](https://github.com/portainer/portainer) | Docker ve Kubernetes yönetim arayüzü. | 38.9k | Zlib | `SH` `W` |
-| Vercel, Railway | [**Dokploy**](https://github.com/Dokploy/dokploy) | Docker Compose ve uygulamalar için dağıtım platformu. | 38.7k | Diğer | `SH` `W` |
 | Pinecone, Weaviate Cloud | [**Qdrant**](https://github.com/qdrant/qdrant) | Vektör arama veritabanı. | 35.7k | Apache-2.0 | `SH` |
-| Heroku | [**Dokku**](https://github.com/dokku/dokku) | git push ile dağıtım yapan mini PaaS. | 32.2k | MIT | `SH` `CLI` |
 | Hasura Cloud | [**Hasura GraphQL Engine**](https://github.com/hasura/graphql-engine) | Veritabanından anında GraphQL API. | 32.1k | Apache-2.0 | `SH` |
 | Redis | [**Dragonfly**](https://github.com/dragonflydb/dragonfly) | Redis/Memcached uyumlu yüksek başarımlı bellek içi veri deposu. | 32k | Diğer | `SH` |
-| Terraform (BSL) | [**OpenTofu**](https://github.com/opentofu/opentofu) | Terraform'un açık lisanslı çatallaması. | 31k | MPL-2.0 | `CLI` |
 | Pinecone | [**Chroma**](https://github.com/chroma-core/chroma) | Yapay zekâ uygulamaları için gömülü vektör veritabanı. | 29.8k | Apache-2.0 | `SH` |
 | Redis (lisans değişikliği sonrası) | [**Valkey**](https://github.com/valkey-io/valkey) | Linux Vakfı çatısı altındaki BSD lisanslı Redis çatallaması. | 27.9k | BSD-3-Clause | `SH` |
 | Algolia | [**Typesense**](https://github.com/typesense/typesense) | Yazım hatası toleranslı hızlı arama. | 27.2k | GPL-3.0 | `SH` |
-| AWS Lambda | [**OpenFaaS**](https://github.com/openfaas/faas) | Kubernetes üzerinde sunucusuz fonksiyonlar. | 26.3k | Diğer | `SH` |
-| Terraform Cloud | [**Pulumi**](https://github.com/pulumi/pulumi) | Gerçek programlama dilleriyle altyapı kodu. | 25.9k | Apache-2.0 | `CLI` |
 | Bitly | [**Dub**](https://github.com/dubinc/dub.link) | Modern bağlantı yönetimi ve analizi. | 25.2k | Diğer | `SH` `W` |
 | Oracle, SQL Server | [**PostgreSQL**](https://github.com/postgres/postgres) | Gelişmiş ilişkisel veritabanı. | 23k | Diğer | `SH` |
 | Firebase, Parse | [**Parse Server**](https://github.com/parse-community/parse-server) | Node.js tabanlı uygulama backend'i. | 21.4k | Apache-2.0 | `SH` |
 | Kafka (Confluent Cloud) | [**NATS**](https://github.com/nats-io/nats-server) | Hafif, yüksek başarımlı mesajlaşma sistemi. | 21.2k | Apache-2.0 | `SH` |
 | cPanel | [**Cockpit**](https://github.com/cockpit-project/cockpit) | Linux sunucu için modern web arayüzü. | 15.4k | — | `SH` `W` |
-| Heroku, Render | [**CapRover**](https://github.com/caprover/caprover) | Docker tabanlı tek tıkla uygulama sunucusu. | 15.2k | Diğer | `SH` `W` |
-| Ansible Tower | [**Semaphore UI**](https://github.com/semaphoreui/semaphore) | Ansible, Terraform, OpenTofu için web arayüzü. | 14.5k | MIT | `SH` `W` |
 | LaunchDarkly | [**Unleash**](https://github.com/Unleash/unleash) | Özellik bayrakları ve kademeli yayın. | 14.3k | AGPL-3.0 | `SH` `W` |
 | Elastic Cloud | [**OpenSearch**](https://github.com/opensearch-project/OpenSearch) | Elasticsearch çatallaması; arama ve günlük analizi. | 14.1k | Apache-2.0 | `SH` |
 | MongoDB Atlas | [**FerretDB**](https://github.com/FerretDB/FerretDB) | Postgres üzerinde MongoDB uyumlu veritabanı. | 11.1k | Apache-2.0 | `SH` |
 | LaunchDarkly | [**Flagsmith**](https://github.com/Flagsmith/flagsmith) | Özellik bayrakları ve uzaktan yapılandırma. | 10.4k | BSD-3-Clause | `SH` `W` |
-| LocalStack Pro | [**Moto**](https://github.com/getmoto/moto) | AWS servislerini testlerde ve yerel sunucuda taklit eder. | 8.8k | Apache-2.0 | `CLI` |
 | LaunchDarkly, Optimizely | [**GrowthBook**](https://github.com/growthbook/growthbook) | Özellik bayrakları ve A/B testi. | 8.7k | Diğer | `SH` `W` |
 | cPanel (sistem yönetimi) | [**Webmin**](https://github.com/webmin/webmin) | Linux sunucuyu tarayıcıdan yönetme. | 6.1k | BSD-3-Clause | `SH` `W` |
 | Bitly, Rebrandly | [**Shlink**](https://github.com/shlinkio/shlink) | Kendi alan adınla URL kısaltıcı ve istatistik. | 5.5k | MIT | `SH` |
 | cPanel, Plesk | [**HestiaCP**](https://github.com/hestiacp/hestiacp) | Web, e-posta, DNS barındırma kontrol paneli. | 4.6k | GPL-3.0 | `SH` `W` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/backend.md">bu kategorideki 53 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/backend.md">bu kategorideki 235 girdinin tamamı</a></div>
+
+### Bulut, konteyner ve DevOps
+
+| Yerine | Kullan | Ne işe yarar | Yıldız | Lisans | Tür |
+|---|---|---|--:|---|---|
+| Heroku, Vercel, Netlify | [**Coolify**](https://github.com/coollabsio/coolify) | Kendi sunucunda Heroku/Vercel deneyimi. | 66.9k | Apache-2.0 | `SH` `W` |
+| Docker Desktop (yönetim), Portainer BE | [**Portainer CE**](https://github.com/portainer/portainer) | Docker ve Kubernetes yönetim arayüzü. | 38.9k | Zlib | `SH` `W` |
+| Vercel, Railway | [**Dokploy**](https://github.com/Dokploy/dokploy) | Docker Compose ve uygulamalar için dağıtım platformu. | 38.7k | Diğer | `SH` `W` |
+| Heroku | [**Dokku**](https://github.com/dokku/dokku) | git push ile dağıtım yapan mini PaaS. | 32.2k | MIT | `SH` `CLI` |
+| Docker Desktop (macOS) | [**Colima**](https://github.com/abiosoft/colima) | macOS/Linux için hafif konteyner çalışma ortamı. | 31.9k | MIT | `CLI` |
+| Terraform (BSL) | [**OpenTofu**](https://github.com/opentofu/opentofu) | Terraform'un açık lisanslı çatallaması. | 31k | MPL-2.0 | `CLI` |
+| Docker Hub, Artifactory | [**Harbor**](https://github.com/goharbor/harbor) | İmzalı, taranmış konteyner imaj kayıt defteri. | 29.8k | Apache-2.0 | `SH` `W` |
+| AWS Lambda | [**OpenFaaS**](https://github.com/openfaas/faas) | Kubernetes üzerinde sunucusuz fonksiyonlar. | 26.3k | Diğer | `SH` |
+| Terraform Cloud | [**Pulumi**](https://github.com/pulumi/pulumi) | Gerçek programlama dilleriyle altyapı kodu. | 25.9k | Apache-2.0 | `CLI` |
+| Argo CD Enterprise, Harness | [**Argo CD**](https://github.com/argoproj/argo-cd) | Kubernetes için GitOps sürekli teslim. | 24.7k | Apache-2.0 | `SH` |
+| Heroku, Render | [**CapRover**](https://github.com/caprover/caprover) | Docker tabanlı tek tıkla uygulama sunucusu. | 15.2k | Diğer | `SH` `W` |
+| Ansible Tower | [**Semaphore UI**](https://github.com/semaphoreui/semaphore) | Ansible, Terraform, OpenTofu için web arayüzü. | 14.5k | MIT | `SH` `W` |
+| LocalStack Pro | [**Moto**](https://github.com/getmoto/moto) | AWS servislerini testlerde ve yerel sunucuda taklit eder. | 8.8k | Apache-2.0 | `CLI` |
+| Harness, Spinnaker | [**Flux**](https://github.com/fluxcd/flux2) | GitOps araç takımı. | 8.6k | Apache-2.0 | `SH` |
+| Docker Desktop | [**Podman Desktop**](https://github.com/podman-desktop/podman-desktop) | Konteyner ve Kubernetes için masaüstü arayüz. | 8.2k | Apache-2.0 | `D` |
+| Docker Desktop | [**Rancher Desktop**](https://github.com/rancher-sandbox/rancher-desktop) | Masaüstünde konteyner yönetimi ve Kubernetes. | 7.4k | Apache-2.0 | `D` |
+
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/devops.md">bu kategorideki 315 girdinin tamamı</a></div>
 
 ### Sunucu izleme, günlük ve analitik
 
@@ -602,7 +619,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | Looker Studio | [**Evidence**](https://github.com/evidence-dev/evidence) | SQL + Markdown ile kod olarak BI raporları. | 7.2k | MIT | `W` `CLI` |
 | Sentry (SaaS), Bugsnag | [**GlitchTip**](https://gitlab.com/glitchtip/glitchtip-backend) | Sentry SDK'larıyla uyumlu hata takibi. | — | — | `SH` `W` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/izleme.md">bu kategorideki 60 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/izleme.md">bu kategorideki 182 girdinin tamamı</a></div>
 
 ### No-code, form ve otomasyon
 
@@ -626,7 +643,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | Linktree | [**LittleLink**](https://github.com/sethcottle/littlelink) | Tek sayfalık bağlantı listesi. | 3.1k | MIT | `W` |
 | Airtable | [**Baserow**](https://gitlab.com/baserow/baserow) | Kodsuz veritabanı ve uygulama oluşturucu. | — | — | `SH` `W` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/nocode.md">bu kategorideki 55 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/nocode.md">bu kategorideki 77 girdinin tamamı</a></div>
 
 ### Web sitesi, CMS ve e-ticaret
 
@@ -652,7 +669,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | Gumroad | [**Hi.Events**](https://github.com/HiEventsDev/Hi.Events) | Etkinlik bilet satışı ve yönetimi. | 4.2k | Diğer | `SH` `W` |
 | Eventbrite | [**pretix**](https://github.com/pretix/pretix) | Bilet satış ve giriş kontrolü. | 2.6k | Diğer | `SH` `W` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/cms.md">bu kategorideki 64 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/cms.md">bu kategorideki 87 girdinin tamamı</a></div>
 
 ### CRM, ERP, finans ve insan kaynakları
 
@@ -678,7 +695,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | BambooHR | [**OrangeHRM**](https://github.com/orangehrm/orangehrm) | İnsan kaynakları yönetimi. | 1.2k | GPL-3.0 | `SH` `W` |
 | Greenhouse, Lever | [**OpenCATS**](https://github.com/opencats/OpenCATS) | İşe alım ve aday takip sistemi. | 789 | Diğer | `SH` `W` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/is.md">bu kategorideki 304 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/is.md">bu kategorideki 333 girdinin tamamı</a></div>
 
 ### Yapay zekâ ve makine öğrenimi
 
@@ -690,7 +707,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | OpenAI Assistants, Botpress Cloud | [**Dify**](https://github.com/langgenius/dify) | LLM uygulamaları ve ajanlar için görsel platform. | 162k | Diğer | `SH` `W` |
 | ChatGPT arayüzü | [**Open WebUI**](https://github.com/open-webui/open-webui) | Ollama ve OpenAI uyumlu API'ler için zengin sohbet arayüzü. | 159.7k | Diğer | `SH` `W` |
 | Midjourney, DALL·E | [**ComfyUI**](https://github.com/Comfy-Org/ComfyUI) | Düğüm tabanlı Stable Diffusion/Flux görsel üretimi. | 148.9k | GPL-3.0 | `SH` `W` |
-| OpenAI API (yerel) | [**llama.cpp**](https://github.com/ggml-org/llama.cpp) | GGUF modellerini CPU/GPU'da verimli çalıştıran motor. | 136.4k | MIT | `CLI` `SH` |
+| OpenAI API (yerel) | [**llama.cpp**](https://github.com/ggml-org/llama.cpp) | GGUF modellerini CPU/GPU'da verimli çalıştıran motor. | 136.5k | MIT | `CLI` `SH` |
 | Otter.ai, Rev | [**Whisper**](https://github.com/openai/whisper) | Çok dilli konuşma tanıma modeli. | 113.6k | MIT | `CLI` |
 | MATLAB Deep Learning Toolbox | [**PyTorch**](https://github.com/pytorch/pytorch) | Derin öğrenme çatısı. | 105.7k | Diğer | `CLI` |
 | OpenAI API (sunucu) | [**vLLM**](https://github.com/vllm-project/vllm) | Yüksek verimli LLM sunma motoru. | 97.7k | Apache-2.0 | `SH` |
@@ -714,7 +731,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | ElevenLabs | [**Piper**](https://github.com/OHF-Voice/piper1-gpl) | Hızlı, yerel metinden sese (Türkçe ses var). | 6.4k | GPL-3.0 | `CLI` |
 | ElevenLabs (ses klonlama) | [**GPT-SoVITS**](https://github.com/RVC-Boss/GPT-SoVITS) | Birkaç saniyelik örnekle ses klonlama. | 53 | MIT | `SH` `W` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/ai.md">bu kategorideki 60 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/ai.md">bu kategorideki 227 girdinin tamamı</a></div>
 
 ### Bilim, mühendislik ve eğitim
 
@@ -751,7 +768,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | Altium, OrCAD, Eagle | [**KiCad**](https://gitlab.com/kicad/code/kicad) | Şema ve PCB tasarımı; profesyonel düzey. | — | — | `D` |
 | MATLAB, Simulink | [**Scilab**](https://gitlab.com/scilab/scilab) | Sayısal hesap ve Xcos ile blok diyagram simülasyonu. | — | — | `D` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/bilim.md">bu kategorideki 430 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/bilim.md">bu kategorideki 493 girdinin tamamı</a></div>
 
 ### Oyun geliştirme ve oyun araçları
 
@@ -789,7 +806,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | FMOD, Wwise (efekt üretimi) | [**jsfxr**](https://github.com/chr15m/jsfxr) | Retro oyun ses efekti üreteci. | 472 | Unlicense | `W` |
 | The Elder Scrolls III: Morrowind (özgün motor) | [**OpenMW**](https://gitlab.com/OpenMW/openmw) | Açık motor yeniden yazımı; özgün oyun dosyaları gerekir. | — | — | `D` `RE` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/oyun.md">bu kategorideki 157 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/oyun.md">bu kategorideki 182 girdinin tamamı</a></div>
 
 ### Sosyal medya ve topluluk
 
@@ -799,7 +816,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | Twitter/X | [**Mastodon**](https://github.com/mastodon/mastodon) | Federasyonlu, reklamsız mikroblog ağı. | 50.6k | AGPL-3.0 | `SH` `W` `Mob` |
 | vBulletin, Circle.so | [**Discourse**](https://github.com/discourse/discourse) | Modern topluluk forumu. | 48.1k | GPL-2.0 | `SH` `W` |
 | Google Chrome | [**Zen Browser**](https://github.com/zen-browser/desktop) | Firefox tabanlı, dikey sekmeli şık tarayıcı. | 46.1k | MPL-2.0 | `D` |
-| Hootsuite, Buffer | [**Postiz**](https://github.com/gitroomhq/postiz-app) | Sosyal medya gönderisi planlama. | 42.5k | AGPL-3.0 | `SH` `W` |
+| Hootsuite, Buffer | [**Postiz**](https://github.com/gitroomhq/postiz-app) | Sosyal medya gönderisi planlama. | 42.6k | AGPL-3.0 | `SH` `W` |
 | Google Search | [**SearXNG**](https://github.com/searxng/searxng) | Gizlilik dostu üst arama motoru. | 40k | AGPL-3.0 | `SH` `W` |
 | Google Chrome | [**Ungoogled Chromium**](https://github.com/ungoogled-software/ungoogled-chromium) | Google servislerinden arındırılmış Chromium. | 28.4k | BSD-3-Clause | `D` |
 | Twitter/X | [**Bluesky Social App**](https://github.com/bluesky-social/social-app) | AT Protocol tabanlı açık sosyal ağ istemcisi. | 18.4k | MIT | `W` `Mob` |
@@ -811,7 +828,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | vBulletin, XenForo | [**Flarum**](https://github.com/flarum/framework) | Hafif, şık forum yazılımı. | 6.8k | MIT | `SH` `W` |
 | Facebook Events, Meetup | [**Mobilizon**](https://framagit.org/framasoft/mobilizon) | Federasyonlu etkinlik ve grup platformu. | — | — | `SH` `W` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/sosyal.md">bu kategorideki 113 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/sosyal.md">bu kategorideki 128 girdinin tamamı</a></div>
 
 ### Ev otomasyonu ve kendi sunucun
 
@@ -833,7 +850,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | SmartThings | [**openHAB**](https://github.com/openhab/openhab-core) | Üreticiden bağımsız ev otomasyonu. | 1.2k | EPL-2.0 | `SH` `W` |
 | Alexa, Siri | [**Home Assistant Assist (Wyoming)**](https://github.com/OHF-Voice/wyoming) | Yerel sesli asistan protokolü. | 422 | MIT | `SH` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/ev.md">bu kategorideki 251 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/ev.md">bu kategorideki 164 girdinin tamamı</a></div>
 
 ### Çeviri ve yerelleştirme
 
@@ -845,7 +862,7 @@ Her biri yerine geçtiği ücretli ürünle eşleştirildi ve elle açıklandı.
 | Poedit Pro | [**Lokalize**](https://github.com/KDE/lokalize) | Gettext/XLIFF çeviri editörü. | 32 | — | `D` |
 | SDL Trados | [**OmegaT**](https://sourceforge.net/projects/omegat/) | Çeviri belleği (CAT) aracı. | — | — | `D` |
 
-<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/yerel.md">bu kategorideki 33 girdinin tamamı</a></div>
+<div align="right"><a href="#tam-katalog">başa dön</a> · <a href="catalog/yerel.md">bu kategorideki 50 girdinin tamamı</a></div>
 
 ### Donanım ve üretici uygulamaları
 

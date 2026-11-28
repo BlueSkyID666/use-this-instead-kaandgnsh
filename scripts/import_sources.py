@@ -106,10 +106,10 @@ RULES = [
     ('photo-galler', 'medya'),
     ('gallery', 'medya'),
     ('podcast', 'medya'),
-    ('audiobook', 'medya'),
-    ('ebook', 'medya'),
-    ('e-book', 'medya'),
-    ('reading', 'medya'),
+    ('audiobook', 'reading'),
+    ('ebook', 'reading'),
+    ('e-book', 'reading'),
+    ('reading', 'reading'),
     ('player', 'medya'),
     ('radio', 'medya'),
     ('tv', 'medya'),
@@ -210,7 +210,7 @@ RULES = [
     ('learning', 'bilim'),
     ('datavisualization', 'bilim'),
     ('genealogy', 'bilim'),
-    ('library', 'medya'),
+    ('library', 'reading'),
     ('religion', 'utility'),
     ('webbrowser', 'internet'),
     ('browser', 'internet'),
@@ -243,6 +243,76 @@ RULES = [
     ('utility', 'utility'),
 ]
 
+# Broad container categories: their mapping is only a fallback when the name/description says nothing clearer.
+GENERIC = {"network", "remote access", "remoteaccess", "connectivity", "media", "audio", "video", "graphics", "office",
+           "monitor", "development", "internet", "system", "settings", "utility", "player", "viewer", "miscellaneous",
+           "timer", "clock", "alarm", "stopwatch", "calculator"}
+
+# Ordered (regex, category) rules over "name + description"; first match wins. Used when the source category is
+# missing or generic. Order resolves ambiguity: e.g. "game server" -> gaming tools before "game" -> games,
+# "docker image" -> DevOps before "image" -> graphics.
+TEXT_RULES = [(re.compile(p, re.I), c) for p, c in [
+    (r"\b(terminal emulators?|termux)\b", "cli"),
+    (r"\b(emulators?|game servers?|game launchers?|minecraft launcher|mod managers?|steam|proton-ge|wine prefix\w*)\b", "oyun"),
+    (r"\b(games?|puzzles?|roguelike|arcade|chess|sudoku|solitaire|platformer|rpg|tetris|minesweeper|crossword|doom)\b", "games"),
+    (r"\b(llms?|large language models?|ai agents?|coding agents?|mcp|chatgpt|openai|ollama|gpt|machine learning|"
+     r"neural|stable diffusion|whisper|speech[- ]to[- ]text|text[- ]to[- ]speech|ai[- ]powered|\bai\b)", "ai"),
+    (r"\b(passwords?|2fa|totp|one[- ]time passwords?|authenticator|keepass|bitwarden|passkeys?)\b", "parola"),
+    (r"\b(backups?|snapshots?|disaster recovery|data recovery|undelete)\b", "yedek"),
+    (r"\b(screenshots?|screen ?recorder|screen recording|screencast\w*|screen capture|livestream\w*|obs studio)\b", "kayit"),
+    (r"\b(3d|cad|meshes|blender|stl|slicer|voxel)\b", "3d"),
+    (r"\b(diagrams?|whiteboard|wireframes?|mockups?|ui design|icons?|fonts?|typefaces?|colou?r picker|palettes?)\b", "tasarim"),
+    (r"\b(e-?books?|epub|comics?|manga|audiobooks?|book reader|reading list|kindle|kobo|bible|quran)\b", "reading"),
+    (r"\b(mastodon|fediverse|activitypub|lemmy|reddit|twitter|bluesky|social network\w*|forums?)\b", "sosyal"),
+    (r"\b(video ?calls?|video conferenc\w*|webrtc|voip|sip (client|server|phone|protocol))\b", "konferans"),
+    (r"\b(e-?mails?|imap|smtp|mailbox|calendars?|caldav|carddav|contacts)\b", "eposta"),
+    (r"\b(chat|messag\w*|messenger|irc|xmpp|matrix|telegram|slack|discord|whatsapp)\b", "iletisim"),
+    (r"\b(git|github|gitlab|commits?|ci/cd|continuous integration|pull requests?|code review)\b", "git-ci"),
+    (r"\b(kubernetes|k8s|kubectl|helm|docker|containers?|terraform|ansible|aws|azure|gcp|google cloud|"
+     r"serverless|infrastructure as code|deployments?|devops|cloudformation|nomad|podman|clusters?)\b", "devops"),
+    (r"\b(databases?|sql|postgres\w*|mysql|mariadb|sqlite|redis|mongodb|orm|graphql|elasticsearch|kafka|"
+     r"message queue|key-value)\b", "backend"),
+    (r"\b(monitor\w*|metrics|observability|log (management|aggregation|analysis|shipper|viewer|files?)|logging|tracing|"
+     r"prometheus|grafana|uptime|alerting)\b", "izleme"),
+    (r"\b(compilers?|interpreters?|programming languages?|language server|lsp|runtimes?|package managers?|"
+     r"dependency manager|build (system|tool)s?|linters?|formatters?|static analysis|type ?checker|debuggers?|"
+     r"transpil\w*|webassembly|wasm|repl|version manager|test runner|testing framework|unit tests?|bytecode|"
+     r"build automation|test automation)\b", "lang"),
+    (r"\b(security|vulnerabilit\w*|malware|antivirus|encrypt\w*|decrypt\w*|pentest\w*|penetration|exploits?|"
+     r"forensics?|fuzz(ing|er)|secrets?|tracker blocker|ad ?block\w*|firewall)\b", "guvenlik"),
+    (r"\b(videos?|ffmpeg|subtitles?|transcod\w*|youtube|movies?|iptv)\b", "video"),
+    (r"\b(audio|music|sound|mp3|flac|synth\w*|midi|podcasts?|radio|songs?|playlists?|equali[sz]er)\b", "ses"),
+    (r"\b(images?|photos?|photograph\w*|pictures?|svg|png|jpe?g|gif|raster|drawing|paint\w*|pixel|camera|wallpapers?)\b", "grafik"),
+    (r"\b(pdf|spreadsheets?|csv|documents?|office|word processor|presentations?|slides|latex|markdown|ocr|typesetting)\b", "ofis"),
+    (r"\b(sync\w*|file sharing|share files|file transfer|s3|webdav|cloud storage|nextcloud|dropbox|torrents?|"
+     r"bittorrent|p2p)\b", "bulut"),
+    (r"\b(notes|note-taking|notebooks?|knowledge base|bookmarks?|rss|atom feeds?|feed readers?|journal|diary|"
+     r"flashcards?|wiki|outliner)\b", "notlar"),
+    (r"\b(tasks|task (manager|list|tracker)s?|to-?do\w*|kanban|project management|time track\w*|habits?|pomodoro|"
+     r"productivity)\b", "proje"),
+    (r"\b(financ\w*|budget\w*|expenses?|invoices?|accounting|banking|cryptocurrenc\w*|bitcoin|blockchain|"
+     r"ethereum|wallets?|stocks?|inventory|crm|erp|recipes?|shopping)\b", "is"),
+    (r"\b(fitness|workouts?|gym|exercises?|health|diet|calories|meditat\w*|sleep tracker|medication|period tracker)\b", "health"),
+    (r"\b(maps?|gps|navigation|weather|public transport|transit|travel|geocod\w*|openstreetmap|osm)\b", "maps"),
+    (r"\b(translat\w*|locali[sz]ation|i18n|dictionar\w*|language learning)\b", "yerel"),
+    (r"\b(home assistant|smart home|home automation|iot|mqtt|zigbee|network video recorder|sensors?)\b", "ev"),
+    (r"\b(shells?|terminals?|tmux|bash|zsh|fish|prompts?|tui|command-line interface|cli)\b", "cli"),
+    (r"\b(automation|workflows?|no-code|low-code|form builder|surveys?|polls?)\b", "nocode"),
+    (r"\b(static site|blog\w*|cms|website builder|e-?commerce|online store)\b", "cms"),
+    (r"\b(browsers?|download manager|downloader|web scrap\w*|scrapers?|crawlers?|search engine)\b", "internet"),
+    (r"\b(math\w*|scien\w*|physics|chemistry|astronom\w*|statistic\w*|calculator|educat\w*|learn\w*|quiz\w*|"
+     r"genealog\w*|electronics?|circuits?|ham radio|sdr|bioinformatic\w*|geometry|chess engine)\b", "bilim"),
+    (r"\b(editors?|ide|vim|neovim|emacs|vscode|code search|diff|snippets?|api client|http client|regex|json|yaml|"
+     r"toml|xml|code generator|source code)\b", "editor"),
+    (r"\b(android|keyboard|launcher|widgets?|sms|dialer|icon pack|lock ?screen|notifications?)\b", "phone"),
+    (r"\b(clock|timer|alarm|stopwatch|unit convert\w*|qr ?codes?|barcodes?|flashlight|counter)\b", "utility"),
+    (r"\b(network\w*|dns|ssh|https?|tcp|udp|proxy|vpn|wireguard|ip address\w*|ping|ports?|wi-?fi|bluetooth|"
+     r"remote desktop|vnc|rdp|curl|netflow|packets?)\b", "ag"),
+    (r"\b(disks?|filesystems?|file systems?|partitions?|process(es)?|cpu|memory|ram|kernel|boot\w*|usb|systemd|"
+     r"dotfiles|clipboard|window manager|desktop environment|file manager|files?|director(y|ies)|archives?|"
+     r"compress\w*|zip|tar)\b", "sistem"),
+]]
+
 NEW_CATEGORIES = [
     ("games", "Games", "Oyunlar"),
     ("internet", "Browsers & internet", "Tarayıcılar ve internet"),
@@ -250,16 +320,28 @@ NEW_CATEGORIES = [
     ("health", "Health & fitness", "Sağlık ve spor"),
     ("phone", "Mobile system & customization", "Mobil sistem ve kişiselleştirme"),
     ("utility", "Utilities", "Yardımcı araçlar"),
-    ("cli", "Command-line tools", "Komut satırı araçları"),
+    ("cli", "Terminal & shell utilities", "Terminal ve kabuk araçları"),
+    ("lang", "Programming languages & build tools", "Programlama dilleri ve derleme araçları"),
+    ("devops", "Cloud, containers & DevOps", "Bulut, konteyner ve DevOps"),
+    ("reading", "Books, comics & reading", "Kitap, çizgi roman ve okuma"),
 ]
 
 
-def classify(labels, default):
+def classify(labels, default, name="", desc=""):
+    """Source category first when it is specific; otherwise name/description keywords; otherwise the fallback."""
     low = [l.lower() for l in labels]
+    fallback = default
     for needle, cat in RULES:
         if any(needle in l for l in low):
+            if needle not in GENERIC:
+                return cat
+            fallback = cat
+            break
+    text = f"{name} {desc}"
+    for rx, cat in TEXT_RULES:
+        if rx.search(text):
             return cat
-    return default
+    return fallback
 
 
 def source_key(url):
@@ -305,7 +387,7 @@ def from_selfhosted(raw):
         alt = m.group(1).strip() if m else ""
         out.append({"use": s["name"], key[0]: key[1], "desc": clean(ALT_RE.sub("", desc)),
                     "for": clean(alt, 120), "tags": ["self-host"],
-                    "cat": classify(s.get("tags") or [], "ev"), "src": "awesome-selfhosted"})
+                    "cat": classify(s.get("tags") or [], "ev", s["name"], desc), "src": "awesome-selfhosted"})
     return out
 
 
@@ -324,7 +406,7 @@ def from_fdroid(raw):
         if not en or not desc:
             continue
         it = {"use": clean(en, 80), key[0]: key[1], "desc": clean(desc), "tags": ["mobile"],
-              "cat": classify(m.get("categories") or [], "utility"), "src": "f-droid"}
+              "cat": classify(m.get("categories") or [], "utility", en, desc), "src": "f-droid"}
         tr = summ.get("tr") or summ.get("tr-TR")
         if tr:
             it["desc_tr"] = clean(tr)
@@ -352,7 +434,7 @@ def from_flathub(raw):
             continue
         cats = [x.text or "" for x in c.findall("categories/category")]
         it = {"use": clean(names[0].text, 80), key[0]: key[1], "desc": clean(summaries[None]), "tags": ["desktop"],
-              "cat": classify(cats, "utility"), "src": "flathub"}
+              "cat": classify(cats, "utility", names[0].text, summaries[None]), "src": "flathub"}
         if summaries.get("tr"):
             it["desc_tr"] = clean(summaries["tr"])
         out.append(it)
@@ -376,7 +458,7 @@ def from_homebrew(raw):
         if not key or key[0] != "repo":
             continue
         out.append({"use": f["name"], "repo": key[1], "desc": clean(desc), "tags": ["cli"],
-                    "cat": "cli", "src": "homebrew"})
+                    "cat": classify([], "cli", f["name"], desc), "src": "homebrew"})
     return out
 
 
@@ -419,6 +501,15 @@ def self_test():
     assert source_key("http://example.com/x") is None
     assert classify(["Puzzle Game"], "utility") == "games"
     assert classify(["Password & 2FA"], "utility") == "parola"
+    assert classify(["Utility"], "utility", "Key Cutter", "Easily generate passwords") == "parola"
+    assert classify([], "cli", "kubectx", "Tool that can switch between kubectl contexts easily") == "devops"
+    assert classify([], "cli", "dive", "Tool for exploring each layer in a docker image") == "devops"
+    assert classify(["Network", "InstantMessaging"], "utility", "Fractal", "Matrix group messaging app") == "iletisim"
+    assert classify([], "cli", "zzz", "Something entirely unrelated") == "cli"
+    assert classify(["System"], "utility", "Termux", "Terminal emulator with packages") == "cli"
+    assert classify([], "cli", "zf", "Command-line fuzzy finder") == "cli"
+    assert classify([], "cli", "witr", "Why is this running?") == "cli"
+    assert classify(["Workout"], "utility", "GymMane", "Dark, offline gym log") == "health"
     assert clean("<b>x</b> " + "a " * 200).startswith("Bx") and len(clean("a " * 200)) <= 220
     m = ALT_RE.search("Micro-blog tool (alternative to Twitter, Bluesky).")
     assert m and m.group(1) == "Twitter, Bluesky"

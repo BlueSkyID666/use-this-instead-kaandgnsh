@@ -2,7 +2,7 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=health)
 
-242 entries, sorted by GitHub stars.
+262 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -10,18 +10,22 @@
 | [**OpenEMR**](https://github.com/openemr/openemr) | Electronic health records and medical practice management solution. | — | 5.6k | GPL-3.0 | `SH` |
 | [**Subsurface**](https://github.com/subsurface/subsurface) | Dive logbook application | — | 3.2k | GPL-2.0 | `D` |
 | [**OpenScale**](https://github.com/oliexdev/openScale) | Weight and body metrics tracker, with support for Bluetooth scales | — | 2.7k | GPL-3.0 | `Mob` |
+| [**easeprobe**](https://github.com/megaease/easeprobe) | Simple, standalone, and lightWeight tool that can do health/status checking | — | 2.3k | Apache-2.0 | `CLI` |
+| [**GymMane**](https://github.com/InlitX/GymMane) | Dark, offline gym log. Tap the muscle, log your sets, watch your numbers move. | — | 2k | GPL-3.0 | `Mob` |
 | [**OpenFoodFacts**](https://github.com/openfoodfacts/smooth-app) | Look up food ingredients, allergens, nutrition facts | — | 1.5k | Apache-2.0 | `Mob` |
 | [**FitTrackee**](https://github.com/SamR1/FitTrackee) | Simple workout/activity tracker. | — | 1.2k | AGPL-3.0 | `SH` |
 | [**Wger**](https://github.com/wger-project/flutter) | Fitness and nutrition tracker | — | 1k | AGPL-3.0 | `D` `Mob` |
 | [**RunnerUp**](https://github.com/jonasoreland/runnerup) | RunnerUp - an open source GPS tracker with advanced workout and audio cues. | — | 968 | GPL-3.0 | `Mob` |
 | [**OpenBeautyFacts**](https://github.com/openfoodfacts/openfoodfacts-androidapp) | Look up cosmetic | — | 810 | Apache-2.0 | `Mob` |
 | [**Waistline**](https://github.com/davidhealey/waistline) | Libre calorie counter and weight tracker | — | 762 | — | `Mob` |
+| [**MedTimer: Med & Pill Reminder**](https://github.com/Futsch1/medTimer) | Medication and pill reminder with log, fully offline and privacy focused | — | 672 | MIT | `Mob` |
 | [**Breathly**](https://github.com/mmazzarolo/breathly-app) | A simple way to focus on your breathing | — | 598 | MPL-2.0 | `Mob` |
 | [**DetoxDroid: Digital Detox by Default**](https://github.com/flxapps/DetoxDroid) | Grayscale, doomscrolling breaker, app blocker: a boring phone by default | — | 573 | GPL-3.0 | `Mob` |
 | [**Escape Launcher**](https://github.com/GeorgeClensy/Escape-Launcher) | Minimalist home screen with features to help reduce phone distraction | — | 486 | Other | `Mob` |
 | [**Perfice**](https://github.com/p0lloc/perfice) | Track anything, find the patterns that shape your life | — | 474 | MIT | `Mob` |
 | [**Flex: Gym Workout Log**](https://github.com/brandonp2412/Flex) | Log workouts, reps, cardio, and rest timers. Track strength offline. | — | 461 | MIT | `Mob` |
 | [**NutriTrace**](https://github.com/TraceApps/nutritrace) | Nutrition and diet tracker with barcode scanning, wearable integrations (Fitbit, Withings, Garmin, Health Connect), adaptive calorie goals, multi-user sharing, and a built-in AI assistant. | MyFitnessPal, Cronometer | 417 | AGPL-3.0 | `SH` |
+| [**hidapitester**](https://github.com/todbot/hidapitester) | Command-line tool to exercise USB HID devices via HIDAPI | — | 390 | GPL-3.0 | `CLI` |
 | [**Mere Medical**](https://github.com/cfu288/mere-medical) | Manage all of your medical records from Epic MyChart, Cerner, and OnPatient patient portals in one place. Privacy-focused and offline-first. | — | 330 | MIT | `SH` |
 | [**Fast N Fitness**](https://github.com/brodeurlv/fastnfitness) | Track fitness workouts | — | 323 | BSD-3-Clause | `Mob` |
 | [**Daily Dozen**](https://github.com/nutritionfactsorg/daily-dozen-android) | Keep track of the foods that Dr Greger recommends in his book How Not to Die | — | 298 | Other | `Mob` |
@@ -32,6 +36,7 @@
 | [**Stepsy: Step Counter**](https://github.com/nvllz/stepsy) | Your lightweight step counting buddy | — | 249 | GPL-3.0 | `Mob` |
 | [**Heart Rate Monitor**](https://github.com/XiaochangXu/HeartRateMonitor) | Monitor heart rate via BLE devices with real-time display, history, and alerts | — | 226 | MIT | `Mob` |
 | [**Fucks Given**](https://github.com/Crazy-Marvin/FucksGiven) | ﻿Self-love is the greatest middle finger of all time. | — | 197 | Apache-2.0 | `Mob` |
+| [**Just Another Workout Timer**](https://github.com/blockbasti/just_another_workout_timer) | A simple timer for your workouts, built with Flutter! | — | 169 | MIT | `Mob` |
 | [**Caffeine Health**](https://github.com/ohuc/CaffeineHealth) | Track your caffeine. Protect your sleep. Real-time pharmacokinetic curves. | — | 161 | GPL-3.0 | `Mob` |
 | [**Blood pressure monitor**](https://github.com/derdilla/blood-pressure-monitor-fl) | Save, analyze and export your blood pressure! | — | 160 | GPL-3.0 | `Mob` |
 | [**Decisions**](https://github.com/markusfisch/Libra) | Helps in decision making by weighing arguments | — | 156 | MIT | `Mob` |
@@ -42,17 +47,21 @@
 | [**Amazfish**](https://github.com/piggz/harbour-amazfish) | Smart watch sync app | — | 137 | GPL-3.0 | `D` |
 | [**PlugBrain: Screen Time Blocker**](https://github.com/msbelaid/PlugBrain) | Block distracting apps with a quick math challenge. Less scrolling, more focus. | — | 112 | GPL-3.0 | `Mob` |
 | [**HeartBeat**](https://github.com/berdosi/HeartBeat) | Calculate heart rate from camera image | — | 98 | ISC | `Mob` |
+| [**Brethap**](https://github.com/jithware/brethap) | Control your breathing during meditation. | — | 88 | GPL-3.0 | `Mob` |
 | [**HEARtest**](https://github.com/woheller69/audiometry) | Quick and simple hearing evaluation | — | 85 | GPL-3.0 | `Mob` |
 | [**Featherline: HRT Tracker**](https://github.com/mkx173/Featherline) | Private medication tracker for HRT routines — plans, reminders, personal logs | — | 75 | GPL-3.0 | `Mob` |
 | [**Water Me - Plant Watering Reminder**](https://github.com/abertschi/water-me) | A simple, open and privacy friendly plant watering reminder for Android. | — | 75 | GPL-3.0 | `Mob` |
 | [**OpenScale sync**](https://github.com/oliexdev/openScale-sync) | Synchronize your openScale measurements with external services | — | 74 | GPL-3.0 | `Mob` |
 | [**OpenVitals**](https://github.com/Hale-MTU/OpenVitals) | Private Health Connect dashboard. No account, no cloud, no ads. | — | 74 | AGPL-3.0 | `Mob` |
+| [**MoodyRoutine**](https://github.com/naman-chopra/moody-routine) | Samsung One UI-style Modes and Routines automation engine for Android. | — | 71 | GPL-3.0 | `Mob` |
+| [**Breathing**](https://github.com/SeaDve/Breathing) | Relax and meditate | — | 70 | GPL-3.0 | `D` |
 | [**Food-Tracker (PFA)**](https://github.com/SecUSo/privacy-friendly-food-tracker) | Allows tracking of your daily calorie consumption | — | 70 | GPL-3.0 | `Mob` |
-| [**MoodyRoutine**](https://github.com/naman-chopra/moody-routine) | Samsung One UI-style Modes and Routines automation engine for Android. | — | 70 | GPL-3.0 | `Mob` |
+| [**Bodhi Timer**](https://github.com/yuttadhammo/BodhiTimer) | Elegant Meditation Timer | — | 64 | GPL-3.0 | `Mob` |
 | [**Focus Launcher**](https://github.com/MasterPushers/focus-launcher) | A text-only, black and white launcher with app timers and a weekly review | — | 63 | GPL-3.0 | `Mob` |
 | [**Nudge**](https://github.com/astraedus/nudge) | Privacy-first app blocker with breathing exercises and delay-to-open | — | 63 | GPL-3.0 | `Mob` |
 | [**Mooneva Cycle – Period Tracker**](https://github.com/aradar46/Mooneva-Cycle-Private-Period-Tracker) | Private period & cycle tracker. Offline, encrypted, no account, no ads. | — | 61 | GPL-3.0 | `Mob` |
 | [**FastTrack**](https://github.com/Darkrock-Studios/FastTrack) | Track what your body is doing while fasting | — | 60 | MIT | `Mob` |
+| [**Meditation**](https://github.com/nyxkn/meditation) | An essential meditation timer | — | 59 | GPL-3.0 | `Mob` |
 | [**Path : Step Counter**](https://github.com/sidhant947/Path) | Lightweight, privacy-first step tracker. No tracking, no ads, 100% open source. | — | 59 | GPL-3.0 | `Mob` |
 | [**Launch - Minimalist Launcher**](https://github.com/guruswarupa/launch) | A clean, efficient, and minimalist Android launcher. | — | 58 | Other | `Mob` |
 | [**Device-Watch**](https://github.com/jrs8205/Device-Watch) | System monitor widget with per-app usage insights and a charging screensaver | — | 50 | GPL-3.0 | `Mob` |
@@ -114,10 +123,12 @@
 | [**Megrim: Migraine Log**](https://github.com/smaegley/megrim) | Private, offline migraine log with automatic on-device pattern insights. | — | 12 | GPL-3.0 | `Mob` |
 | [**Vibecheck: Private Mood Tracker**](https://github.com/aradar46/Vibecheck-Private-Mood-Tracker) | Private, local-first mood and symptom tracker. No account, no cloud. | — | 12 | Other | `Mob` |
 | [**OpenPillReminder: Birth Control Pill Tracker**](https://github.com/mariinkys/OpenPillReminder) | Open source lady pill (birth control) tracker | — | 11 | GPL-3.0 | `Mob` |
+| [**SimpleHIIT**](https://github.com/shining-cat/SimpleHIIT) | Customisable HIIT timer with animated exercises | — | 11 | Other | `Mob` |
 | [**ITrack workout tracker**](https://github.com/xaxoman/iTrack-open-source-workout-app) | Open-source workout tracker for managing your fitness routines | — | 10 | MIT | `Mob` |
 | [**RepForge**](https://github.com/Devasy/RepForge) | Workout logger with AI coaching, analytics & Health Connect integration | — | 10 | Apache-2.0 | `Mob` |
 | [**WaterTracker**](https://github.com/ktprograms/WaterTracker) | Reminds you to drink water | — | 10 | GPL-3.0 | `Mob` |
 | [**FeelS**](https://github.com/z3itt/FeelS) | Local-first feelings wheel for private emotion check-ins. | — | 8 | Other | `Mob` |
+| [**Fitness Tracker**](https://github.com/luigi311/fitness-tracker) | Open source fitness tracker | — | 8 | GPL-3.0 | `D` |
 | [**Nexpill**](https://github.com/SuperDaveOrg/Nexpill) | Medication reminders that arrive on time. No account, no internet. | — | 8 | GPL-3.0 | `Mob` |
 | [**PillSOS: Pill Reminder & SOS**](https://github.com/swimminsparrow/pillsos-reminder) | Protect loved ones: pill reminders, missed alarm alerts & fall SOS | — | 8 | GPL-3.0 | `Mob` |
 | [**Cycluna**](https://github.com/QuietFlare/Cycluna) | Your cycle and the moon, tracked privately on your phone. | — | 7 | MIT | `Mob` |
@@ -128,6 +139,7 @@
 | [**Nutrixious**](https://github.com/Ledjlale/Nutrixious) | Calories management from foods and physical trainings. | — | 7 | GPL-3.0 | `Mob` |
 | [**ORing - Reminder**](https://github.com/lubenard/oRing_Reminder) | Oring-Reminder is a thermal contraception manager | — | 7 | Apache-2.0 | `Mob` |
 | [**AutoScroller**](https://github.com/sebacoden/autoScroll) | Auto-scroll videos with digital wellbeing | — | 6 | Apache-2.0 | `Mob` |
+| [**Bruno's Meditation Timer**](https://github.com/brunoloff/meditation-timer) | Meditation and pranayama timer with streak tracking and other statistics. | — | 6 | GPL-3.0 | `Mob` |
 | [**DeepWave: Binaural Beats**](https://github.com/mandres747/DeepWave) | Binaural beats & isochronic tones for sleep, focus and relaxation | — | 6 | GPL-3.0 | `Mob` |
 | [**Dog sports diary**](https://github.com/maocypher/dogsportsdiary) | A diary to keep track of your trainings in dog sports. | — | 6 | AGPL-3.0 | `Mob` |
 | [**DriveSoberly**](https://github.com/JohanPy/DriveSoberly) | Alcohol blood rate computer for driving | — | 6 | Apache-2.0 | `Mob` |
@@ -153,6 +165,7 @@
 | [**AudioLex**](https://github.com/bois1616/audiolex) | Hearing training for word recognition: listen, identify, repeat. Fully offline. | — | 4 | Apache-2.0 | `Mob` |
 | [**BodyCheck**](https://github.com/7FM/bodycheck) | Scan and visualize body composition QR codes from your gym | — | 4 | GPL-3.0 | `Mob` |
 | [**Cb_app: Client for using CommonBooking websites**](https://github.com/printpagestopdf/cb_app) | View sites that are driven by CommonsBooking and manage your bookings | — | 4 | MIT | `Mob` |
+| [**Fivethreeone_log**](https://github.com/Willames-Jr/fivetone_log) | Track your workouts and progress with the 5/3/1 method. | — | 4 | GPL-3.0 | `Mob` |
 | [**Gluco Glance**](https://github.com/mohasi/gluco-glance) | Read your CGM sensor over Bluetooth. Offline, no accounts, no tracking. | — | 4 | GPL-3.0 | `Mob` |
 | [**HypoStats: Log Your Hypos**](https://github.com/psfinaki/HypoStats) | Simple hypoglycemia logging and statistics, not only for diabetics. | — | 4 | MIT | `Mob` |
 | [**MacroBandit**](https://github.com/CrashBandit82/macrobandit) | Macro and calorie tracker – offline, no account, ad-free | — | 4 | AGPL-3.0 | `Mob` |
@@ -169,7 +182,10 @@
 | [**GymLog**](https://github.com/dcmcand/gymlog) | Simple offline workout tracker. No accounts, no cloud, no tracking | — | 3 | MIT | `Mob` |
 | [**OpenJump**](https://github.com/cortig00/OpenJump) | Analyze jumps and exercise velocity from video, offline | — | 3 | GPL-3.0 | `Mob` |
 | [**PsyJournal**](https://github.com/FSeixasPT/PsyJournal) | Keep track of substance usage to gain insights on consumption patterns | — | 3 | GPL-3.0 | `Mob` |
+| [**Tabata Xtreme**](https://github.com/shorttw/TabataXtreme) | Tabata-style workout timer with a sneaky little twist - a variable time base! | — | 3 | MIT | `Mob` |
 | [**Workout Timer**](https://github.com/NikolausB/WorkoutTimer) | Round timer and workout planner | — | 3 | MIT | `D` |
+| [**Zazen**](https://github.com/tupini07/zazen) | A minimal, offline meditation timer with interval bells. | — | 3 | MIT | `Mob` |
+| [**Zazen Meditation Timer**](https://github.com/georgernstgraf/zazentimer) | Zazen meditation timer with multi-section sessions and bell sounds. | — | 3 | MIT | `Mob` |
 | [**BoutScoring**](https://github.com/RazielO/BoutScoring) | App for Scoring Combat Sports Bouts | — | 2 | MIT | `Mob` |
 | [**Count for me**](https://github.com/ether-strannik/CountForMe) | An interval timer you write, not one you just set. | — | 2 | GPL-3.0 | `Mob` |
 | [**Ebb**](https://github.com/SuperDaveOrg/Ebb) | A period tracker that keeps your cycle on your phone. No account, no internet. | — | 2 | GPL-3.0 | `Mob` |
@@ -192,6 +208,7 @@
 | [**Bluemoon**](https://gitlab.com/ngrob/bluemoon-android) | Open source, privacy friendly menstruation tracking app. Your period, your data! | — | — | — | `Mob` |
 | [**BoB**](https://gitlab.com/LaBaude32/bob) | Baby on Board is an application of pregnancy tracking that respect your privacy | — | — | — | `Mob` |
 | [**BoltOn**](https://gitlab.com/Hague/bolton) | An open-source bluetooth file manager for the Wahoo ELEMNT Bolt. | — | — | — | `Mob` |
+| [**Calisthenics Memory**](https://codeberg.org/Gonbei774/CalisthenicsMemory) | Bodyweight workout tracker - create and customize your own exercises | — | — | — | `Mob` |
 | [**CBTAndroid**](https://gitlab.com/copoer/CBTAndroid/tree/HEAD) | Seven column CBT thought journal | — | — | — | `Mob` |
 | [**Child Resus Calc**](https://gitlab.com/bloosberg/child-resus-calc) | Get tube size, defibrillation energy & drug doses for Paed. Life Support & RSI | — | — | — | `Mob` |
 | [**Chompass - Calorie Tracker**](https://codeberg.org/fitguy/chompass) | Ad-free AI calorie tracker. Snap, speak, or type meals. Open source. | — | — | — | `Mob` |
@@ -210,6 +227,7 @@
 | [**GymWen**](https://gitlab.com/flxholle/GymWen) | Official App for the Gymnasium Wendelstein | — | — | — | `Mob` |
 | [**Hacker's Diet Offline**](https://codeberg.org/blindcoder/hackersdietoffline) | This is an offline version of the Hackers Diet Online. | — | — | — | `Mob` |
 | [**Health**](https://gitlab.gnome.org/World/Health) | Track your fitness goals | — | — | — | `D` |
+| [**Health Connect Shortcut**](https://codeberg.org/hipgnose/health-connect-shortcut) | A shortcut to the Android Health Connect. | — | — | — | `Mob` |
 | [**Hydro Homie**](https://codeberg.org/rbiel/hydro-homie) | Simple, private drink tracker with a filling glass, streaks and reminders | — | — | — | `Mob` |
 | [**J-K Bike - Mechanical Disaster Prevention Pro**](https://codeberg.org/jexner/JKBikeMechanicalDisasterPrevention) | App that helps build positive bike maintenance behaviours, for rides quick, big | — | — | — | `Mob` |
 | [**Jogger**](https://codeberg.org/baarkerlounger/jogger) | Fitness tracker | — | — | — | `D` |
@@ -221,6 +239,7 @@
 | [**MarschRide**](https://bitbucket.org/bobbery/marschride/src/HEAD) | A bike-computer with BLE-sensors, a offline map and GPX-Recording | — | — | — | `Mob` |
 | [**Medical Calendar Log**](https://codeberg.org/svewa/MedicalCalendarLog) | Privacy-focused medical event tracking using your device's calendar system | — | — | — | `Mob` |
 | [**MediLog (Non-reproducible build)**](https://codeberg.org/toz/MediLog) | Log health metrics such as blood pressure, weight and quite a few others | — | — | — | `Mob` |
+| [**Meditation Assistant**](https://codeberg.org/tslocum/meditationassistant) | Feature packed meditation session timer and recorder | — | — | — | `Mob` |
 | [**Migraine Log**](https://codeberg.org/mglog/MigraineLog) | A simple headache diary that respects your privacy | — | — | — | `Mob` |
 | [**NiDeau**](https://gitlab.com/schaerphix_tool/NiDeau) | Android application to display the water temperature around Nidau | — | — | — | `Mob` |
 | [**Noir Gym**](https://gitlab.com/noir-group7/noir-gym) | Log workouts, chase PRs, and grow your Fitness Score with every rep. | — | — | — | `Mob` |
@@ -246,6 +265,7 @@
 | [**Therapiefinder**](https://codeberg.org/Therapiefinder/Therapiefinder) | Support in search of a therapy | — | — | — | `Mob` |
 | [**Universal Blood Pressure Manager**](https://codeberg.org/LazyT/ubpm/src/branch/master/sources) | Manage blood pressure data | — | — | — | `D` |
 | [**Vegan Inspector**](https://codeberg.org/Vegan-Inspector/app) | A barcode scanner that checks if products are vegan or vegetarian. | — | — | — | `Mob` |
+| [**Workout Time!**](https://gitlab.com/ideotec/workouttime) | An app for managing and performing timed workouts | — | — | — | `Mob` |
 | [**Workouts**](https://github.com/AronCalvert/workouts) | Track your gym workouts | — | 0 | GPL-3.0 | `D` |
 | [**Épione**](https://codeberg.org/kapoue/Epione) | Offline directory of French health facilities (FINESS open data). | — | — | — | `Mob` |
 

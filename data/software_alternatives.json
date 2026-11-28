@@ -909,17 +909,6 @@
       "web",
       "self-host"
      ]
-    },
-    {
-     "for": "Adobe Digital Editions, Kindle desktop",
-     "for_tr": "Adobe Digital Editions, Kindle masaüstü",
-     "use": "Calibre",
-     "repo": "kovidgoyal/calibre",
-     "desc": "E-book library, conversion and reader.",
-     "desc_tr": "E-kitap kütüphanesi, dönüştürme ve okuyucu.",
-     "tags": [
-      "desktop"
-     ]
     }
    ],
    "title_tr": "Ofis paketi ve PDF"
@@ -1917,7 +1906,7 @@
   },
   {
    "id": "medya",
-   "title": "Media servers, photos & books",
+   "title": "Media servers, players & photos",
    "items": [
     {
      "for": "Plex, Emby",
@@ -1964,52 +1953,6 @@
       "mobile",
       "web",
       "self-host"
-     ]
-    },
-    {
-     "for": "Audible",
-     "use": "Audiobookshelf",
-     "repo": "advplyr/audiobookshelf",
-     "desc": "Audiobook and podcast server.",
-     "desc_tr": "Sesli kitap ve podcast sunucusu.",
-     "tags": [
-      "self-host",
-      "mobile",
-      "web"
-     ]
-    },
-    {
-     "for": "Kindle Unlimited, Comixology",
-     "use": "Kavita",
-     "repo": "Kareadita/Kavita",
-     "desc": "Reading server for comics, manga and e-books.",
-     "desc_tr": "Çizgi roman, manga ve e-kitap okuma sunucusu.",
-     "tags": [
-      "self-host",
-      "web"
-     ]
-    },
-    {
-     "for": "Kindle (library)",
-     "for_tr": "Kindle (kütüphane)",
-     "use": "Calibre-Web",
-     "repo": "janeczku/calibre-web",
-     "desc": "Web interface for a Calibre library.",
-     "desc_tr": "Calibre kütüphanesine web arayüzü.",
-     "tags": [
-      "self-host",
-      "web"
-     ]
-    },
-    {
-     "for": "Kindle app",
-     "for_tr": "Kindle uygulaması",
-     "use": "KOReader",
-     "repo": "koreader/koreader",
-     "desc": "Document reader for e-ink devices.",
-     "desc_tr": "E-mürekkep cihazlar için belge okuyucu.",
-     "tags": [
-      "mobile"
      ]
     },
     {
@@ -2081,7 +2024,71 @@
      ]
     }
    ],
-   "title_tr": "Medya sunucusu, fotoğraf ve kitap"
+   "title_tr": "Medya sunucuları, oynatıcılar ve fotoğraf"
+  },
+  {
+   "id": "reading",
+   "title": "Books, comics & reading",
+   "title_tr": "Kitap, çizgi roman ve okuma",
+   "items": [
+    {
+     "for": "Adobe Digital Editions, Kindle desktop",
+     "for_tr": "Adobe Digital Editions, Kindle masaüstü",
+     "use": "Calibre",
+     "repo": "kovidgoyal/calibre",
+     "desc": "E-book library, conversion and reader.",
+     "desc_tr": "E-kitap kütüphanesi, dönüştürme ve okuyucu.",
+     "tags": [
+      "desktop"
+     ]
+    },
+    {
+     "for": "Audible",
+     "use": "Audiobookshelf",
+     "repo": "advplyr/audiobookshelf",
+     "desc": "Audiobook and podcast server.",
+     "desc_tr": "Sesli kitap ve podcast sunucusu.",
+     "tags": [
+      "self-host",
+      "mobile",
+      "web"
+     ]
+    },
+    {
+     "for": "Kindle Unlimited, Comixology",
+     "use": "Kavita",
+     "repo": "Kareadita/Kavita",
+     "desc": "Reading server for comics, manga and e-books.",
+     "desc_tr": "Çizgi roman, manga ve e-kitap okuma sunucusu.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Kindle (library)",
+     "for_tr": "Kindle (kütüphane)",
+     "use": "Calibre-Web",
+     "repo": "janeczku/calibre-web",
+     "desc": "Web interface for a Calibre library.",
+     "desc_tr": "Calibre kütüphanesine web arayüzü.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Kindle app",
+     "for_tr": "Kindle uygulaması",
+     "use": "KOReader",
+     "repo": "koreader/koreader",
+     "desc": "Document reader for e-ink devices.",
+     "desc_tr": "E-mürekkep cihazlar için belge okuyucu.",
+     "tags": [
+      "mobile"
+     ]
+    }
+   ]
   },
   {
    "id": "parola",
@@ -2859,36 +2866,6 @@
      ]
     },
     {
-     "for": "Docker Desktop",
-     "use": "Podman Desktop",
-     "repo": "podman-desktop/podman-desktop",
-     "desc": "Desktop UI for containers and Kubernetes.",
-     "desc_tr": "Konteyner ve Kubernetes için masaüstü arayüz.",
-     "tags": [
-      "desktop"
-     ]
-    },
-    {
-     "for": "Docker Desktop",
-     "use": "Rancher Desktop",
-     "repo": "rancher-sandbox/rancher-desktop",
-     "desc": "Container management and Kubernetes on the desktop.",
-     "desc_tr": "Masaüstünde konteyner yönetimi ve Kubernetes.",
-     "tags": [
-      "desktop"
-     ]
-    },
-    {
-     "for": "Docker Desktop (macOS)",
-     "use": "Colima",
-     "repo": "abiosoft/colima",
-     "desc": "Lightweight container runtime for macOS/Linux.",
-     "desc_tr": "macOS/Linux için hafif konteyner çalışma ortamı.",
-     "tags": [
-      "cli"
-     ]
-    },
-    {
      "for": "Alfred, Raycast",
      "use": "Ulauncher",
      "repo": "Ulauncher/Ulauncher",
@@ -3352,6 +3329,12 @@
    "title_tr": "Kod editörü ve geliştirici araçları"
   },
   {
+   "id": "lang",
+   "title": "Programming languages & build tools",
+   "title_tr": "Programlama dilleri ve derleme araçları",
+   "items": []
+  },
+  {
    "id": "git-ci",
    "title": "Git hosting & CI/CD",
    "items": [
@@ -3442,37 +3425,6 @@
      ]
     },
     {
-     "for": "Argo CD Enterprise, Harness",
-     "use": "Argo CD",
-     "repo": "argoproj/argo-cd",
-     "desc": "GitOps continuous delivery for Kubernetes.",
-     "desc_tr": "Kubernetes için GitOps sürekli teslim.",
-     "tags": [
-      "self-host"
-     ]
-    },
-    {
-     "for": "Harness, Spinnaker",
-     "use": "Flux",
-     "repo": "fluxcd/flux2",
-     "desc": "GitOps toolkit.",
-     "desc_tr": "GitOps araç takımı.",
-     "tags": [
-      "self-host"
-     ]
-    },
-    {
-     "for": "Docker Hub, Artifactory",
-     "use": "Harbor",
-     "repo": "goharbor/harbor",
-     "desc": "Container image registry with signing and scanning.",
-     "desc_tr": "İmzalı, taranmış konteyner imaj kayıt defteri.",
-     "tags": [
-      "self-host",
-      "web"
-     ]
-    },
-    {
      "for": "JFrog Artifactory",
      "use": "Verdaccio",
      "repo": "verdaccio/verdaccio",
@@ -3508,7 +3460,7 @@
   },
   {
    "id": "backend",
-   "title": "Backend, databases & hosting",
+   "title": "Backend, databases & search",
    "items": [
     {
      "for": "Firebase",
@@ -3549,62 +3501,6 @@
      "desc_tr": "Veritabanından anında GraphQL API.",
      "tags": [
       "self-host"
-     ]
-    },
-    {
-     "for": "Heroku, Vercel, Netlify",
-     "use": "Coolify",
-     "repo": "coollabsio/coolify",
-     "desc": "Heroku/Vercel experience on your own server.",
-     "desc_tr": "Kendi sunucunda Heroku/Vercel deneyimi.",
-     "tags": [
-      "self-host",
-      "web"
-     ]
-    },
-    {
-     "for": "Heroku",
-     "use": "Dokku",
-     "repo": "dokku/dokku",
-     "desc": "Mini PaaS that deploys with git push.",
-     "desc_tr": "git push ile dağıtım yapan mini PaaS.",
-     "tags": [
-      "self-host",
-      "cli"
-     ]
-    },
-    {
-     "for": "Heroku, Render",
-     "use": "CapRover",
-     "repo": "caprover/caprover",
-     "desc": "Docker-based one-click app server.",
-     "desc_tr": "Docker tabanlı tek tıkla uygulama sunucusu.",
-     "tags": [
-      "self-host",
-      "web"
-     ]
-    },
-    {
-     "for": "Vercel, Railway",
-     "use": "Dokploy",
-     "repo": "Dokploy/dokploy",
-     "desc": "Deployment platform for apps and Docker Compose.",
-     "desc_tr": "Docker Compose ve uygulamalar için dağıtım platformu.",
-     "tags": [
-      "self-host",
-      "web"
-     ]
-    },
-    {
-     "for": "Docker Desktop (management), Portainer BE",
-     "for_tr": "Docker Desktop (yönetim), Portainer BE",
-     "use": "Portainer CE",
-     "repo": "portainer/portainer",
-     "desc": "Management UI for Docker and Kubernetes.",
-     "desc_tr": "Docker ve Kubernetes yönetim arayüzü.",
-     "tags": [
-      "self-host",
-      "web"
      ]
     },
     {
@@ -3764,57 +3660,6 @@
      ]
     },
     {
-     "for": "Terraform (BSL)",
-     "use": "OpenTofu",
-     "repo": "opentofu/opentofu",
-     "desc": "Openly licensed fork of Terraform.",
-     "desc_tr": "Terraform'un açık lisanslı çatallaması.",
-     "tags": [
-      "cli"
-     ]
-    },
-    {
-     "for": "Terraform Cloud",
-     "use": "Pulumi",
-     "repo": "pulumi/pulumi",
-     "desc": "Infrastructure as code in real programming languages.",
-     "desc_tr": "Gerçek programlama dilleriyle altyapı kodu.",
-     "tags": [
-      "cli"
-     ]
-    },
-    {
-     "for": "Ansible Tower",
-     "use": "Semaphore UI",
-     "repo": "semaphoreui/semaphore",
-     "desc": "Web UI for Ansible, Terraform and OpenTofu.",
-     "desc_tr": "Ansible, Terraform, OpenTofu için web arayüzü.",
-     "tags": [
-      "self-host",
-      "web"
-     ]
-    },
-    {
-     "for": "AWS Lambda",
-     "use": "OpenFaaS",
-     "repo": "openfaas/faas",
-     "desc": "Serverless functions on Kubernetes.",
-     "desc_tr": "Kubernetes üzerinde sunucusuz fonksiyonlar.",
-     "tags": [
-      "self-host"
-     ]
-    },
-    {
-     "for": "LocalStack Pro",
-     "use": "Moto",
-     "repo": "getmoto/moto",
-     "desc": "Mocks AWS services in tests and as a local server.",
-     "desc_tr": "AWS servislerini testlerde ve yerel sunucuda taklit eder.",
-     "tags": [
-      "cli"
-     ]
-    },
-    {
      "for": "LaunchDarkly",
      "use": "Unleash",
      "repo": "Unleash/unleash",
@@ -3869,7 +3714,182 @@
      ]
     }
    ],
-   "title_tr": "Backend, veritabanı ve barındırma"
+   "title_tr": "Backend, veritabanı ve arama"
+  },
+  {
+   "id": "devops",
+   "title": "Cloud, containers & DevOps",
+   "title_tr": "Bulut, konteyner ve DevOps",
+   "items": [
+    {
+     "for": "Docker Desktop",
+     "use": "Podman Desktop",
+     "repo": "podman-desktop/podman-desktop",
+     "desc": "Desktop UI for containers and Kubernetes.",
+     "desc_tr": "Konteyner ve Kubernetes için masaüstü arayüz.",
+     "tags": [
+      "desktop"
+     ]
+    },
+    {
+     "for": "Docker Desktop",
+     "use": "Rancher Desktop",
+     "repo": "rancher-sandbox/rancher-desktop",
+     "desc": "Container management and Kubernetes on the desktop.",
+     "desc_tr": "Masaüstünde konteyner yönetimi ve Kubernetes.",
+     "tags": [
+      "desktop"
+     ]
+    },
+    {
+     "for": "Docker Desktop (macOS)",
+     "use": "Colima",
+     "repo": "abiosoft/colima",
+     "desc": "Lightweight container runtime for macOS/Linux.",
+     "desc_tr": "macOS/Linux için hafif konteyner çalışma ortamı.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "Argo CD Enterprise, Harness",
+     "use": "Argo CD",
+     "repo": "argoproj/argo-cd",
+     "desc": "GitOps continuous delivery for Kubernetes.",
+     "desc_tr": "Kubernetes için GitOps sürekli teslim.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Harness, Spinnaker",
+     "use": "Flux",
+     "repo": "fluxcd/flux2",
+     "desc": "GitOps toolkit.",
+     "desc_tr": "GitOps araç takımı.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Docker Hub, Artifactory",
+     "use": "Harbor",
+     "repo": "goharbor/harbor",
+     "desc": "Container image registry with signing and scanning.",
+     "desc_tr": "İmzalı, taranmış konteyner imaj kayıt defteri.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Heroku, Vercel, Netlify",
+     "use": "Coolify",
+     "repo": "coollabsio/coolify",
+     "desc": "Heroku/Vercel experience on your own server.",
+     "desc_tr": "Kendi sunucunda Heroku/Vercel deneyimi.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Heroku",
+     "use": "Dokku",
+     "repo": "dokku/dokku",
+     "desc": "Mini PaaS that deploys with git push.",
+     "desc_tr": "git push ile dağıtım yapan mini PaaS.",
+     "tags": [
+      "self-host",
+      "cli"
+     ]
+    },
+    {
+     "for": "Heroku, Render",
+     "use": "CapRover",
+     "repo": "caprover/caprover",
+     "desc": "Docker-based one-click app server.",
+     "desc_tr": "Docker tabanlı tek tıkla uygulama sunucusu.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Vercel, Railway",
+     "use": "Dokploy",
+     "repo": "Dokploy/dokploy",
+     "desc": "Deployment platform for apps and Docker Compose.",
+     "desc_tr": "Docker Compose ve uygulamalar için dağıtım platformu.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Docker Desktop (management), Portainer BE",
+     "for_tr": "Docker Desktop (yönetim), Portainer BE",
+     "use": "Portainer CE",
+     "repo": "portainer/portainer",
+     "desc": "Management UI for Docker and Kubernetes.",
+     "desc_tr": "Docker ve Kubernetes yönetim arayüzü.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Terraform (BSL)",
+     "use": "OpenTofu",
+     "repo": "opentofu/opentofu",
+     "desc": "Openly licensed fork of Terraform.",
+     "desc_tr": "Terraform'un açık lisanslı çatallaması.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "Terraform Cloud",
+     "use": "Pulumi",
+     "repo": "pulumi/pulumi",
+     "desc": "Infrastructure as code in real programming languages.",
+     "desc_tr": "Gerçek programlama dilleriyle altyapı kodu.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "Ansible Tower",
+     "use": "Semaphore UI",
+     "repo": "semaphoreui/semaphore",
+     "desc": "Web UI for Ansible, Terraform and OpenTofu.",
+     "desc_tr": "Ansible, Terraform, OpenTofu için web arayüzü.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "AWS Lambda",
+     "use": "OpenFaaS",
+     "repo": "openfaas/faas",
+     "desc": "Serverless functions on Kubernetes.",
+     "desc_tr": "Kubernetes üzerinde sunucusuz fonksiyonlar.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "LocalStack Pro",
+     "use": "Moto",
+     "repo": "getmoto/moto",
+     "desc": "Mocks AWS services in tests and as a local server.",
+     "desc_tr": "AWS servislerini testlerde ve yerel sunucuda taklit eder.",
+     "tags": [
+      "cli"
+     ]
+    }
+   ]
   },
   {
    "id": "izleme",
@@ -6690,8 +6710,8 @@
   },
   {
    "id": "cli",
-   "title": "Command-line tools",
-   "title_tr": "Komut satırı araçları",
+   "title": "Terminal & shell utilities",
+   "title_tr": "Terminal ve kabuk araçları",
    "items": []
   }
  ]

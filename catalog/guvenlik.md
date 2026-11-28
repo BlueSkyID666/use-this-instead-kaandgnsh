@@ -2,7 +2,7 @@
 
 [← Full catalog](README.md) · [README](../README.md) · [Searchable site](https://kaandgnsh.github.io/use-this-instead/?k=guvenlik)
 
-254 entries, sorted by GitHub stars.
+337 entries, sorted by GitHub stars.
 
 | Name | What it does | Instead of | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -10,53 +10,114 @@
 | [**Trivy**](https://github.com/aquasecurity/trivy) ★ | Vulnerability scanning for containers, IaC and dependencies. | Snyk, Aqua | 39.8k | Apache-2.0 | `CLI` |
 | [**Gitleaks**](https://github.com/gitleaks/gitleaks) ★ | Scans git history for leaked secrets. | GitGuardian | 31.4k | MIT | `CLI` |
 | [**age**](https://github.com/FiloSottile/age) ★ | Simple, modern file encryption tool. | PGP Desktop | 24.5k | BSD-3-Clause | `CLI` |
+| [**sops**](https://github.com/getsops/sops) | Editor of encrypted files | — | 23.9k | MPL-2.0 | `CLI` |
+| [**SafeLine**](https://github.com/chaitin/SafeLine) | Web application firewall / reverse proxy to protect your web apps from attacks and exploits. | — | 23.5k | GPL-3.0 | `SH` |
 | [**Wazuh**](https://github.com/wazuh/wazuh) ★ | SIEM + XDR: endpoint monitoring, compliance, threat detection. | Splunk, QRadar | 17.9k | Other | `SH` `W` |
+| [**ffuf**](https://github.com/ffuf/ffuf) | Fast web fuzzer written in Go | — | 17.1k | MIT | `CLI` |
+| [**lynis**](https://github.com/CISOfy/lynis) | Security and system auditing tool to harden systems | — | 16.9k | GPL-3.0 | `CLI` |
 | [**Cryptomator**](https://github.com/cryptomator/cryptomator) ★ | Client-side encryption for cloud folders. | Boxcryptor | 16.6k | GPL-3.0 | `D` `Mob` |
 | [**ZAP**](https://github.com/zaproxy/zaproxy) ★ | Web application security scanner and proxy. | Burp Suite Pro | 16.3k | Apache-2.0 | `D` |
 | [**CrowdSec**](https://github.com/crowdsecurity/crowdsec) ★ | Blocks attacking IPs using community intelligence. | CrowdStrike (attack blocking) | 15.8k | MIT | `SH` |
 | [**Image Toolbox**](https://github.com/T8RIN/ImageToolbox) | Edit, create & convert images with powerful AI — your all-in-one studio | — | 15.8k | Apache-2.0 | `Mob` |
+| [**brook**](https://github.com/txthinking/brook) | Cross-platform strong encryption and not detectable proxy. Zero-Configuration | — | 15.2k | GPL-3.0 | `CLI` |
+| [**hack-browser-data**](https://github.com/moonD4rk/HackBrowserData) | Command-line tool for decrypting and exporting browser data | — | 14.8k | MIT | `CLI` |
 | [**OpenSnitch**](https://github.com/evilsocket/opensnitch) ★ | Per-application outbound firewall (Linux). | Little Snitch, GlassWire | 14.3k | GPL-3.0 | `D` |
 | [**Portmaster**](https://github.com/safing/portmaster) ★ | Application firewall and DNS privacy. | Little Snitch (Windows) | 14.2k | GPL-3.0 | `D` |
 | [**John the Ripper CE**](https://github.com/openwall/john) | Security auditing and recovery tool | — | 14k | Other | `D` |
+| [**vuls**](https://github.com/future-architect/vuls) | Agentless Vulnerability Scanner for Linux/FreeBSD | — | 12.4k | GPL-3.0 | `CLI` |
 | [**VeraCrypt**](https://github.com/veracrypt/VeraCrypt) ★ | Disk and container encryption. | BitLocker, FileVault (closed source) | 12.2k | Other | `D` |
+| [**BunkerWeb**](https://github.com/bunkerity/bunkerweb) | Next-gen Web Application Firewall (WAF) that will protect your web services. | — | 11.3k | AGPL-3.0 | `SH` |
 | [**YARA**](https://github.com/VirusTotal/yara) ★ | Rule engine for malware detection. | Malwarebytes (rule-based detection) | 10.1k | BSD-3-Clause | `CLI` |
 | [**Material Files**](https://github.com/zhanghai/MaterialFiles) | Open source Material Design file manager | — | 9.6k | GPL-3.0 | `Mob` |
+| [**gosec**](https://github.com/securego/gosec) | Golang security checker | — | 9k | Apache-2.0 | `CLI` |
+| [**bandit**](https://github.com/PyCQA/bandit) | Security-oriented static analyser for Python code | — | 8.4k | Apache-2.0 | `CLI` |
+| [**scoutsuite**](https://github.com/nccgroup/ScoutSuite) | Open source multi-cloud security-auditing tool | — | 7.9k | GPL-2.0 | `CLI` |
+| [**no-more-secrets**](https://github.com/bartobri/no-more-secrets) | Recreates the SETEC ASTRONOMY effect from 'Sneakers' | — | 7.8k | GPL-3.0 | `CLI` |
 | [**ClamAV**](https://github.com/Cisco-Talos/clamav) ★ | Open-source antivirus engine for mail and file scanning. | Norton, McAfee, Avast | 7.8k | GPL-2.0 | `CLI` `SH` |
 | [**BleachBit**](https://github.com/bleachbit/bleachbit) ★ | Cache and trace cleaning, secure deletion. | CCleaner (privacy) | 7.6k | GPL-3.0 | `D` |
 | [**Suricata**](https://github.com/OISF/suricata) ★ | Network intrusion detection and prevention engine. | Palo Alto IDS | 7k | GPL-2.0 | `SH` |
 | [**Amaze File Manager**](https://github.com/TeamAmaze/AmazeFileManager) | An open-source file manager following the Material Design guidelines | — | 6.5k | GPL-3.0 | `Mob` |
+| [**apkleaks**](https://github.com/dwisiswant0/apkleaks) | Scanning APK file for URIs, endpoints & secrets | — | 6.4k | Apache-2.0 | `CLI` |
 | [**privacy.sexy**](https://github.com/undergroundwires/privacy.sexy) ★ | Generates privacy scripts for Windows, macOS and Linux. | O&O ShutUp10++, paid privacy tweakers | 6.2k | AGPL-3.0 | `W` `D` |
+| [**c7n**](https://github.com/cloud-custodian/cloud-custodian) | Rules engine for cloud security, cost optimization, and governance | — | 6.1k | Apache-2.0 | `CLI` |
 | [**Proton Authenticator**](https://github.com/ProtonMail/WebClients) | End-to-end encrypted 2FA code manager by Proton | — | 5.7k | GPL-3.0 | `D` |
 | [**PCAPdroid**](https://github.com/emanuele-f/PCAPdroid) | No-root network monitor, firewall and PCAP dumper for Android | — | 5.3k | GPL-3.0 | `Mob` |
 | [**Security Onion**](https://github.com/Security-Onion-Solutions/securityonion) ★ | Distribution for threat hunting and network security monitoring. | Splunk | 5k | Other | `SH` |
 | [**OpenVAS**](https://github.com/greenbone/openvas-scanner) ★ | Network vulnerability scanner. | Nessus, Qualys | 5k | GPL-2.0 | `SH` |
+| [**gocryptfs**](https://github.com/rfjakob/gocryptfs) | Encrypted overlay filesystem written in Go | — | 4.8k | MIT | `CLI` |
+| [**detect-secrets**](https://github.com/Yelp/detect-secrets) | Enterprise friendly way of detecting and preventing secrets in code | — | 4.7k | Apache-2.0 | `CLI` |
+| [**cariddi**](https://github.com/edoardottt/cariddi) | Scan for endpoints, secrets, API keys, file extensions, tokens and more | — | 4k | GPL-3.0 | `CLI` |
+| [**SWAG (Secure Web Application Gateway)**](https://github.com/linuxserver/docker-swag) | Nginx webserver and reverse proxy with PHP support, built-in Certbot (Let's Encrypt) client and fail2ban integration. | — | 3.8k | GPL-3.0 | `SH` |
+| [**rage**](https://github.com/str4d/rage) | Simple, modern, secure file encryption | — | 3.7k | Apache-2.0 | `CLI` |
+| [**chainsaw**](https://github.com/WithSecureOpenSource/chainsaw) | Rapidly Search and Hunt through Windows Forensic Artefacts | — | 3.7k | GPL-3.0 | `CLI` |
 | [**Amarok**](https://github.com/deltazefiro/Amarok-Hider) | Hide your private Files and APPs with a single click. | — | 3.4k | Apache-2.0 | `Mob` |
+| [**teller**](https://github.com/tellerops/teller) | Secrets management tool for developers | — | 3.2k | Apache-2.0 | `CLI` |
+| [**sleuthkit**](https://github.com/sleuthkit/sleuthkit) | Forensic toolkit | — | 3.2k | — | `CLI` |
+| [**echidna**](https://github.com/crytic/echidna) | Ethereum smart contract fuzzer | — | 3.2k | AGPL-3.0 | `CLI` |
+| [**betterleaks**](https://github.com/betterleaks/betterleaks) | Secrets scanner built for configurability and speed | — | 3.1k | MIT | `CLI` |
+| [**kics**](https://github.com/Checkmarx/kics) | Detect vulnerabilities, compliance issues, and misconfigurations | — | 2.8k | Apache-2.0 | `CLI` |
 | [**Nearby Glasses**](https://github.com/yjeanrenaud/yj_nearbyglasses) | Smart Glasses are often hard to spot. This app scans for their Bluetooth ID. | — | 2.6k | AGPL-3.0 | `Mob` |
 | [**OpenKeychain: Easy PGP**](https://github.com/open-keychain/open-keychain) | Encrypt your Files and Communications. Compatible with the OpenPGP Standard. | — | 2.6k | GPL-3.0 | `Mob` |
+| [**cloudfox**](https://github.com/BishopFox/cloudfox) | Automating situational awareness for cloud penetration tests | — | 2.6k | MIT | `CLI` |
 | [**AirGuard - AirTag protection**](https://github.com/seemoo-lab/AirGuard) | AirGuard detects trackers that are used for stalking and warns you. | — | 2.6k | Apache-2.0 | `Mob` |
+| [**fnox**](https://github.com/jdx/fnox) | Fort Knox for your secrets - flexible secret management tool | — | 2.4k | MIT | `CLI` |
+| [**checksec**](https://github.com/slimm609/checksec) | Security feature auditing for ELF binaries and Linux kernels | — | 2.4k | Other | `CLI` |
 | [**Flipper Mobile App**](https://github.com/flipperdevices/Flipper-Android-App) | Organize data and keys on your Flipper Zero device | — | 2.4k | MIT | `Mob` |
+| [**bkcrack**](https://github.com/kimci86/bkcrack) | Crack legacy zip encryption with Biham and Kocher's known plaintext attack | — | 2.2k | Zlib | `CLI` |
+| [**talisman**](https://github.com/thoughtworks/talisman) | Tool to detect and prevent secrets from getting checked in | — | 2.1k | MIT | `CLI` |
+| [**hblock**](https://github.com/hectorm/hblock) | Adblocker that creates a hosts file from multiple sources | — | 2k | MIT | `CLI` |
+| [**cargo-audit**](https://github.com/rustsec/rustsec) | Audit Cargo.lock files for crates with security vulnerabilities | — | 2k | Other | `CLI` |
+| [**ClipCascade**](https://github.com/Sathvik-Rao/ClipCascade) | Syncs your clipboard across multiple devices instantly, without any button press. Available on Windows, macOS, Linux, and Android, it provides seamless and secure clipboard sharing with end-to-end data encryption. | — | 2k | GPL-3.0 | `SH` |
+| [**cargo-fuzz**](https://github.com/rust-fuzz/cargo-fuzz) | Command-line helpers for fuzzing | — | 1.9k | Apache-2.0 | `CLI` |
+| [**sslsplit**](https://github.com/droe/sslsplit) | Man-in-the-middle attacks against SSL encrypted network connections | — | 1.9k | BSD-2-Clause | `CLI` |
+| [**ots**](https://github.com/sniptt-official/ots) | Share end-to-end encrypted secrets with others via a one-time URL | — | 1.8k | Apache-2.0 | `CLI` |
+| [**cve-bin-tool**](https://github.com/ossf/cve-bin-tool) | Scans binaries and SBOMs for known vulnerabilities and prepares reports | — | 1.8k | GPL-3.0 | `CLI` |
+| [**secretspec**](https://github.com/cachix/secretspec) | Declarative secrets management tool | — | 1.7k | Apache-2.0 | `CLI` |
 | [**BLE Radar**](https://github.com/BLE-Research-Group/MetaRadar) | A tool to monitor, analyze and find BLE devices around you. | — | 1.6k | GPL-3.0 | `Mob` |
 | [**RKNHardering**](https://github.com/xtclovver/RKNHardering) | Detects VPN and proxy usage on Android using RKN methodology | — | 1.5k | AGPL-3.0 | `Mob` |
+| [**bulk_extractor**](https://github.com/simsong/bulk_extractor) | Stream-based forensics tool | — | 1.5k | Other | `CLI` |
+| [**yara-x**](https://github.com/VirusTotal/yara-x) | Tool to do pattern matching for malware research | — | 1.4k | BSD-3-Clause | `CLI` |
 | [**Cryptomator**](https://github.com/cryptomator/android) | Put a lock on your cloud: Take the security of your data into your own hands | — | 1.3k | GPL-3.0 | `Mob` |
+| [**wormhole-william**](https://github.com/psanford/wormhole-william) | End-to-end encrypted file transfer | — | 1.3k | MIT | `CLI` |
+| [**Websurfx**](https://github.com/neon-mmd/websurfx) | Aggregate results from other search engines (metasearch engine) without ads while keeping privacy and security in mind. It is extremely fast and provides a high level of customization. | SearX | 1.2k | AGPL-3.0 | `SH` |
+| [**opensca-cli**](https://github.com/XmirrorSecurity/OpenSCA-cli) | OpenSCA is a supply-chain security tool for security researchers and developers | — | 1.1k | Apache-2.0 | `CLI` |
+| [**bounceback**](https://github.com/D00Movenok/BounceBack) | Stealth redirector for red team operation security | — | 1.1k | MIT | `CLI` |
 | [**Exodus**](https://github.com/Exodus-Privacy/exodus-android-app) | Exodus show you trackers and permissions in apps installed on your device. | — | 1.1k | GPL-3.0 | `Mob` |
 | [**GoofCord**](https://github.com/Milkshiift/GoofCord) | A privacy minded and highly configurable Discord client | — | 1k | OSL-3.0 | `D` |
 | [**Photok - Secure Photo Vault**](https://github.com/leonlatsch/Photok) | Private photo vault: hide photos & videos in an encrypted gallery. Open source. | — | 1k | Apache-2.0 | `Mob` |
+| [**terrapin-scanner**](https://github.com/RUB-NDS/Terrapin-Scanner) | Vulnerability scanner for the Terrapin attack | — | 996 | Apache-2.0 | `CLI` |
+| [**argocd-vault-plugin**](https://github.com/argoproj-labs/argocd-vault-plugin) | Argo CD plugin to retrieve secrets from Secret Management tools | — | 978 | Apache-2.0 | `CLI` |
+| [**ripsecrets**](https://github.com/sirwart/ripsecrets) | Prevent committing secret keys into your source code | — | 913 | MIT | `CLI` |
 | [**Password Safe**](https://github.com/pwsafe/pwsafe) | Password management utility | — | 891 | Other | `D` |
 | [**KryptEY**](https://github.com/amnesica/KryptEY) | Keyboard for secure E2EE communication through signal protocol in any messenger | — | 884 | GPL-3.0 | `Mob` |
-| [**Fauxx - Privacy Through Deception**](https://github.com/digital-grease/fauxx) | Poison data collection profiles by generating decoy signals. | — | 745 | AGPL-3.0 | `Mob` |
+| [**ares**](https://github.com/bee-san/Ares) | Automated decoding of encrypted text | — | 883 | MIT | `CLI` |
+| [**Gpg Frontend**](https://github.com/saturneric/GpgFrontend) | Encrypt and sign data | — | 812 | GPL-3.0 | `D` |
+| [**titus**](https://github.com/praetorian-inc/titus) | High-performance secrets scanner | — | 786 | Apache-2.0 | `CLI` |
+| [**Fauxx - Privacy Through Deception**](https://github.com/digital-grease/fauxx) | Poison data collection profiles by generating decoy signals. | — | 746 | AGPL-3.0 | `Mob` |
 | [**Lavender Photos**](https://github.com/kaii-lb/LavenderPhotos) | A no non-sense, stylish, and performant gallery app | — | 706 | GPL-3.0 | `Mob` |
 | [**Open2share**](https://github.com/linesoft2/open2share) | Enable sharing files from every app (like WeChat) | — | 678 | Apache-2.0 | `Mob` |
+| [**enchive**](https://github.com/skeeto/enchive) | Encrypted personal archives | — | 673 | Unlicense | `CLI` |
 | [**Mozilla VPN**](https://github.com/mozilla-mobile/mozilla-vpn-client) | A fast, secure and easy to use VPN. Built by the makers of Firefox | — | 671 | Other | `D` |
+| [**bomber**](https://github.com/devops-kung-fu/bomber) | Scans Software Bill of Materials for security vulnerabilities | — | 631 | MPL-2.0 | `CLI` |
+| [**flawz**](https://github.com/orhun/flawz) | Terminal UI for browsing security vulnerabilities (CVEs) | — | 619 | Apache-2.0 | `CLI` |
 | [**IMD - It's My Device (supercharged fork of Geto)**](https://github.com/soul-99/SU_IMD) | Settings manager/ hide settings from apps | — | 581 | GPL-3.0 | `Mob` |
 | [**Vernet - Know your network**](https://github.com/osociety/vernet) | Know your network. Discover, scan & diagnose. | — | 581 | Apache-2.0 | `Mob` |
+| [**csprecon**](https://github.com/edoardottt/csprecon) | Discover new target domains using Content Security Policy | — | 570 | MIT | `CLI` |
 | [**Fake Contacts**](https://github.com/BillDietrich/fake_contacts) | Create fake phone contacts, for data-poisoning. | — | 567 | MIT | `Mob` |
 | [**OTPClient**](https://github.com/paolostivanin/OTPClient) | Application for managing TOTP/HOTP tokens with built-in encryption | — | 563 | GPL-3.0 | `D` |
+| [**poutine**](https://github.com/boostsecurityio/poutine) | Security scanner that detects vulnerabilities in build pipelines | — | 540 | Apache-2.0 | `CLI` |
 | [**OneKeePass**](https://github.com/OneKeePass/desktop) | Offline password manager | — | 534 | GPL-3.0 | `D` |
+| [**ssh-vault**](https://github.com/ssh-vault/ssh-vault) | Encrypt/decrypt using SSH keys | — | 512 | BSD-3-Clause | `CLI` |
 | [**Picocrypt NG**](https://github.com/Picocrypt-NG/Picocrypt-NG) | A very small, very simple, yet very secure encryption tool | — | 505 | GPL-3.0 | `D` `Mob` |
+| [**medusa**](https://github.com/crytic/medusa) | Solidity smart contract fuzzer powered by go-ethereum | — | 502 | AGPL-3.0 | `CLI` |
 | [**E-Passport Reader**](https://github.com/tananaev/passport-reader) | Use the NFC chip to communicate with an electronic passport | — | 461 | — | `Mob` |
 | [**GtkHash**](https://github.com/gtkhash/gtkhash) | Calculate message digests or checksums | — | 460 | GPL-2.0 | `D` |
+| [**zzuf**](https://github.com/samhocevar/zzuf) | Transparent application input fuzzer | — | 448 | WTFPL | `CLI` |
+| [**PicoForge**](https://github.com/librekeys/picoforge) | Security keys configuration tool | — | 442 | AGPL-3.0 | `D` |
 | [**Port Authority**](https://github.com/aaronjwood/PortAuthority) | Port scanner | — | 433 | GPL-3.0 | `Mob` |
 | [**SELinuxModeChanger**](https://github.com/MrBIMC/SELinuxModeChanger) | Set SELinux mode on boot | — | 407 | GPL-3.0 | `Mob` |
+| [**doppler**](https://github.com/DopplerHQ/cli) | CLI for interacting with Doppler secrets and configuration | — | 406 | Apache-2.0 | `CLI` |
+| [**Anchr**](https://github.com/muety/anchr) | Toolbox for tiny tasks on the internet, including bookmark collections, URL shortening and (encrypted) image uploads. | — | 397 | GPL-3.0 | `SH` |
 | [**Oversec**](https://github.com/oversecio/oversec) | Privacy for All Apps! Encrypt and Disguise Messages in All Your Apps! | — | 395 | GPL-3.0 | `Mob` |
 | [**ClamUI**](https://github.com/linx-systems/clamui) | GUI for ClamAV | — | 392 | MIT | `D` |
 | [**Headwind MDM Agent**](https://github.com/h-mdm/hmdm-android) | Mobile Device Management (MDM) System for Android (mobile agent - launcher) | — | 380 | Apache-2.0 | `Mob` |
@@ -68,25 +129,34 @@
 | [**WiFi Password Manager**](https://github.com/Khh-vu/wifi-password-manager) | Simple app using Shizuku or root access to manage WiFi passwords | — | 349 | MIT | `Mob` |
 | [**Privacy Flip**](https://github.com/dorumrr/privacyflip) | Manage your device privacy based on lock/unlock state | — | 339 | MIT | `Mob` |
 | [**Anemo**](https://github.com/2bllw8/anemo) | A private local storage utility application for android. | — | 329 | GPL-3.0 | `Mob` |
+| [**Fenmark**](https://github.com/fjrevoredo/mini-diarium) | An encrypted, local-first desktop journal | — | 323 | MIT | `D` |
 | [**Webview Kiosk**](https://github.com/nktnet1/webview-kiosk) | Turn your Android device into a locked-down web page in fullscreen mode. | — | 321 | AGPL-3.0 | `Mob` |
 | [**Privacy Indicators**](https://github.com/NitishGadangi/Privacy-Indicator-App) | Get notified every time an app or a service uses camera or microphone | — | 317 | MIT | `Mob` |
 | [**Safe Space**](https://github.com/aashishksahu/SafeSpace) | A safe space for your digital valuables. | — | 307 | GPL-3.0 | `Mob` |
 | [**OnionShare**](https://github.com/onionshare/onionshare-android) | Securely and anonymously share files using the Tor network | — | 304 | GPL-3.0 | `Mob` |
 | [**Blink Comparison**](https://github.com/proninyaroslav/blink-comparison) | Simplifies comparing photos of tamper-evident seals using your eyes | — | 303 | GPL-3.0 | `Mob` |
+| [**Ad-Free**](https://github.com/abertschi/ad-free) | AdBlocker for Spotify | — | 302 | Apache-2.0 | `Mob` |
 | [**GPS Setter**](https://github.com/jqssun/android-gps-setter) | A GPS setter based on the Xposed framework. | — | 299 | GPL-3.0 | `Mob` |
 | [**Safe Notes - Encrypted Notepad**](https://github.com/keshav-space/safenotes) | Encrypted, Private note manager | — | 293 | GPL-3.0 | `Mob` |
+| [**scrutineer**](https://github.com/alpha-omega-security/scrutineer) | Security through scrutiny | — | 290 | MIT | `CLI` |
 | [**Vault Explorer**](https://github.com/R0b0To/VaultExplorer) | Encrypted container explorer: VeraCrypt, LUKS, BitLocker, Cryptomator, gocryptfs | — | 288 | GPL-3.0 | `Mob` |
+| [**ipv6toolkit**](https://github.com/fgont/ipv6toolkit) | Security assessment and troubleshooting tool for IPv6 | — | 279 | GPL-3.0 | `CLI` |
 | [**Aer - Fork of Anemo**](https://github.com/nain-F49FF806/anemo-aer) | Private storage utility for android with support for external storage media | — | 275 | GPL-3.0 | `Mob` |
+| [**sbom-tools**](https://github.com/sbom-tool/sbom-tools) | SBOM multi-tool: diff, quality, compliance, vulnerability tracking, VEXes, etc. | — | 274 | MIT | `CLI` |
 | [**Better Internet Tiles**](https://github.com/CasperVerswijvelt/Better-Internet-Tiles) | Bring back Wi-Fi and mobile data tiles on Android 12 or higher | — | 265 | GPL-3.0 | `Mob` |
 | [**Olvid**](https://github.com/olvid-io/olvid-android) | Private messaging for everyone | — | 247 | AGPL-3.0 | `Mob` |
 | [**OkcAgent**](https://github.com/DDoSolitary/OkcAgent) | Make OpenKeychain available in your Termux shell | — | 241 | MIT | `Mob` |
 | [**Ruam Mij**](https://github.com/akexorcist/ruam-mij-android) | Suspicious app scanner with privacy respects | — | 236 | Apache-2.0 | `Mob` |
+| [**Clippy**](https://github.com/0-don/clippy) | Privacy focused clipboard manager with sync and encryption | — | 235 | MIT | `D` |
+| [**wuppiefuzz**](https://github.com/TNO-S3/WuppieFuzz) | Coverage-guided REST API fuzzer developed on top of LibAFL | — | 234 | Apache-2.0 | `CLI` |
 | [**PixelKnot: Hidden Messages**](https://github.com/guardianproject/PixelKnot) | Have a secret that you want to share? Why not hide it in a picture? | — | 228 | GPL-3.0 | `Mob` |
 | [**Valv**](https://github.com/Arctosoft/Valv-Android) | An encrypted gallery vault for Android devices | — | 226 | GPL-3.0 | `Mob` |
 | [**Spectre**](https://github.com/thomasbuilds/Spectre) | Radio frequency scanner with recon and offensive capabilities | — | 217 | GPL-3.0 | `Mob` |
 | [**Koofr Vault**](https://github.com/koofr/vault) | Open source, client-side, zero-knowledge encrypted storage application by Koofr | — | 211 | MIT | `Mob` |
 | [**Inter Profile Sharing**](https://github.com/VentralDigital/InterProfileSharing) | Easily share media and text between Android user profiles | — | 206 | GPL-3.0 | `Mob` |
+| [**rolesanywhere-credential-helper**](https://github.com/aws/rolesanywhere-credential-helper) | Manages getting temporary security credentials from IAM Roles Anywhere | — | 205 | Apache-2.0 | `CLI` |
 | [**Knit**](https://github.com/getknit/knit) | Encrypted mesh chat over Wi-Fi Aware & Bluetooth — no internet, no servers. | — | 202 | GPL-3.0 | `Mob` |
+| [**urx**](https://github.com/hahwul/urx) | Extracts URLs from OSINT Archives for Security Insights | — | 195 | MIT | `CLI` |
 | [**SnapSafe**](https://github.com/SecureCamera/SecureCameraAndroid) | Snap pics of anything, safely. | — | 192 | MIT | `Mob` |
 | [**MemoryGuardian**](https://github.com/hashemi-hossein/memory-guardian) | Take Control of Your Clipboard | — | 190 | GPL-3.0 | `Mob` |
 | [**DNS Toggle**](https://github.com/ELowry/DNSToggle) | Easily toggle and automate Private DNS through the Quick Settings panel. | — | 177 | MIT | `Mob` |
@@ -95,10 +165,16 @@
 | [**Arcanum**](https://github.com/Esdex/Arcanum) | Encrypted container manager compatible with VeraCrypt | — | 170 | Apache-2.0 | `Mob` |
 | [**Trigger**](https://github.com/mwarning/trigger) | Open doors via Wi-Fi using HTTPS/SSH. | — | 169 | GPL-3.0 | `Mob` |
 | [**Sentry**](https://github.com/x13a/Sentry) | Enforce security policies | — | 161 | GPL-3.0 | `Mob` |
+| [**cyrus-sasl**](https://github.com/cyrusimap/cyrus-sasl) | Simple Authentication and Security Layer | — | 160 | Other | `CLI` |
+| [**two-ms**](https://github.com/Checkmarx/2ms) | Detect secrets in files and communication platforms | — | 159 | Apache-2.0 | `CLI` |
 | [**Skewy - anti eavesdropping**](https://github.com/skewyapp/skewyapp) | A tool to prevent eavesdropping and ultrasonic access of your smart phone. | — | 152 | GPL-3.0 | `Mob` |
+| [**tkey-ssh-agent**](https://github.com/tillitis/tkey-ssh-agent) | SSH agent for use with the TKey security stick | — | 143 | BSD-2-Clause | `CLI` |
 | [**PrivacyBreacher**](https://github.com/nandan-desai-extras/PrivacyBreacher) | Showcase privacy issues in Android | — | 139 | — | `Mob` |
+| [**vunnel**](https://github.com/anchore/vunnel) | Tool for collecting vulnerability data from various sources | — | 138 | Apache-2.0 | `CLI` |
+| [**UnApkm - Convert APKM to APKS**](https://github.com/MuntashirAkon/unapkm-android) | Decrypt Apk Mirror's APKM files and save them as APKS | — | 136 | GPL-3.0 | `Mob` |
 | [**Citrine**](https://github.com/greenart7c3/Citrine) | Nostr relay for Android | — | 135 | MIT | `Mob` |
 | [**CryptX**](https://github.com/EssByte/CryptX) | Simple Android Cryptography Toolkit | — | 135 | MIT | `Mob` |
+| [**dcfldd**](https://github.com/resurrecting-open-source-projects/dcfldd) | Enhanced version of dd for forensics and security | — | 130 | GPL-2.0 | `CLI` |
 | [**Nitrokey App2**](https://github.com/Nitrokey/nitrokey-app2) | Manage your Nitrokey 3 device | — | 127 | Apache-2.0 | `D` |
 | [**AppVerifier BG**](https://github.com/RoundSalmon4/AppVerifierBG) | Verify installed apps against shared signature hashes and databases. | — | 126 | ISC | `Mob` |
 | [**SafeDot**](https://github.com/kamaravichow/safe-dot-android) | Alerts you when a third-party application uses your device camera or microphone | — | 126 | GPL-3.0 | `Mob` |
@@ -113,10 +189,15 @@
 | [**Androidcrypt**](https://github.com/jmccoy600/androidCrypt) | Mount and access VeraCrypt encrypted volumes on Android | — | 113 | MIT | `Mob` |
 | [**Watt**](https://github.com/tuyafeng/Watt) | Disable or enable components(receivers/services/activities) easily | — | 108 | GPL-3.0 | `Mob` |
 | [**Knock on Ports**](https://github.com/impalex/knockonports) | A powerful client to manage and run port knocking sequences | — | 107 | Apache-2.0 | `Mob` |
+| [**Share Paste O2**](https://github.com/nain-F49FF806/sharepaste.oo) | Share pastes privately, with end to end encryption. | — | 102 | AGPL-3.0 | `Mob` |
+| [**sss-cli**](https://github.com/dsprenkels/sss-cli) | Shamir secret share command-line interface | — | 102 | MIT | `CLI` |
 | [**EteSync Notes - End-to-end Encrypted Notes**](https://github.com/etesync/etesync-notes) | Secure, end-to-end encrypted, and privacy respecting note taking. | — | 101 | Other | `Mob` |
 | [**Ojo RTSP IP Camera viewer**](https://github.com/penguin86/ojo) | Ojo is a basic IP Camera surveillance wall. | — | 101 | GPL-3.0 | `Mob` |
+| [**cycode**](https://github.com/cycodehq/cycode-cli) | Boost security in your dev lifecycle via SAST, SCA, Secrets & IaC scanning | — | 100 | MIT | `CLI` |
 | [**OONI Probe**](https://github.com/ooni/probe-multiplatform) | Measure Internet Censorship, Speed & Performance | — | 100 | GPL-3.0 | `Mob` |
 | [**Router Keygen YoloSec**](https://github.com/yolosec/routerkeygenAndroid) | Generate default WPA/WEP keys | — | 100 | GPL-3.0 | `Mob` |
+| [**Projectpad**](https://github.com/emmanueltouzery/projectpad2) | Projectpad allows to manage secret credentials and server information that you need to handle as a software developer or sysadmin. | — | 97 | MIT | `D` |
+| [**afflib**](https://github.com/sshock/AFFLIBv3) | Advanced Forensic Format | — | 94 | Other | `CLI` |
 | [**Motion-UI**](https://github.com/lbr38/motion-UI) | A web interface to manage your own NVR with motion. | — | 93 | GPL-3.0 | `Mob` |
 | [**Kryptos**](https://github.com/swisslite/Kryptos) | Encrypt inside any messenger: the keyboard encrypts, the screen decrypts | — | 91 | AGPL-3.0 | `Mob` |
 | [**SeekPrivacy**](https://github.com/duckniii/SeekPrivacy) | Activist-Grade Defense Against System-Level Data Surveillance | — | 91 | GPL-3.0 | `Mob` |
@@ -142,6 +223,7 @@
 | [**CarVita**](https://github.com/JeziL/carvita) | Personal assistant for managing and predicting your vehicle's maintenance needs. | — | 49 | AGPL-3.0 | `Mob` |
 | [**Privamatic**](https://github.com/techtrest/privamatic) | Your phone's privacy, scored 0–100. 50 checks, no internet permission. | — | 49 | Other | `Mob` |
 | [**CipherNotes**](https://github.com/CipherApps/cipher-notes) | Notes. Encrypted. Local. Nothing more. | — | 48 | MIT | `Mob` |
+| [**AdminControl**](https://github.com/linux-colonel/AdminControl) | Additional security settings | — | 46 | GPL-3.0 | `Mob` |
 | [**Note Crypt Pro**](https://github.com/RyuzakiKK/NoteCrypt) | Keep your notes safe and secure | — | 46 | GPL-3.0 | `Mob` |
 | [**Sentinel Lens**](https://github.com/dev-diaries41/sentinel-lens) | Facial recognition surveillance with alerts | — | 46 | GPL-3.0 | `Mob` |
 | [**PayNoWay**](https://github.com/samotari/paynoway) | Bitcoin wallet app made to test payment systems against double-spend attacks. | — | 43 | GPL-3.0 | `Mob` |
@@ -187,6 +269,7 @@
 | [**Pushie**](https://github.com/Chesire/Pushie) | Provides temporary, secure, password sharing | — | 19 | Apache-2.0 | `Mob` |
 | [**User-controlled decryption operations**](https://github.com/eriknellessen/user-controlled-decryption-operations) | Emulates a smart card and lets you control the decryption operations | — | 19 | — | `Mob` |
 | [**Droid_SCEP**](https://github.com/schorschii/Droid_SCEP) | Get certificates from a SCEP server and monitor the expiration | — | 18 | MIT | `Mob` |
+| [**DuressKeyboard**](https://github.com/pofesk0/lastcodeduresskeyboard) | Keyboard that reacts to triggers and performs security actions | — | 18 | Unlicense | `Mob` |
 | [**EXIF Remove - Strip, Randomize & View Metadata**](https://github.com/jakobkreft/exif-remove) | Remove or scramble photo metadata before sharing, with configurable templates | — | 18 | GPL-3.0 | `Mob` |
 | [**Keycard Pal**](https://github.com/mmlado/keycard-pal) | Sign Ethereum and Bitcoin by QR code with a Keycard NFC smart card | — | 18 | MIT | `Mob` |
 | [**End of Updates Checker**](https://github.com/trapplab/update-checker) | Check until when your phone gets updates. | — | 17 | MIT | `Mob` |
