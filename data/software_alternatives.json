@@ -6651,6 +6651,48 @@
      "repo": "redlib-org/redlib"
     }
    ]
+  },
+  {
+   "id": "games",
+   "title": "Games",
+   "title_tr": "Oyunlar",
+   "items": []
+  },
+  {
+   "id": "internet",
+   "title": "Browsers & internet",
+   "title_tr": "Tarayıcılar ve internet",
+   "items": []
+  },
+  {
+   "id": "maps",
+   "title": "Maps, travel & weather",
+   "title_tr": "Harita, seyahat ve hava durumu",
+   "items": []
+  },
+  {
+   "id": "health",
+   "title": "Health & fitness",
+   "title_tr": "Sağlık ve spor",
+   "items": []
+  },
+  {
+   "id": "phone",
+   "title": "Mobile system & customization",
+   "title_tr": "Mobil sistem ve kişiselleştirme",
+   "items": []
+  },
+  {
+   "id": "utility",
+   "title": "Utilities",
+   "title_tr": "Yardımcı araçlar",
+   "items": []
+  },
+  {
+   "id": "cli",
+   "title": "Command-line tools",
+   "title_tr": "Komut satırı araçları",
+   "items": []
   }
  ]
 }

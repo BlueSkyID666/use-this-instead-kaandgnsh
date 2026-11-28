@@ -6,7 +6,7 @@
 
 **Free and open-source alternatives to paid software.**
 
-593 alternatives · 34 categories · 302 self-hostable · 62 reverse-engineered · 15.4M GitHub stars in total
+12,779 open-source apps · 593 hand-picked alternatives · 41 categories · 62 reverse-engineered · 41.9M GitHub stars
 
 [**Open the searchable site →**](https://kaandgnsh.github.io/use-this-instead/)
 
@@ -20,44 +20,59 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 
 **Legend:** `SH` self-host · `W` web · `D` desktop · `Mob` mobile · `CLI` command line · `RE` reverse-engineered · *archived* = development stopped · *stale* = no code for 2 years
 
-## Categories
+## Full catalog
 
-- [UI & product design](#ui--product-design) — 8
-- [Graphics & photo](#graphics--photo) — 12
-- [3D modeling & animation](#3d-modeling--animation) — 9
-- [Video editing & effects](#video-editing--effects) — 13
-- [Audio & music](#audio--music) — 15
-- [Screen capture & streaming](#screen-capture--streaming) — 10
-- [Office suites & PDF](#office-suites--pdf) — 17
-- [Notes & knowledge management](#notes--knowledge-management) — 18
-- [Project management & tasks](#project-management--tasks) — 18
-- [Team chat & messaging](#team-chat--messaging) — 16
-- [Video conferencing & webinars](#video-conferencing--webinars) — 7
-- [Email, calendar & newsletters](#email-calendar--newsletters) — 13
-- [Cloud storage & file sharing](#cloud-storage--file-sharing) — 13
-- [Media servers, photos & books](#media-servers-photos--books) — 14
-- [Passwords & identity](#passwords--identity) — 14
-- [VPN, networking & remote access](#vpn-networking--remote-access) — 21
-- [Security & privacy](#security--privacy) — 18
-- [Backup & recovery](#backup--recovery) — 9
-- [System tools & virtualization](#system-tools--virtualization) — 27
-- [Code editors & developer tools](#code-editors--developer-tools) — 28
-- [Git hosting & CI/CD](#git-hosting--cicd) — 14
-- [Backend, databases & hosting](#backend-databases--hosting) — 34
-- [Monitoring, logging & analytics](#monitoring-logging--analytics) — 23
-- [No-code, forms & automation](#no-code-forms--automation) — 17
-- [Websites, CMS & e-commerce](#websites-cms--e-commerce) — 19
-- [CRM, ERP, finance & HR](#crm-erp-finance--hr) — 19
-- [AI & machine learning](#ai--machine-learning) — 29
-- [Science, engineering & education](#science-engineering--education) — 30
-- [Game development & gaming tools](#game-development--gaming-tools) — 31
-- [Social media & community](#social-media--community) — 15
-- [Home automation & self-hosting](#home-automation--self-hosting) — 15
-- [Translation & localization](#translation--localization) — 5
-- [Hardware & vendor apps](#hardware--vendor-apps) — 25
-- [Compatibility layers & reimplementations](#compatibility-layers--reimplementations) — 17
+12,779 live open-source projects: 593 hand-picked alternatives with the paid product they replace, plus a broad catalog imported from awesome-selfhosted, Flathub, F-Droid and Homebrew. Archived and missing repositories are removed automatically. The site searches all of them.
 
-## UI & product design
+| Category | Hand-picked | All entries |
+|---|--:|--:|
+| Command-line tools | — | [4,511](catalog/cli.md) |
+| Games | — | [861](catalog/games.md) |
+| Media servers, photos & books | [14](#media-servers-photos--books) | [791](catalog/medya.md) |
+| Utilities | — | [585](catalog/utility.md) |
+| Science, engineering & education | [30](#science-engineering--education) | [430](catalog/bilim.md) |
+| Code editors & developer tools | [28](#code-editors--developer-tools) | [420](catalog/editor.md) |
+| VPN, networking & remote access | [21](#vpn-networking--remote-access) | [412](catalog/ag.md) |
+| System tools & virtualization | [27](#system-tools--virtualization) | [380](catalog/sistem.md) |
+| Mobile system & customization | — | [370](catalog/phone.md) |
+| CRM, ERP, finance & HR | [19](#crm-erp-finance--hr) | [304](catalog/is.md) |
+| Notes & knowledge management | [18](#notes--knowledge-management) | [294](catalog/notlar.md) |
+| Security & privacy | [18](#security--privacy) | [254](catalog/guvenlik.md) |
+| Home automation & self-hosting | [15](#home-automation--self-hosting) | [251](catalog/ev.md) |
+| Maps, travel & weather | — | [245](catalog/maps.md) |
+| Office suites & PDF | [17](#office-suites--pdf) | [243](catalog/ofis.md) |
+| Health & fitness | — | [242](catalog/health.md) |
+| Team chat & messaging | [16](#team-chat--messaging) | [227](catalog/iletisim.md) |
+| Graphics & photo | [12](#graphics--photo) | [201](catalog/grafik.md) |
+| Browsers & internet | — | [193](catalog/internet.md) |
+| Audio & music | [15](#audio--music) | [186](catalog/ses.md) |
+| Email, calendar & newsletters | [13](#email-calendar--newsletters) | [180](catalog/eposta.md) |
+| Project management & tasks | [18](#project-management--tasks) | [170](catalog/proje.md) |
+| Cloud storage & file sharing | [13](#cloud-storage--file-sharing) | [169](catalog/bulut.md) |
+| Game development & gaming tools | [31](#game-development--gaming-tools) | [157](catalog/oyun.md) |
+| Social media & community | [15](#social-media--community) | [113](catalog/sosyal.md) |
+| Passwords & identity | [14](#passwords--identity) | [90](catalog/parola.md) |
+| Websites, CMS & e-commerce | [19](#websites-cms--e-commerce) | [64](catalog/cms.md) |
+| Monitoring, logging & analytics | [23](#monitoring-logging--analytics) | [60](catalog/izleme.md) |
+| AI & machine learning | [29](#ai--machine-learning) | [60](catalog/ai.md) |
+| No-code, forms & automation | [17](#no-code-forms--automation) | [55](catalog/nocode.md) |
+| Backend, databases & hosting | [34](#backend-databases--hosting) | [53](catalog/backend.md) |
+| Translation & localization | [5](#translation--localization) | [33](catalog/yerel.md) |
+| Video editing & effects | [13](#video-editing--effects) | [31](catalog/video.md) |
+| Video conferencing & webinars | [7](#video-conferencing--webinars) | [29](catalog/konferans.md) |
+| Git hosting & CI/CD | [14](#git-hosting--cicd) | [29](catalog/git-ci.md) |
+| Hardware & vendor apps | [25](#hardware--vendor-apps) | [25](catalog/donanim.md) |
+| 3D modeling & animation | [9](#3d-modeling--animation) | [17](catalog/3d.md) |
+| Compatibility layers & reimplementations | [17](#compatibility-layers--reimplementations) | [17](catalog/uyumluluk.md) |
+| Screen capture & streaming | [10](#screen-capture--streaming) | [10](catalog/kayit.md) |
+| Backup & recovery | [9](#backup--recovery) | [9](catalog/yedek.md) |
+| UI & product design | [8](#ui--product-design) | [8](catalog/tasarim.md) |
+
+## Hand-picked alternatives
+
+Each one is matched to the paid product it replaces and described by hand.
+
+### UI & product design
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -70,9 +85,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | Visio, Lucidchart | [**draw.io**](https://github.com/jgraph/drawio) | Flowcharts, network and architecture diagrams; offline desktop app available. | 9.6k | Apache-2.0 | `W` `D` `SH` |
 | Framer, Webflow | [**Webstudio**](https://github.com/webstudio-is/webstudio) | Visual website builder, Webflow-like and self-hostable. | 9.2k | AGPL-3.0 | `W` `SH` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/tasarim.md">all 8 in this category</a></div>
 
-## Graphics & photo
+### Graphics & photo
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -89,9 +104,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | Illustrator, CorelDRAW | [**Inkscape**](https://gitlab.com/inkscape/inkscape) | Professional vector drawing; native SVG, PDF/AI import. | — | — | `D` |
 | Lightroom (catalog) | [**digiKam**](https://invent.kde.org/graphics/digikam) | Tagging, face recognition and search for large photo libraries. | — | — | `D` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/grafik.md">all 201 in this category</a></div>
 
-## 3D modeling & animation
+### 3D modeling & animation
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -105,9 +120,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | KeyShot, V-Ray | [**LuxCoreRender**](https://github.com/LuxCoreRender/LuxCore) | Physically based, unbiased render engine. | 1.4k | Apache-2.0 | `D` |
 | Marvelous Designer | [**Seamly2D**](https://github.com/FashionFreedom/Seamly2D) | Parametric garment pattern design. | 1.1k | GPL-3.0 | `D` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/3d.md">all 17 in this category</a></div>
 
-## Video editing & effects
+### Video editing & effects
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -125,9 +140,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | After Effects | [**Natron**](https://github.com/NatronGitHub/Natron) | Node-based compositing and visual effects. | 5.8k | GPL-2.0 | `D` |
 | After Effects (motion graphics) | [**Glaxnimate**](https://gitlab.com/mattbas/glaxnimate) | Vector motion graphics and Lottie animations. | — | — | `D` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/video.md">all 31 in this category</a></div>
 
-## Audio & music
+### Audio & music
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -147,9 +162,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | Guitar Pro | [**TuxGuitar**](https://github.com/helge17/tuxguitar) | Tablature editor that opens Guitar Pro files. | 1.7k | — | `D` `RE` |
 | Adobe Audition | [**Tenacity**](https://codeberg.org/tenacityteam/tenacity) | Audacity fork without telemetry. | — | — | `D` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/ses.md">all 186 in this category</a></div>
 
-## Screen capture & streaming
+### Screen capture & streaming
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -164,9 +179,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | Snagit | [**ksnip**](https://github.com/ksnip/ksnip) | Cross-platform annotated screenshots. | 3.4k | GPL-3.0 | `D` |
 | Twitch Studio | [**Chatterino**](https://github.com/Chatterino/chatterino2) | Advanced Twitch chat client. | 2.6k | MIT | `D` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/kayit.md">all 10 in this category</a></div>
 
-## Office suites & PDF
+### Office suites & PDF
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -188,9 +203,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | Microsoft 365 | [**Collabora Online**](https://github.com/CollaboraOnline/online) | LibreOffice-based web office, integrates with Nextcloud. | 3.4k | Other | `W` `SH` |
 | Adobe Acrobat Reader, Foxit | [**Okular**](https://github.com/KDE/okular) | PDF, EPUB and DjVu viewing, annotation and signing. | 1.6k | — | `D` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/ofis.md">all 243 in this category</a></div>
 
-## Notes & knowledge management
+### Notes & knowledge management
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -213,9 +228,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | Notion | [**AnyType**](https://github.com/anyproto/anytype-ts) | End-to-end encrypted, local-first, object-based workspace. | 9.2k | Other | `D` `Mob` |
 | Evernote, Apple Notes | [**Standard Notes**](https://github.com/standardnotes/app) | Simple, end-to-end encrypted notes. | 6.7k | AGPL-3.0 | `D` `Mob` `W` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/notlar.md">all 294 in this category</a></div>
 
-## Project management & tasks
+### Project management & tasks
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -238,9 +253,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | Calendly | [**Easy!Appointments**](https://github.com/alextselegidis/easyappointments) | Service-based appointment booking. | 4.5k | GPL-3.0 | `W` `SH` |
 | Jira | [**Taiga**](https://github.com/taigaio/taiga-back) | Simple agile tool for Scrum and Kanban. | 858 | MPL-2.0 | `W` `SH` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/proje.md">all 170 in this category</a></div>
 
-## Team chat & messaging
+### Team chat & messaging
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -261,9 +276,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | Telegram (desktop) | [**Delta Chat**](https://github.com/deltachat/deltachat-desktop) | Encrypted chat over email infrastructure. | 1.7k | GPL-3.0 | `D` `Mob` |
 | WhatsApp | [**Session**](https://github.com/session-foundation/session-android) | Onion-routed messaging without a phone number. | 968 | GPL-3.0 | `Mob` `D` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/iletisim.md">all 227 in this category</a></div>
 
-## Video conferencing & webinars
+### Video conferencing & webinars
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -275,9 +290,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | Slido, Mentimeter | [**Claper**](https://github.com/ClaperCo/Claper) | Live polls and Q&A for presentations. | 835 | AGPL-3.0 | `W` `SH` |
 | Kahoot | [**ClassQuiz**](https://github.com/mawoka-myblock/ClassQuiz) | Live classroom quizzes. | 739 | MPL-2.0 | `W` `SH` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/konferans.md">all 29 in this category</a></div>
 
-## Email, calendar & newsletters
+### Email, calendar & newsletters
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -295,9 +310,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | SimpleLogin, Firefox Relay | [**addy.io**](https://github.com/anonaddy/anonaddy) | Unlimited email aliases for privacy. | 5k | AGPL-3.0 | `W` `SH` |
 | Gmail (webmail) | [**SnappyMail**](https://github.com/the-djmaze/snappymail) | Fast, modern webmail. | 1.8k | AGPL-3.0 | `W` `SH` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/eposta.md">all 180 in this category</a></div>
 
-## Cloud storage & file sharing
+### Cloud storage & file sharing
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -315,9 +330,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | WeTransfer | [**PsiTransfer**](https://github.com/psi-4ward/psitransfer) | Account-free large file sharing. | 2k | BSD-2-Clause | `W` `SH` |
 | Amazon S3, Google Cloud Storage | [**Garage**](https://git.deuxfleurs.fr/Deuxfleurs/garage) | Geo-distributed S3 storage for small clusters. | — | — | `SH` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/bulut.md">all 169 in this category</a></div>
 
-## Media servers, photos & books
+### Media servers, photos & books
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -336,9 +351,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | Spotify Podcast, Pocket Casts | [**AntennaPod**](https://github.com/AntennaPod/AntennaPod) | Podcast manager for Android. | 8.4k | GPL-3.0 | `Mob` |
 | Letterboxd, Goodreads | [**Ryot**](https://github.com/IgnisDa/ryot) | Track movies, shows, books and games in one place. | 3.7k | GPL-3.0 | `SH` `W` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/medya.md">all 791 in this category</a></div>
 
-## Passwords & identity
+### Passwords & identity
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -357,9 +372,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | 1Password, Proton Pass | [**Padloc**](https://github.com/padloc/padloc) | Simple password manager with team sharing. | 2.9k | Other | `W` `SH` |
 | Authy | [**2FAS**](https://github.com/twofas/2fas-android) | 2FA app with backups. | 1.6k | GPL-3.0 | `Mob` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/parola.md">all 90 in this category</a></div>
 
-## VPN, networking & remote access
+### VPN, networking & remote access
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -385,9 +400,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | Citrix, VMware Horizon | [**Apache Guacamole**](https://github.com/apache/guacamole-server) | Clientless, in-browser remote desktop gateway. | 4.1k | Apache-2.0 | `W` `SH` |
 | Royal TS, Remote Desktop Manager | [**Remmina**](https://gitlab.com/Remmina/Remmina) | RDP, VNC, SSH and SPICE client (Linux). | — | — | `D` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/ag.md">all 412 in this category</a></div>
 
-## Security & privacy
+### Security & privacy
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -410,9 +425,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | Splunk | [**Security Onion**](https://github.com/Security-Onion-Solutions/securityonion) | Distribution for threat hunting and network security monitoring. | 5k | Other | `SH` |
 | Nessus, Qualys | [**OpenVAS**](https://github.com/greenbone/openvas-scanner) | Network vulnerability scanner. | 5k | GPL-2.0 | `SH` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/guvenlik.md">all 254 in this category</a></div>
 
-## Backup & recovery
+### Backup & recovery
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -426,9 +441,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | Norton Ghost, Macrium Reflect | [**Clonezilla**](https://github.com/stevenshiau/clonezilla) | Disk cloning and imaging. | 1k | GPL-2.0 | `D` |
 | Veeam (server backup) | [**UrBackup**](https://github.com/uroni/urbackup_backend) | Client-server network backup system. | 956 | AGPL-3.0 | `SH` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/yedek.md">all 9 in this category</a></div>
 
-## System tools & virtualization
+### System tools & virtualization
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -460,9 +475,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | Partition Magic, EaseUS Partition | [**GParted**](https://gitlab.gnome.org/GNOME/gparted) | Create, move and resize disk partitions. | — | — | `D` |
 | UltraISO | [**Impression**](https://gitlab.com/adhami3310/Impression) | Simple bootable USB creator. | — | — | `D` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/sistem.md">all 380 in this category</a></div>
 
-## Code editors & developer tools
+### Code editors & developer tools
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -495,9 +510,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | Qt Creator (commercial), CLion | [**KDevelop**](https://github.com/KDE/kdevelop) | IDE for C/C++, Python and PHP. | 599 | Other | `D` |
 | Kaleidoscope, Beyond Compare | [**Meld**](https://gitlab.gnome.org/GNOME/meld) | File and folder diff and merge. | — | — | `D` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/editor.md">all 420 in this category</a></div>
 
-## Git hosting & CI/CD
+### Git hosting & CI/CD
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -516,9 +531,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | GitHub | [**Forgejo**](https://codeberg.org/forgejo/forgejo) | Community-governed Gitea fork aiming for federation. | — | — | `W` `SH` |
 | GitHub Enterprise | [**GitLab CE**](https://gitlab.com/gitlab-org/gitlab-foss) | Complete DevOps platform: git, CI/CD, issues, registry. | — | — | `W` `SH` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/git-ci.md">all 29 in this category</a></div>
 
-## Backend, databases & hosting
+### Backend, databases & hosting
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -557,9 +572,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | Bitly, Rebrandly | [**Shlink**](https://github.com/shlinkio/shlink) | URL shortener with your own domain and stats. | 5.5k | MIT | `SH` |
 | cPanel, Plesk | [**HestiaCP**](https://github.com/hestiacp/hestiacp) | Web, mail and DNS hosting control panel. | 4.6k | GPL-3.0 | `SH` `W` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/backend.md">all 53 in this category</a></div>
 
-## Monitoring, logging & analytics
+### Monitoring, logging & analytics
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -587,9 +602,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | Looker Studio | [**Evidence**](https://github.com/evidence-dev/evidence) | BI reports as code with SQL and Markdown. | 7.2k | MIT | `W` `CLI` |
 | Sentry (SaaS), Bugsnag | [**GlitchTip**](https://gitlab.com/glitchtip/glitchtip-backend) | Error tracking compatible with Sentry SDKs. | — | — | `SH` `W` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/izleme.md">all 60 in this category</a></div>
 
-## No-code, forms & automation
+### No-code, forms & automation
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -611,9 +626,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | Linktree | [**LittleLink**](https://github.com/sethcottle/littlelink) | Single-page link list. | 3.1k | MIT | `W` |
 | Airtable | [**Baserow**](https://gitlab.com/baserow/baserow) | No-code database and application builder. | — | — | `SH` `W` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/nocode.md">all 55 in this category</a></div>
 
-## Websites, CMS & e-commerce
+### Websites, CMS & e-commerce
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -637,9 +652,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | Gumroad | [**Hi.Events**](https://github.com/HiEventsDev/Hi.Events) | Event ticket sales and management. | 4.2k | Other | `SH` `W` |
 | Eventbrite | [**pretix**](https://github.com/pretix/pretix) | Ticket sales and check-in. | 2.6k | Other | `SH` `W` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/cms.md">all 64 in this category</a></div>
 
-## CRM, ERP, finance & HR
+### CRM, ERP, finance & HR
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -663,9 +678,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | BambooHR | [**OrangeHRM**](https://github.com/orangehrm/orangehrm) | Human resources management. | 1.2k | GPL-3.0 | `SH` `W` |
 | Greenhouse, Lever | [**OpenCATS**](https://github.com/opencats/OpenCATS) | Recruiting and applicant tracking system. | 789 | Other | `SH` `W` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/is.md">all 304 in this category</a></div>
 
-## AI & machine learning
+### AI & machine learning
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -699,9 +714,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | ElevenLabs | [**Piper**](https://github.com/OHF-Voice/piper1-gpl) | Fast local text-to-speech in many languages. | 6.4k | GPL-3.0 | `CLI` |
 | ElevenLabs (voice cloning) | [**GPT-SoVITS**](https://github.com/RVC-Boss/GPT-SoVITS) | Voice cloning from a few seconds of audio. | 53 | MIT | `SH` `W` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/ai.md">all 60 in this category</a></div>
 
-## Science, engineering & education
+### Science, engineering & education
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -736,9 +751,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | Altium, OrCAD, Eagle | [**KiCad**](https://gitlab.com/kicad/code/kicad) | Professional-grade schematic and PCB design. | — | — | `D` |
 | MATLAB, Simulink | [**Scilab**](https://gitlab.com/scilab/scilab) | Numerical computing with Xcos block-diagram simulation. | — | — | `D` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/bilim.md">all 430 in this category</a></div>
 
-## Game development & gaming tools
+### Game development & gaming tools
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -774,9 +789,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | FMOD, Wwise (sound effects) | [**jsfxr**](https://github.com/chr15m/jsfxr) | Retro game sound effect generator. | 472 | Unlicense | `W` |
 | The Elder Scrolls III: Morrowind (original engine) | [**OpenMW**](https://gitlab.com/OpenMW/openmw) | Open engine reimplementation; needs the original game data. | — | — | `D` `RE` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/oyun.md">all 157 in this category</a></div>
 
-## Social media & community
+### Social media & community
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -796,9 +811,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | vBulletin, XenForo | [**Flarum**](https://github.com/flarum/framework) | Lightweight, elegant forum software. | 6.8k | MIT | `SH` `W` |
 | Facebook Events, Meetup | [**Mobilizon**](https://framagit.org/framasoft/mobilizon) | Federated events and groups platform. | — | — | `SH` `W` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/sosyal.md">all 113 in this category</a></div>
 
-## Home automation & self-hosting
+### Home automation & self-hosting
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -818,9 +833,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | SmartThings | [**openHAB**](https://github.com/openhab/openhab-core) | Vendor-neutral home automation. | 1.2k | EPL-2.0 | `SH` `W` |
 | Alexa, Siri | [**Home Assistant Assist (Wyoming)**](https://github.com/OHF-Voice/wyoming) | Protocol for a local voice assistant. | 422 | MIT | `SH` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/ev.md">all 251 in this category</a></div>
 
-## Translation & localization
+### Translation & localization
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -830,9 +845,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | Poedit Pro | [**Lokalize**](https://github.com/KDE/lokalize) | Gettext/XLIFF translation editor. | 32 | — | `D` |
 | SDL Trados | [**OmegaT**](https://sourceforge.net/projects/omegat/) | Translation memory (CAT) tool. | — | — | `D` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/yerel.md">all 33 in this category</a></div>
 
-## Hardware & vendor apps
+### Hardware & vendor apps
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -862,9 +877,9 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | Mi Fitness, Zepp, Huawei Health, Garmin Connect | [**Gadgetbridge**](https://codeberg.org/Freeyourgadget/Gadgetbridge) | Use smartwatches and fitness bands without the vendor cloud app. | — | — | `Mob` `RE` |
 | NVIDIA proprietary driver (Linux) | [**Mesa (NVK, Nouveau)**](https://gitlab.freedesktop.org/mesa/mesa) | Open Vulkan and OpenGL drivers, including NVK for NVIDIA GPUs. | — | — | `D` `RE` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/donanim.md">all 25 in this category</a></div>
 
-## Compatibility layers & reimplementations
+### Compatibility layers & reimplementations
 
 | Instead of | Use | What it does | Stars | License | Type |
 |---|---|---|--:|---|---|
@@ -886,7 +901,7 @@ Every entry is checked against the GitHub API: does the repo exist, how many sta
 | Windows Server (file sharing, Active Directory) | [**Samba**](https://github.com/samba-team/samba) | SMB file and print sharing plus an Active Directory domain controller. | 1.2k | GPL-3.0 | `SH` `RE` |
 | Microsoft Outlook (for Exchange) | [**DavMail**](https://github.com/mguessan/davmail) | Gateway that lets any IMAP/CalDAV client talk to Exchange and Office 365. | 780 | GPL-2.0 | `D` `CLI` `RE` |
 
-<div align="right"><a href="#categories">back to top</a></div>
+<div align="right"><a href="#full-catalog">back to top</a> · <a href="catalog/uyumluluk.md">all 17 in this category</a></div>
 
 ## Contributing
 
@@ -898,6 +913,6 @@ Details: [CONTRIBUTING.md](CONTRIBUTING.md)
 
 ## License
 
-The list and scripts are [MIT](LICENSE) licensed. Listed projects are under their own licenses.
+Scripts and the hand-picked list are [MIT](LICENSE) licensed. Imported catalog data keeps its source licenses (awesome-selfhosted entries are CC BY-SA 3.0); see [NOTICE.md](NOTICE.md). Listed projects are under their own licenses.
 
 <sub>Generated: 2026-11-28 · [https://github.com/kaandgnsh/use-this-instead](https://github.com/kaandgnsh/use-this-instead)</sub>

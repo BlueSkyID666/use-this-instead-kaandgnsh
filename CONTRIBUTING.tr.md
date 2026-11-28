@@ -26,6 +26,12 @@ Liste tek bir kaynaktan üretilir: `data/software_alternatives.json`. `README.md
 - Ana dil İngilizcedir: `desc` ve `for` İngilizce, Türkçesi `_tr` alanlarında.
 - Yıldız, lisans ve güncellik bilgisini yazma; betik GitHub API'den çeker.
 
+## Geniş katalog
+
+`data/catalog.json`, `scripts/import_sources.py` tarafından awesome-selfhosted, Flathub, F-Droid ve Homebrew'den üretilir
+([NOTICE.md](NOTICE.md)) ve haftalık tazelenir. Elle düzenlenmez: girdiyi kaynağında düzelt ya da uygun bir `for` eşleşmesiyle
+elle seçilmiş listeye taşı. Arşivlenen ya da kaybolan repolar kendiliğinden çıkarılır.
+
 ## Kabul ölçütleri
 
 - Açık kaynak ya da kaynağı açık ve ücretsiz kullanılabilir olmalı.

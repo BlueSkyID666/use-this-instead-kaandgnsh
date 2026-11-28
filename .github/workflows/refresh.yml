@@ -14,11 +14,16 @@ permissions:
 jobs:
   refresh:
     runs-on: ubuntu-latest
+    timeout-minutes: 60
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
+      - name: Import catalog sources
+        run: |
+          pip install --quiet pyyaml
+          python3 scripts/import_sources.py
       - name: Verify GitHub data and regenerate
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
@@ -27,5 +32,5 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add -A README.md README.tr.md docs/index.html data/
-          git diff --cached --quiet || { git commit -m "chore: refresh stars and license data"; git push; }
+          git add -A README.md README.tr.md catalog/ docs/index.html data/
+          git diff --cached --quiet || { git commit -m "chore: refresh catalog, stars and license data"; git push; }
