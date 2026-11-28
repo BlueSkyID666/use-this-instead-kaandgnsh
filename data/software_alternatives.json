@@ -1,0 +1,5374 @@
+{
+ "version": "3.0",
+ "categories": [
+  {
+   "id": "tasarim",
+   "title": "Arayüz ve ürün tasarımı",
+   "items": [
+    {
+     "for": "Figma, Sketch, Adobe XD",
+     "use": "Penpot",
+     "repo": "penpot/penpot",
+     "desc": "Tarayıcıda çalışan, SVG tabanlı arayüz ve prototip aracı. Ekip çalışması ve self-host.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Miro, Mural",
+     "use": "Excalidraw",
+     "repo": "excalidraw/excalidraw",
+     "desc": "El çizimi görünümlü, gerçek zamanlı ortak beyaz tahta.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Miro, Notion",
+     "use": "AFFiNE",
+     "repo": "toeverything/AFFiNE",
+     "desc": "Belge, beyaz tahta ve veritabanını tek tuvalde birleştiren çalışma alanı.",
+     "tags": [
+      "web",
+      "masaüstü",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Visio, Lucidchart",
+     "use": "draw.io",
+     "repo": "jgraph/drawio",
+     "desc": "Akış şeması, ağ ve mimari diyagramları; çevrimdışı masaüstü sürümü var.",
+     "tags": [
+      "web",
+      "masaüstü",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Lucidchart",
+     "use": "Mermaid",
+     "repo": "mermaid-js/mermaid",
+     "desc": "Metinden diyagram üretir; GitHub ve çoğu Markdown aracında yerleşik.",
+     "tags": [
+      "cli",
+      "web"
+     ]
+    },
+    {
+     "for": "Framer, Webflow",
+     "use": "Webstudio",
+     "repo": "webstudio-is/webstudio",
+     "desc": "Görsel web sitesi oluşturucu; Webflow benzeri, self-host edilebilir.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Framer, Webflow",
+     "use": "GrapesJS",
+     "repo": "GrapesJS/grapesjs",
+     "desc": "Sürükle-bırak web sayfası ve e-posta şablonu oluşturma çatısı.",
+     "tags": [
+      "web"
+     ]
+    },
+    {
+     "for": "Iconjar, Noun Project",
+     "use": "Lucide",
+     "repo": "lucide-icons/lucide",
+     "desc": "1500+ tutarlı, açık lisanslı çizgi ikon seti.",
+     "tags": [
+      "web"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grafik",
+   "title": "Grafik ve fotoğraf",
+   "items": [
+    {
+     "for": "Photoshop",
+     "use": "GIMP",
+     "repo": "GNOME/gimp",
+     "desc": "Katmanlı raster düzenleme, rötuş ve kompozisyon. 3.0 ile tahribatsız filtreler geldi.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Photoshop",
+     "use": "Krita",
+     "repo": "KDE/krita",
+     "desc": "Dijital resim ve illüstrasyon odaklı; fırça motoru çok güçlü.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Photoshop",
+     "use": "miniPaint",
+     "repo": "viliusle/miniPaint",
+     "desc": "Kurulum gerektirmeyen tarayıcı içi görsel düzenleyici.",
+     "tags": [
+      "web"
+     ]
+    },
+    {
+     "for": "Illustrator, CorelDRAW",
+     "use": "Inkscape",
+     "desc": "Profesyonel vektör çizim; SVG yerel biçim, PDF/AI içe aktarma.",
+     "tags": [
+      "masaüstü"
+     ],
+     "url": "https://gitlab.com/inkscape/inkscape"
+    },
+    {
+     "for": "Lightroom",
+     "use": "darktable",
+     "repo": "darktable-org/darktable",
+     "desc": "RAW geliştirme ve fotoğraf arşivi yönetimi; tahribatsız iş akışı.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Lightroom, Capture One",
+     "use": "RawTherapee",
+     "repo": "RawTherapee/RawTherapee",
+     "desc": "Yüksek kaliteli RAW işleme, gelişmiş renk ve keskinlik araçları.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Lightroom (katalog)",
+     "use": "digiKam",
+     "desc": "Büyük fotoğraf arşivleri için etiketleme, yüz tanıma ve arama.",
+     "tags": [
+      "masaüstü"
+     ],
+     "url": "https://invent.kde.org/graphics/digikam"
+    },
+    {
+     "for": "Affinity Publisher, InDesign",
+     "use": "Scribus",
+     "repo": "scribusproject/scribus",
+     "desc": "Masaüstü yayıncılık: dergi, broşür, baskıya hazır PDF.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Remove.bg",
+     "use": "rembg",
+     "repo": "danielgatis/rembg",
+     "desc": "Görsellerden arka planı yerel olarak kaldırır; CLI ve kütüphane.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "Topaz Gigapixel",
+     "use": "Upscayl",
+     "repo": "upscayl/upscayl",
+     "desc": "Yapay zekâ ile görsel büyütme; tamamen çevrimdışı.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Adobe Bridge, ACDSee",
+     "use": "nomacs",
+     "repo": "nomacs/nomacs",
+     "desc": "Hızlı görsel görüntüleyici ve basit düzenleyici.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "TinyPNG, ImageOptim",
+     "use": "Squoosh",
+     "repo": "GoogleChromeLabs/squoosh",
+     "desc": "Tarayıcıda görsel sıkıştırma ve biçim dönüştürme; karşılaştırmalı önizleme.",
+     "tags": [
+      "web"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "3d",
+   "title": "3B modelleme ve animasyon",
+   "items": [
+    {
+     "for": "Maya, 3ds Max, Cinema 4D",
+     "use": "Blender",
+     "repo": "blender/blender",
+     "desc": "Modelleme, heykel, animasyon, render, VFX ve video kurgusu tek pakette.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Substance Painter",
+     "use": "ArmorPaint",
+     "repo": "armory3d/armorpaint",
+     "desc": "3B modellere PBR doku boyama.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Houdini (prosedürel)",
+     "use": "Material Maker",
+     "repo": "RodZill4/material-maker",
+     "desc": "Düğüm tabanlı prosedürel doku ve malzeme üretimi.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "KeyShot, V-Ray",
+     "use": "LuxCoreRender",
+     "repo": "LuxCoreRender/LuxCore",
+     "desc": "Fizik tabanlı gerçekçi render motoru.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Marvelous Designer",
+     "use": "Seamly2D",
+     "repo": "FashionFreedom/Seamly2D",
+     "desc": "Parametrik giysi kalıbı tasarımı.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Spine, Moho",
+     "use": "Synfig Studio",
+     "repo": "synfig/synfig",
+     "desc": "Vektör tabanlı 2B animasyon; ara kare otomatik.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Toon Boom Harmony",
+     "use": "OpenToonz",
+     "repo": "opentoonz/opentoonz",
+     "desc": "Stüdyo Ghibli'nin kullandığı Toonz tabanlı 2B animasyon.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "TVPaint",
+     "use": "Pencil2D",
+     "repo": "pencil2d/pencil",
+     "desc": "Basit, el çizimi kare kare 2B animasyon.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Mixamo",
+     "use": "MakeHuman",
+     "repo": "makehumancommunity/makehuman",
+     "desc": "Parametrik insan modeli üretimi, iskeletle birlikte.",
+     "tags": [
+      "masaüstü"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "video",
+   "title": "Video kurgu ve efekt",
+   "items": [
+    {
+     "for": "Premiere Pro, Final Cut Pro",
+     "use": "Kdenlive",
+     "repo": "KDE/kdenlive",
+     "desc": "Çok izli profesyonel kurgu, efektler, proxy kurgu, altyazı.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Premiere Pro",
+     "use": "Shotcut",
+     "repo": "mltframework/shotcut",
+     "desc": "Geniş biçim desteği olan platformlar arası video düzenleyici.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "iMovie, Filmora",
+     "use": "OpenShot",
+     "repo": "OpenShot/openshot-qt",
+     "desc": "Başlangıç dostu, sade arayüzlü kurgu.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "DaVinci Resolve, Premiere Pro",
+     "use": "Olive",
+     "repo": "olive-editor/olive",
+     "desc": "Düğüm tabanlı, renk yönetimli yeni nesil kurgu (alfa).",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "After Effects",
+     "use": "Natron",
+     "repo": "NatronGitHub/Natron",
+     "desc": "Düğüm tabanlı kompozit ve görsel efekt.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "After Effects (motion)",
+     "use": "Glaxnimate",
+     "repo": "",
+     "url": "https://gitlab.com/mattbas/glaxnimate",
+     "desc": "Vektör hareketli grafik ve Lottie animasyonları.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "After Effects (kodla)",
+     "use": "Remotion",
+     "repo": "remotion-dev/remotion",
+     "desc": "React ile programatik video üretimi.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "Adobe Media Encoder, Movavi Converter",
+     "use": "HandBrake",
+     "repo": "HandBrake/HandBrake",
+     "desc": "Video dönüştürme ve sıkıştırma; hazır ön ayarlar.",
+     "tags": [
+      "masaüstü",
+      "cli"
+     ]
+    },
+    {
+     "for": "Adobe Media Encoder",
+     "use": "FFmpeg",
+     "repo": "FFmpeg/FFmpeg",
+     "desc": "Her biçimi okuyan/yazan komut satırı medya aracı.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "Descript, Rev",
+     "use": "Subtitle Edit",
+     "repo": "SubtitleEdit/subtitleedit",
+     "desc": "Altyazı düzenleme, senkron ve Whisper ile otomatik altyazı.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Descript (otomatik altyazı)",
+     "use": "Buzz",
+     "repo": "chidiwilliams/buzz",
+     "desc": "Whisper ile yerel ses/video yazıya dökme ve çeviri.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Topaz Video AI",
+     "use": "Video2X",
+     "repo": "k4yt3x/video2x",
+     "desc": "Yapay zekâ ile video büyütme ve kare enterpolasyonu.",
+     "tags": [
+      "cli",
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "VLC Pro, KMPlayer",
+     "use": "mpv",
+     "repo": "mpv-player/mpv",
+     "desc": "Hafif, betiklenebilir, donanım hızlandırmalı oynatıcı.",
+     "tags": [
+      "masaüstü"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ses",
+   "title": "Ses ve müzik",
+   "items": [
+    {
+     "for": "Adobe Audition",
+     "use": "Audacity",
+     "repo": "audacity/audacity",
+     "desc": "Ses kaydı, kesme, gürültü azaltma, efekt.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Adobe Audition",
+     "use": "Tenacity",
+     "repo": "",
+     "url": "https://codeberg.org/tenacityteam/tenacity",
+     "desc": "Audacity çatallaması; telemetrisiz.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Pro Tools, Logic Pro, Cubase",
+     "use": "Ardour",
+     "repo": "Ardour/ardour",
+     "desc": "Profesyonel çok izli kayıt, miks ve mastering DAW.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "FL Studio, Ableton Live",
+     "use": "LMMS",
+     "repo": "LMMS/lmms",
+     "desc": "Desen tabanlı beat ve müzik üretimi, yerleşik sentezleyiciler.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Ableton Live",
+     "use": "Zrythm",
+     "repo": "zrythm/zrythm",
+     "desc": "Modern, otomasyon odaklı DAW.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Serum, Massive",
+     "use": "Vital",
+     "repo": "mtytel/vital",
+     "desc": "Dalga tablosu sentezleyici (VST/AU).",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Serum",
+     "use": "Surge XT",
+     "repo": "surge-synthesizer/surge",
+     "desc": "Hibrit sentezleyici; yüzlerce hazır ses.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Sibelius, Finale",
+     "use": "MuseScore",
+     "repo": "musescore/MuseScore",
+     "desc": "Nota yazımı, çalma ve paylaşım.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Guitar Pro",
+     "use": "TuxGuitar",
+     "repo": "helge17/tuxguitar",
+     "desc": "Tablatür editörü; GP dosyalarını açar.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "iZotope RX (stem ayırma)",
+     "use": "Demucs",
+     "repo": "adefossez/demucs",
+     "desc": "Şarkıyı vokal, davul, bas ve diğer olarak ayırır.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "iZotope RX",
+     "use": "Ultimate Vocal Remover",
+     "repo": "Anjok07/ultimatevocalremovergui",
+     "desc": "Arayüzlü vokal/enstrüman ayırma.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Spotify",
+     "use": "Navidrome",
+     "repo": "navidrome/navidrome",
+     "desc": "Kendi müzik arşivini her cihazdan dinletir; Subsonic uyumlu.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "iTunes, MusicBee",
+     "use": "Strawberry",
+     "repo": "strawberrymusicplayer/strawberry",
+     "desc": "Müzik kütüphanesi yöneticisi ve oynatıcı.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Voicemod",
+     "use": "EasyEffects",
+     "repo": "wwmm/easyeffects",
+     "desc": "Linux için sistem geneli ses efektleri ve EQ.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Krisp",
+     "use": "NoiseTorch",
+     "repo": "noisetorch/NoiseTorch",
+     "desc": "Mikrofon gürültüsünü gerçek zamanlı bastırır (Linux).",
+     "tags": [
+      "masaüstü"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "kayit",
+   "title": "Ekran kaydı, görüntü ve yayın",
+   "items": [
+    {
+     "for": "Streamlabs, XSplit",
+     "use": "OBS Studio",
+     "repo": "obsproject/obs-studio",
+     "desc": "Canlı yayın ve ekran kaydı için endüstri standardı.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Loom",
+     "use": "Cap",
+     "repo": "CapSoftware/Cap",
+     "desc": "Loom benzeri hızlı ekran kaydı ve paylaşım.",
+     "tags": [
+      "masaüstü",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Camtasia",
+     "use": "Kooha",
+     "repo": "SeaDve/Kooha",
+     "desc": "Sade GNOME ekran kaydedici.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Snagit, Lightshot",
+     "use": "Flameshot",
+     "repo": "flameshot-org/flameshot",
+     "desc": "Açıklama eklenebilir ekran görüntüsü aracı.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Snagit",
+     "use": "ShareX",
+     "repo": "ShareX/ShareX",
+     "desc": "Ekran görüntüsü, kayıt, OCR ve yükleme iş akışları (Windows).",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Snagit",
+     "use": "ksnip",
+     "repo": "ksnip/ksnip",
+     "desc": "Platformlar arası açıklamalı ekran görüntüsü.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Restream",
+     "use": "Owncast",
+     "repo": "owncast/owncast",
+     "desc": "Kendi canlı yayın sunucun ve sohbetin.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Twitch Studio",
+     "use": "Chatterino",
+     "repo": "Chatterino/chatterino2",
+     "desc": "Gelişmiş Twitch sohbet istemcisi.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Sunshine/GeForce Experience (oyun akışı)",
+     "use": "Sunshine",
+     "repo": "SunshineStream/Sunshine",
+     "desc": "Moonlight ile uyumlu, oyunları ağ üzerinden akıtan sunucu.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Parsec, Steam Link",
+     "use": "Moonlight",
+     "repo": "moonlight-stream/moonlight-qt",
+     "desc": "Düşük gecikmeli oyun akışı istemcisi.",
+     "tags": [
+      "masaüstü",
+      "mobil"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ofis",
+   "title": "Ofis paketi ve PDF",
+   "items": [
+    {
+     "for": "Microsoft Office",
+     "use": "LibreOffice",
+     "repo": "LibreOffice/core",
+     "desc": "Writer, Calc, Impress, Draw; OOXML ile uyumlu, ODF yerel.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Microsoft 365, Google Docs",
+     "use": "ONLYOFFICE Docs",
+     "repo": "ONLYOFFICE/DocumentServer",
+     "desc": "Tarayıcıda ortak belge, tablo ve sunum düzenleme.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Microsoft 365",
+     "use": "Collabora Online",
+     "repo": "CollaboraOnline/online",
+     "desc": "LibreOffice tabanlı web ofis; Nextcloud ile tümleşik.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Google Docs (ortak not)",
+     "use": "Etherpad",
+     "repo": "ether/etherpad",
+     "desc": "Gerçek zamanlı ortak metin düzenleme.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Google Docs (Markdown)",
+     "use": "HedgeDoc",
+     "repo": "hedgedoc/hedgedoc",
+     "desc": "Ortak Markdown belgeleri ve sunumları.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Excel (veri analizi)",
+     "use": "Grist",
+     "repo": "gristlabs/grist-core",
+     "desc": "Formüllü tablo + ilişkisel veritabanı karışımı.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "PowerPoint, Keynote",
+     "use": "Slidev",
+     "repo": "slidevjs/slidev",
+     "desc": "Markdown ile geliştirici dostu sunumlar.",
+     "tags": [
+      "cli",
+      "web"
+     ]
+    },
+    {
+     "for": "PowerPoint, Prezi",
+     "use": "reveal.js",
+     "repo": "hakimel/reveal.js",
+     "desc": "HTML sunum çatısı; geçişler ve sunucu notları.",
+     "tags": [
+      "web"
+     ]
+    },
+    {
+     "for": "Adobe Acrobat Pro",
+     "use": "Stirling PDF",
+     "repo": "Stirling-Tools/Stirling-PDF",
+     "desc": "Birleştir, böl, OCR, imzala, sıkıştır: 50+ PDF işlemi.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Adobe Acrobat",
+     "use": "PDF Arranger",
+     "repo": "pdfarranger/pdfarranger",
+     "desc": "PDF sayfalarını sürükle-bırakla birleştir, döndür, sırala.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Adobe Acrobat Reader, Foxit",
+     "use": "Okular",
+     "repo": "KDE/okular",
+     "desc": "PDF, EPUB, DjVu görüntüleme, not ve imza.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Adobe Acrobat Reader",
+     "use": "SumatraPDF",
+     "repo": "sumatrapdfreader/sumatrapdf",
+     "desc": "Çok hafif PDF/EPUB okuyucu (Windows).",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Acrobat OCR, ABBYY FineReader",
+     "use": "OCRmyPDF",
+     "repo": "ocrmypdf/OCRmyPDF",
+     "desc": "Taranmış PDF'lere aranabilir metin katmanı ekler.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "ABBYY FineReader",
+     "use": "Tesseract",
+     "repo": "tesseract-ocr/tesseract",
+     "desc": "100+ dilde OCR motoru (Türkçe dahil).",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "DocuSign, Adobe Sign",
+     "use": "Documenso",
+     "repo": "documenso/documenso",
+     "desc": "Elektronik imza platformu.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "DocuSign",
+     "use": "DocuSeal",
+     "repo": "docusealco/docuseal",
+     "desc": "Form doldurma ve e-imza.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Adobe Digital Editions, Kindle masaüstü",
+     "use": "Calibre",
+     "repo": "kovidgoyal/calibre",
+     "desc": "E-kitap kütüphanesi, dönüştürme ve okuyucu.",
+     "tags": [
+      "masaüstü"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "notlar",
+   "title": "Not alma ve bilgi yönetimi",
+   "items": [
+    {
+     "for": "Notion",
+     "use": "AppFlowy",
+     "repo": "AppFlowy-IO/AppFlowy",
+     "desc": "Notion benzeri belge, veritabanı ve kanban; yerel öncelikli.",
+     "tags": [
+      "masaüstü",
+      "mobil",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Notion",
+     "use": "AnyType",
+     "repo": "anyproto/anytype-ts",
+     "desc": "Uçtan uca şifreli, yerel öncelikli nesne tabanlı çalışma alanı.",
+     "tags": [
+      "masaüstü",
+      "mobil"
+     ]
+    },
+    {
+     "for": "Notion, Confluence",
+     "use": "Docmost",
+     "repo": "docmost/docmost",
+     "desc": "Ekipler için ortak wiki ve belge alanı.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Obsidian, Roam Research",
+     "use": "Logseq",
+     "repo": "logseq/logseq",
+     "desc": "Anahat ve günlük tabanlı, çift yönlü bağlantılı notlar.",
+     "tags": [
+      "masaüstü",
+      "mobil"
+     ]
+    },
+    {
+     "for": "Evernote, OneNote",
+     "use": "Joplin",
+     "repo": "laurent22/joplin",
+     "desc": "Markdown not, uçtan uca şifreli eşitleme, web kırpıcı.",
+     "tags": [
+      "masaüstü",
+      "mobil",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Evernote",
+     "use": "Trilium Notes",
+     "repo": "TriliumNext/Trilium",
+     "desc": "Hiyerarşik büyük kişisel bilgi tabanı; betiklenebilir.",
+     "tags": [
+      "masaüstü",
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Evernote, Apple Notes",
+     "use": "Standard Notes",
+     "repo": "standardnotes/app",
+     "desc": "Uçtan uca şifreli, sade not uygulaması.",
+     "tags": [
+      "masaüstü",
+      "mobil",
+      "web"
+     ]
+    },
+    {
+     "for": "Google Keep",
+     "use": "Memos",
+     "repo": "usememos/memos",
+     "desc": "Kısa notlar ve zaman akışı; hafif self-host.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Bear, Typora",
+     "use": "MarkText",
+     "repo": "marktext/marktext",
+     "desc": "Canlı önizlemeli Markdown editörü.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Obsidian (sync)",
+     "use": "SiYuan",
+     "repo": "siyuan-note/siyuan",
+     "desc": "Blok tabanlı, gizlilik öncelikli bilgi yönetimi.",
+     "tags": [
+      "masaüstü",
+      "mobil",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Notability, GoodNotes",
+     "use": "Xournal++",
+     "repo": "xournalpp/xournalpp",
+     "desc": "Kalemle el yazısı not ve PDF üzerine yazma.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Pocket, Instapaper",
+     "use": "Wallabag",
+     "repo": "wallabag/wallabag",
+     "desc": "Sonra oku; makaleleri temiz biçimde arşivler.",
+     "tags": [
+      "web",
+      "mobil",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Raindrop.io, Pocket",
+     "use": "Linkwarden",
+     "repo": "linkwarden/linkwarden",
+     "desc": "Yer imi yöneticisi; sayfaların kopyasını saklar.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Raindrop.io, mymind",
+     "use": "Karakeep",
+     "repo": "karakeep-app/karakeep",
+     "desc": "Yapay zekâ etiketlemeli yer imi ve not arşivi.",
+     "tags": [
+      "web",
+      "mobil",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Feedly, Inoreader",
+     "use": "FreshRSS",
+     "repo": "FreshRSS/FreshRSS",
+     "desc": "Çok kullanıcılı RSS okuyucu; API ile mobil istemciler.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Feedly",
+     "use": "Miniflux",
+     "repo": "miniflux/v2",
+     "desc": "Minimalist, hızlı RSS okuyucu.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Quizlet Plus, Brainscape",
+     "use": "Anki",
+     "repo": "ankitects/anki",
+     "desc": "Aralıklı tekrar ile ezber kartları.",
+     "tags": [
+      "masaüstü",
+      "mobil"
+     ]
+    },
+    {
+     "for": "EndNote, Mendeley",
+     "use": "Zotero",
+     "repo": "zotero/zotero",
+     "desc": "Kaynakça ve araştırma yöneticisi; EndNote/Mendeley yerine.",
+     "tags": [
+      "masaüstü"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "proje",
+   "title": "Proje yönetimi ve görev takibi",
+   "items": [
+    {
+     "for": "Jira, Linear",
+     "use": "Plane",
+     "repo": "makeplane/plane",
+     "desc": "Sprint, döngü, yol haritası; Jira/Linear benzeri.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Jira",
+     "use": "OpenProject",
+     "repo": "opf/openproject",
+     "desc": "Gantt, ajile ve klasik proje yönetimi; kurumsal.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Jira",
+     "use": "Taiga",
+     "repo": "taigaio/taiga-back",
+     "desc": "Scrum ve Kanban için sade ajile aracı.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Linear",
+     "use": "Huly",
+     "repo": "hcengineering/platform",
+     "desc": "Görev, sohbet, belge ve takvimi birleştiren ekip platformu.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Trello",
+     "use": "WeKan",
+     "repo": "wekan/wekan",
+     "desc": "Trello benzeri kanban panoları.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Trello",
+     "use": "Planka",
+     "repo": "plankanban/planka",
+     "desc": "Gerçek zamanlı, şık kanban panosu.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Trello",
+     "use": "Kanboard",
+     "repo": "kanboard/kanboard",
+     "desc": "Minimalist, hafif kanban.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Asana, Monday.com",
+     "use": "Vikunja",
+     "repo": "go-vikunja/vikunja",
+     "desc": "Liste, kanban, Gantt ve tablo görünümlü görev yöneticisi.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Asana, ClickUp",
+     "use": "Leantime",
+     "repo": "Leantime/leantime",
+     "desc": "Hedef odaklı, nöroçeşitlilik dostu proje yönetimi.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Monday.com",
+     "use": "Focalboard",
+     "repo": "mattermost-community/focalboard",
+     "desc": "Notion/Trello benzeri pano ve tablolar.",
+     "tags": [
+      "web",
+      "masaüstü",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Todoist, TickTick",
+     "use": "Super Productivity",
+     "repo": "super-productivity/super-productivity",
+     "desc": "Görev, zaman takibi ve Pomodoro; Jira/GitHub entegrasyonu.",
+     "tags": [
+      "masaüstü",
+      "mobil"
+     ]
+    },
+    {
+     "for": "Todoist",
+     "use": "Tasks.org",
+     "repo": "tasks/tasks",
+     "desc": "Android için CalDAV eşitlemeli görev yöneticisi.",
+     "tags": [
+      "mobil"
+     ]
+    },
+    {
+     "for": "Toggl, Harvest",
+     "use": "Kimai",
+     "repo": "kimai/kimai",
+     "desc": "Zaman takibi, faturalama ve raporlar.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Toggl",
+     "use": "solidtime",
+     "repo": "solidtime-io/solidtime",
+     "desc": "Modern zaman takibi; ekip ve müşteri yönetimi.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "RescueTime",
+     "use": "ActivityWatch",
+     "repo": "ActivityWatch/activitywatch",
+     "desc": "Bilgisayar kullanımını yerel olarak izler; gizlilik öncelikli.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Calendly",
+     "use": "Cal.diy (Cal.com)",
+     "repo": "calcom/cal.diy",
+     "desc": "Randevu planlama altyapısı.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Calendly",
+     "use": "Easy!Appointments",
+     "repo": "alextselegidis/easyappointments",
+     "desc": "Hizmet bazlı randevu sistemi.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Doodle",
+     "use": "Rallly",
+     "repo": "lukevella/rallly",
+     "desc": "Toplantı zamanı için ortak oylama.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "iletisim",
+   "title": "Ekip iletişimi ve mesajlaşma",
+   "items": [
+    {
+     "for": "Slack",
+     "use": "Mattermost",
+     "repo": "mattermost/mattermost",
+     "desc": "Slack benzeri kanallar, iş akışları, entegrasyonlar.",
+     "tags": [
+      "web",
+      "masaüstü",
+      "mobil",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Slack",
+     "use": "Rocket.Chat",
+     "repo": "RocketChat/Rocket.Chat",
+     "desc": "Ekip sohbeti ve müşteri iletişimi; federasyon.",
+     "tags": [
+      "web",
+      "masaüstü",
+      "mobil",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Slack",
+     "use": "Zulip",
+     "repo": "zulip/zulip",
+     "desc": "Konu bazlı (thread) sohbet; uzaktan ekipler için.",
+     "tags": [
+      "web",
+      "masaüstü",
+      "mobil",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Slack, Teams",
+     "use": "Element (Matrix)",
+     "repo": "element-hq/element-web",
+     "desc": "Matrix ağı üzerinde şifreli, federasyonlu sohbet.",
+     "tags": [
+      "web",
+      "masaüstü",
+      "mobil"
+     ]
+    },
+    {
+     "for": "Matrix sunucu",
+     "use": "Synapse",
+     "repo": "element-hq/synapse",
+     "desc": "Matrix ev sunucusu.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Discord",
+     "use": "Stoat (eski Revolt)",
+     "repo": "stoatchat/stoatchat",
+     "desc": "Discord benzeri sunucu/kanal yapısı.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Discord, TeamSpeak",
+     "use": "Mumble",
+     "repo": "mumble-voip/mumble",
+     "desc": "Düşük gecikmeli sesli sohbet.",
+     "tags": [
+      "masaüstü",
+      "self-host"
+     ]
+    },
+    {
+     "for": "WhatsApp, Telegram",
+     "use": "Signal",
+     "repo": "signalapp/Signal-Android",
+     "desc": "Uçtan uca şifreli mesajlaşma ve arama.",
+     "tags": [
+      "mobil",
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "WhatsApp, Telegram",
+     "use": "SimpleX Chat",
+     "repo": "simplex-chat/simplex-chat",
+     "desc": "Kullanıcı kimliği olmayan şifreli mesajlaşma.",
+     "tags": [
+      "mobil",
+      "masaüstü",
+      "self-host"
+     ]
+    },
+    {
+     "for": "WhatsApp",
+     "use": "Session",
+     "repo": "session-foundation/session-android",
+     "desc": "Telefon numarası istemeyen, onion yönlendirmeli mesajlaşma.",
+     "tags": [
+      "mobil",
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Telegram (masaüstü)",
+     "use": "Delta Chat",
+     "repo": "deltachat/deltachat-desktop",
+     "desc": "E-posta altyapısı üzerinde şifreli sohbet.",
+     "tags": [
+      "masaüstü",
+      "mobil"
+     ]
+    },
+    {
+     "for": "Franz, Rambox",
+     "use": "Ferdium",
+     "repo": "ferdium/ferdium-app",
+     "desc": "Tüm mesajlaşma servislerini tek pencerede toplar.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Intercom, Zendesk Chat",
+     "use": "Chatwoot",
+     "repo": "chatwoot/chatwoot",
+     "desc": "Çok kanallı müşteri iletişim kutusu.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Zendesk, Freshdesk",
+     "use": "Zammad",
+     "repo": "zammad/zammad",
+     "desc": "Yardım masası ve bilet sistemi.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Help Scout",
+     "use": "FreeScout",
+     "repo": "freescout-help-desk/freescout",
+     "desc": "Paylaşılan e-posta kutusu ve destek.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Zendesk",
+     "use": "osTicket",
+     "repo": "osTicket/osTicket",
+     "desc": "Klasik bilet tabanlı destek sistemi.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "konferans",
+   "title": "Video konferans ve webinar",
+   "items": [
+    {
+     "for": "Zoom, Google Meet",
+     "use": "Jitsi Meet",
+     "repo": "jitsi/jitsi-meet",
+     "desc": "Hesap gerektirmeyen tarayıcı tabanlı görüntülü görüşme.",
+     "tags": [
+      "web",
+      "mobil",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Zoom, Webex (eğitim)",
+     "use": "BigBlueButton",
+     "repo": "bigbluebutton/bigbluebutton",
+     "desc": "Sanal sınıf: beyaz tahta, anket, breakout odaları.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Zoom SDK, Twilio Video",
+     "use": "LiveKit",
+     "repo": "livekit/livekit",
+     "desc": "Uygulamalara gerçek zamanlı ses/video eklemek için WebRTC sunucusu.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "GoTo Webinar",
+     "use": "OpenVidu",
+     "repo": "OpenVidu/openvidu",
+     "desc": "Video konferans uygulamaları için platform.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Microsoft Teams",
+     "use": "Nextcloud Talk",
+     "repo": "nextcloud/spreed",
+     "desc": "Nextcloud içinde sohbet ve görüntülü görüşme.",
+     "tags": [
+      "web",
+      "mobil",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Slido, Mentimeter",
+     "use": "Claper",
+     "repo": "ClaperCo/Claper",
+     "desc": "Sunumlara canlı anket ve soru-cevap.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Kahoot",
+     "use": "ClassQuiz",
+     "repo": "mawoka-myblock/ClassQuiz",
+     "desc": "Canlı sınıf içi yarışmalar.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "eposta",
+   "title": "E-posta, takvim ve bülten",
+   "items": [
+    {
+     "for": "Outlook, Apple Mail",
+     "use": "Thunderbird",
+     "repo": "thunderbird/thunderbird-android",
+     "desc": "E-posta, takvim, kişiler; Android sürümü (eski K-9).",
+     "tags": [
+      "masaüstü",
+      "mobil"
+     ]
+    },
+    {
+     "for": "Gmail, Outlook.com (sunucu)",
+     "use": "Mailcow",
+     "repo": "mailcow/mailcow-dockerized",
+     "desc": "Docker ile eksiksiz e-posta sunucusu ve web posta.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Gmail, Google Workspace",
+     "use": "Stalwart Mail",
+     "repo": "stalwartlabs/stalwart",
+     "desc": "Rust ile yazılmış JMAP/IMAP/SMTP e-posta sunucusu.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Google Workspace",
+     "use": "Mail-in-a-Box",
+     "repo": "mail-in-a-box/mailinabox",
+     "desc": "Tek komutla e-posta sunucusu kurulumu.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Gmail (web arayüzü)",
+     "use": "Roundcube",
+     "repo": "roundcube/roundcubemail",
+     "desc": "Tarayıcı tabanlı IMAP istemcisi.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Gmail (web arayüzü)",
+     "use": "SnappyMail",
+     "repo": "the-djmaze/snappymail",
+     "desc": "Hızlı, modern web posta.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Superhuman, Spark",
+     "use": "Mailspring",
+     "repo": "Foundry376/Mailspring",
+     "desc": "Şık masaüstü e-posta istemcisi.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Google Calendar (sunucu)",
+     "use": "Radicale",
+     "repo": "Kozea/Radicale",
+     "desc": "Hafif CalDAV/CardDAV sunucusu.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Mailchimp",
+     "use": "listmonk",
+     "repo": "knadh/listmonk",
+     "desc": "Yüksek performanslı bülten ve e-posta listesi yöneticisi.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Mailchimp, HubSpot Marketing",
+     "use": "Mautic",
+     "repo": "mautic/mautic",
+     "desc": "Pazarlama otomasyonu, segmentler, kampanyalar.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Substack",
+     "use": "Ghost",
+     "repo": "TryGhost/Ghost",
+     "desc": "Yayın ve ücretli üyelik bülteni platformu.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "SendGrid, Postmark",
+     "use": "Postal",
+     "repo": "postalserver/postal",
+     "desc": "İşlemsel e-posta gönderme sunucusu.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "SimpleLogin, Firefox Relay",
+     "use": "addy.io",
+     "repo": "anonaddy/anonaddy",
+     "desc": "Sınırsız e-posta takma adı ile gizlilik.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bulut",
+   "title": "Bulut depolama ve dosya paylaşımı",
+   "items": [
+    {
+     "for": "Google Drive, Dropbox, OneDrive",
+     "use": "Nextcloud",
+     "repo": "nextcloud/server",
+     "desc": "Dosya eşitleme, takvim, kişiler, ofis; eksiksiz bulut.",
+     "tags": [
+      "web",
+      "masaüstü",
+      "mobil",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Dropbox",
+     "use": "Seafile",
+     "repo": "haiwen/seafile",
+     "desc": "Hızlı, blok tabanlı dosya eşitleme.",
+     "tags": [
+      "masaüstü",
+      "mobil",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Google Drive",
+     "use": "OpenCloud",
+     "repo": "opencloud-eu/opencloud",
+     "desc": "Go ile yazılmış, veritabanısız dosya bulutu (oCIS çatallaması).",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Dropbox (P2P eşitleme)",
+     "use": "Syncthing",
+     "repo": "syncthing/syncthing",
+     "desc": "Sunucusuz, cihazdan cihaza dosya eşitleme.",
+     "tags": [
+      "masaüstü",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Google Drive (dosya yöneticisi)",
+     "use": "FileBrowser Quantum",
+     "repo": "gtsteffaniak/filebrowser",
+     "desc": "Sunucudaki dosyalara hızlı web arayüzü; arama, önizleme, paylaşım.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "WeTransfer",
+     "use": "PsiTransfer",
+     "repo": "psi-4ward/psitransfer",
+     "desc": "Hesapsız büyük dosya paylaşımı.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "WeTransfer, Firefox Send",
+     "use": "Send",
+     "repo": "timvisee/send",
+     "desc": "Uçtan uca şifreli, süreli dosya paylaşımı.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "AirDrop, Nearby Share",
+     "use": "LocalSend",
+     "repo": "localsend/localsend",
+     "desc": "Yerel ağda platformlar arası dosya gönderme.",
+     "tags": [
+      "masaüstü",
+      "mobil"
+     ]
+    },
+    {
+     "for": "AirDrop",
+     "use": "PairDrop",
+     "repo": "schlagmichdoch/PairDrop",
+     "desc": "Tarayıcıdan tarayıcıya yerel dosya aktarımı.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Amazon S3",
+     "use": "RustFS",
+     "repo": "rustfs/rustfs",
+     "desc": "Rust ile yazılmış S3 uyumlu nesne depolama.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Amazon S3",
+     "use": "SeaweedFS",
+     "repo": "seaweedfs/seaweedfs",
+     "desc": "Milyarlarca dosya için dağıtık depolama; S3 API.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Amazon S3, Google Cloud Storage",
+     "use": "Garage",
+     "repo": "",
+     "url": "https://git.deuxfleurs.fr/Deuxfleurs/garage",
+     "desc": "Küçük kümeler için coğrafi dağıtık S3 depolama.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Google Drive (bağlama)",
+     "use": "rclone",
+     "repo": "rclone/rclone",
+     "desc": "70+ bulut servisini eşitler, şifreler, diske bağlar.",
+     "tags": [
+      "cli"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "medya",
+   "title": "Medya sunucusu, fotoğraf ve kitap",
+   "items": [
+    {
+     "for": "Plex, Emby",
+     "use": "Jellyfin",
+     "repo": "jellyfin/jellyfin",
+     "desc": "Film, dizi, müzik sunucusu; ücretli katman yok.",
+     "tags": [
+      "self-host",
+      "web",
+      "mobil"
+     ]
+    },
+    {
+     "for": "Google Photos, iCloud Photos",
+     "use": "Immich",
+     "repo": "immich-app/immich",
+     "desc": "Otomatik yedekleme, yüz tanıma, harita, paylaşım.",
+     "tags": [
+      "self-host",
+      "mobil",
+      "web"
+     ]
+    },
+    {
+     "for": "Google Photos",
+     "use": "PhotoPrism",
+     "repo": "photoprism/photoprism",
+     "desc": "Yapay zekâ destekli fotoğraf arşivi.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Google Photos",
+     "use": "Ente",
+     "repo": "ente/ente",
+     "desc": "Uçtan uca şifreli fotoğraf yedekleme.",
+     "tags": [
+      "mobil",
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Audible",
+     "use": "Audiobookshelf",
+     "repo": "advplyr/audiobookshelf",
+     "desc": "Sesli kitap ve podcast sunucusu.",
+     "tags": [
+      "self-host",
+      "mobil",
+      "web"
+     ]
+    },
+    {
+     "for": "Kindle Unlimited, Comixology",
+     "use": "Kavita",
+     "repo": "Kareadita/Kavita",
+     "desc": "Çizgi roman, manga ve e-kitap okuma sunucusu.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Kindle (kütüphane)",
+     "use": "Calibre-Web",
+     "repo": "janeczku/calibre-web",
+     "desc": "Calibre kütüphanesine web arayüzü.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Kindle uygulaması",
+     "use": "KOReader",
+     "repo": "koreader/koreader",
+     "desc": "E-mürekkep cihazlar için belge okuyucu.",
+     "tags": [
+      "mobil"
+     ]
+    },
+    {
+     "for": "Spotify Podcast, Pocket Casts",
+     "use": "AntennaPod",
+     "repo": "AntennaPod/AntennaPod",
+     "desc": "Android podcast yöneticisi.",
+     "tags": [
+      "mobil"
+     ]
+    },
+    {
+     "for": "YouTube Premium (indirme)",
+     "use": "yt-dlp",
+     "repo": "yt-dlp/yt-dlp",
+     "desc": "Binlerce siteden video/ses indirme.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "YouTube uygulaması",
+     "use": "NewPipe",
+     "repo": "TeamNewPipe/NewPipe",
+     "desc": "Reklamsız, Google servissiz YouTube istemcisi (Android).",
+     "tags": [
+      "mobil"
+     ]
+    },
+    {
+     "for": "YouTube uygulaması",
+     "use": "FreeTube",
+     "repo": "FreeTubeApp/FreeTube",
+     "desc": "Gizlilik odaklı masaüstü YouTube istemcisi.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Letterboxd, Goodreads",
+     "use": "Ryot",
+     "repo": "IgnisDa/ryot",
+     "desc": "Film, dizi, kitap, oyun takibi tek yerde.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Sonarr Pro, Medusa (ücretli dizi takip)",
+     "use": "Sonarr",
+     "repo": "Sonarr/Sonarr",
+     "desc": "Dizi kütüphanesi yönetimi ve otomasyonu.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "uTorrent, BitTorrent",
+     "use": "qBittorrent",
+     "repo": "qbittorrent/qBittorrent",
+     "desc": "Reklamsız torrent istemcisi; web arayüzü.",
+     "tags": [
+      "masaüstü",
+      "self-host"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "parola",
+   "title": "Parola ve kimlik yönetimi",
+   "items": [
+    {
+     "for": "1Password, LastPass",
+     "use": "Bitwarden",
+     "repo": "bitwarden/clients",
+     "desc": "Tüm platformlarda şifreli parola kasası.",
+     "tags": [
+      "masaüstü",
+      "mobil",
+      "web"
+     ]
+    },
+    {
+     "for": "1Password Teams (sunucu)",
+     "use": "Vaultwarden",
+     "repo": "dani-garcia/vaultwarden",
+     "desc": "Hafif, Bitwarden uyumlu Rust sunucu.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "1Password, Dashlane",
+     "use": "KeePassXC",
+     "repo": "keepassxreboot/keepassxc",
+     "desc": "Çevrimdışı yerel parola veritabanı.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "1Password (Android)",
+     "use": "KeePassDX",
+     "repo": "Kunzisoft/KeePassDX",
+     "desc": "Android için KeePass istemcisi.",
+     "tags": [
+      "mobil"
+     ]
+    },
+    {
+     "for": "1Password, Proton Pass",
+     "use": "Padloc",
+     "repo": "padloc/padloc",
+     "desc": "Sade, ekip paylaşımlı parola yöneticisi.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Google Authenticator, Authy",
+     "use": "Aegis",
+     "repo": "beemdevelopment/Aegis",
+     "desc": "Şifreli 2FA kod kasası (Android).",
+     "tags": [
+      "mobil"
+     ]
+    },
+    {
+     "for": "Authy",
+     "use": "2FAS",
+     "repo": "twofas/2fas-android",
+     "desc": "Yedeklemeli 2FA uygulaması.",
+     "tags": [
+      "mobil"
+     ]
+    },
+    {
+     "for": "Auth0, Okta",
+     "use": "Keycloak",
+     "repo": "keycloak/keycloak",
+     "desc": "Kurumsal SSO, OAuth2/OIDC/SAML kimlik sağlayıcı.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Okta, Azure AD",
+     "use": "authentik",
+     "repo": "goauthentik/authentik",
+     "desc": "Esnek kimlik sağlayıcı ve SSO.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Auth0",
+     "use": "ZITADEL",
+     "repo": "zitadel/zitadel",
+     "desc": "Çok kiracılı bulut yerel kimlik yönetimi.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Cloudflare Access",
+     "use": "Authelia",
+     "repo": "authelia/authelia",
+     "desc": "Ters vekil önünde 2FA ve SSO kapısı.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Auth0, Firebase Auth",
+     "use": "SuperTokens",
+     "repo": "supertokens/supertokens-core",
+     "desc": "Uygulamalara giriş/oturum altyapısı.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Doppler, HashiCorp Vault",
+     "use": "Infisical",
+     "repo": "Infisical/infisical",
+     "desc": "Ekipler için gizli anahtar yönetimi.",
+     "tags": [
+      "self-host",
+      "web",
+      "cli"
+     ]
+    },
+    {
+     "for": "HashiCorp Vault (BSL)",
+     "use": "OpenBao",
+     "repo": "openbao/openbao",
+     "desc": "Vault'un açık lisanslı topluluk çatallaması.",
+     "tags": [
+      "self-host"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ag",
+   "title": "VPN, ağ ve uzak erişim",
+   "items": [
+    {
+     "for": "NordVPN, ExpressVPN (kendi sunucun)",
+     "use": "WireGuard Easy",
+     "repo": "wg-easy/wg-easy",
+     "desc": "Web arayüzlü WireGuard VPN sunucusu.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Tailscale (kontrol sunucusu)",
+     "use": "Headscale",
+     "repo": "juanfont/headscale",
+     "desc": "Tailscale istemcileriyle çalışan açık koordinasyon sunucusu.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Tailscale, Zscaler",
+     "use": "NetBird",
+     "repo": "netbirdio/netbird",
+     "desc": "WireGuard tabanlı sıfır güven mesh VPN.",
+     "tags": [
+      "self-host",
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Hamachi, ZeroTier",
+     "use": "Nebula",
+     "repo": "slackhq/nebula",
+     "desc": "Ölçeklenebilir overlay ağ.",
+     "tags": [
+      "cli",
+      "self-host"
+     ]
+    },
+    {
+     "for": "ngrok",
+     "use": "frp",
+     "repo": "fatedier/frp",
+     "desc": "NAT arkasındaki servisleri dışarı açan ters vekil.",
+     "tags": [
+      "cli",
+      "self-host"
+     ]
+    },
+    {
+     "for": "ngrok",
+     "use": "zrok",
+     "repo": "openziti/zrok",
+     "desc": "Sıfır güven tabanlı genel/özel paylaşım tünelleri.",
+     "tags": [
+      "cli",
+      "self-host"
+     ]
+    },
+    {
+     "for": "ngrok, Cloudflare Tunnel",
+     "use": "Pangolin",
+     "repo": "fosrl/pangolin",
+     "desc": "WireGuard tünelli kimlik doğrulamalı ters vekil.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "TeamViewer, AnyDesk",
+     "use": "RustDesk",
+     "repo": "rustdesk/rustdesk",
+     "desc": "Kendi sunucunla uzak masaüstü.",
+     "tags": [
+      "masaüstü",
+      "mobil",
+      "self-host"
+     ]
+    },
+    {
+     "for": "TeamViewer (kurumsal)",
+     "use": "MeshCentral",
+     "repo": "Ylianst/MeshCentral",
+     "desc": "Tarayıcıdan cihaz filosu yönetimi ve uzak erişim.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Royal TS, Remote Desktop Manager",
+     "use": "Remmina",
+     "repo": "",
+     "url": "https://gitlab.com/Remmina/Remmina",
+     "desc": "RDP, VNC, SSH, SPICE istemcisi (Linux).",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Citrix, VMware Horizon",
+     "use": "Apache Guacamole",
+     "repo": "apache/guacamole-server",
+     "desc": "İstemcisiz, tarayıcı içi uzak masaüstü ağ geçidi.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "NextDNS, OpenDNS",
+     "use": "Pi-hole",
+     "repo": "pi-hole/pi-hole",
+     "desc": "Ağ geneli DNS reklam ve izleyici engelleme.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "NextDNS",
+     "use": "AdGuard Home",
+     "repo": "AdguardTeam/AdGuardHome",
+     "desc": "DNS filtreleme; DoH/DoT/DoQ desteği.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Cisco, Fortinet (güvenlik duvarı)",
+     "use": "OPNsense",
+     "repo": "opnsense/core",
+     "desc": "FreeBSD tabanlı güvenlik duvarı ve yönlendirici işletim sistemi.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Üretici yönlendirici yazılımı",
+     "use": "OpenWrt",
+     "repo": "openwrt/openwrt",
+     "desc": "Yönlendiriciler için Linux dağıtımı.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Nginx Plus, F5",
+     "use": "Caddy",
+     "repo": "caddyserver/caddy",
+     "desc": "Otomatik HTTPS'li web sunucusu ve ters vekil.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Nginx Plus",
+     "use": "Traefik",
+     "repo": "traefik/traefik",
+     "desc": "Konteyner farkında, otomatik yapılandırmalı ters vekil.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Nginx Plus (arayüz)",
+     "use": "Nginx Proxy Manager",
+     "repo": "NginxProxyManager/nginx-proxy-manager",
+     "desc": "Web arayüzlü ters vekil ve Let's Encrypt.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "SecureCRT, Termius",
+     "use": "Tabby",
+     "repo": "Eugeny/tabby",
+     "desc": "SSH/seri port profilleri olan modern terminal.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "PRTG, SolarWinds",
+     "use": "LibreNMS",
+     "repo": "librenms/librenms",
+     "desc": "SNMP tabanlı ağ izleme ve keşif.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Speedtest.net (iç ağ)",
+     "use": "LibreSpeed",
+     "repo": "librespeed/speedtest",
+     "desc": "Kendi hız testi sunucun.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "guvenlik",
+   "title": "Güvenlik ve gizlilik",
+   "items": [
+    {
+     "for": "Norton, McAfee, Avast",
+     "use": "ClamAV",
+     "repo": "Cisco-Talos/clamav",
+     "desc": "Açık kaynak antivirüs motoru; e-posta ve dosya tarama.",
+     "tags": [
+      "cli",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Malwarebytes (kural tabanlı)",
+     "use": "YARA",
+     "repo": "VirusTotal/yara",
+     "desc": "Zararlı yazılım tespiti için kural motoru.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "Splunk, QRadar",
+     "use": "Wazuh",
+     "repo": "wazuh/wazuh",
+     "desc": "SIEM + XDR: uç nokta izleme, kural uyumu, tehdit tespiti.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Splunk",
+     "use": "Security Onion",
+     "repo": "Security-Onion-Solutions/securityonion",
+     "desc": "Tehdit avı, ağ güvenliği izleme dağıtımı.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "CrowdStrike (saldırı engelleme)",
+     "use": "CrowdSec",
+     "repo": "crowdsecurity/crowdsec",
+     "desc": "Topluluk istihbaratıyla saldırgan IP engelleme.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Palo Alto IDS",
+     "use": "Suricata",
+     "repo": "OISF/suricata",
+     "desc": "Ağ saldırı tespit ve önleme motoru.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Nessus, Qualys",
+     "use": "OpenVAS",
+     "repo": "greenbone/openvas-scanner",
+     "desc": "Ağ açık tarayıcısı.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Snyk, Aqua",
+     "use": "Trivy",
+     "repo": "aquasecurity/trivy",
+     "desc": "Konteyner, IaC ve bağımlılık açık taraması.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "Burp Suite Pro",
+     "use": "ZAP",
+     "repo": "zaproxy/zaproxy",
+     "desc": "Web uygulama güvenlik tarayıcısı ve vekil.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Burp Suite",
+     "use": "mitmproxy",
+     "repo": "mitmproxy/mitmproxy",
+     "desc": "Etkileşimli HTTPS vekili; betiklenebilir.",
+     "tags": [
+      "cli",
+      "web"
+     ]
+    },
+    {
+     "for": "Little Snitch, GlassWire",
+     "use": "OpenSnitch",
+     "repo": "evilsocket/opensnitch",
+     "desc": "Uygulama bazlı giden bağlantı güvenlik duvarı (Linux).",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Little Snitch (Windows)",
+     "use": "Portmaster",
+     "repo": "safing/portmaster",
+     "desc": "Uygulama güvenlik duvarı ve DNS gizliliği.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "GitGuardian",
+     "use": "Gitleaks",
+     "repo": "gitleaks/gitleaks",
+     "desc": "Git geçmişinde sızmış anahtar taraması.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "BitLocker, FileVault (kapalı kaynak)",
+     "use": "VeraCrypt",
+     "repo": "veracrypt/VeraCrypt",
+     "desc": "Disk ve kapsayıcı şifreleme.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Boxcryptor",
+     "use": "Cryptomator",
+     "repo": "cryptomator/cryptomator",
+     "desc": "Bulut klasörleri için istemci taraflı şifreleme.",
+     "tags": [
+      "masaüstü",
+      "mobil"
+     ]
+    },
+    {
+     "for": "PGP Desktop",
+     "use": "age",
+     "repo": "FiloSottile/age",
+     "desc": "Basit, modern dosya şifreleme aracı.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "CCleaner (gizlilik)",
+     "use": "BleachBit",
+     "repo": "bleachbit/bleachbit",
+     "desc": "Önbellek ve iz temizleme, güvenli silme.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Windows telemetri araçları",
+     "use": "privacy.sexy",
+     "repo": "undergroundwires/privacy.sexy",
+     "desc": "Windows/macOS/Linux gizlilik betikleri üretici.",
+     "tags": [
+      "web",
+      "masaüstü"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yedek",
+   "title": "Yedekleme ve kurtarma",
+   "items": [
+    {
+     "for": "Acronis, Backblaze",
+     "use": "Restic",
+     "repo": "restic/restic",
+     "desc": "Şifreli, tekilleştirmeli, hızlı yedekleme; birçok hedef.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "Acronis",
+     "use": "BorgBackup",
+     "repo": "borgbackup/borg",
+     "desc": "Sıkıştırmalı ve tekilleştirmeli şifreli yedek.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "Acronis, CrashPlan",
+     "use": "Kopia",
+     "repo": "kopia/kopia",
+     "desc": "Arayüzlü, hızlı, şifreli anlık görüntü yedekleme.",
+     "tags": [
+      "masaüstü",
+      "cli"
+     ]
+    },
+    {
+     "for": "Backblaze, Carbonite",
+     "use": "Duplicati",
+     "repo": "duplicati/duplicati",
+     "desc": "Web arayüzlü, bulut hedefli şifreli yedekleme.",
+     "tags": [
+      "web",
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Time Machine",
+     "use": "Vorta",
+     "repo": "borgbase/vorta",
+     "desc": "BorgBackup için masaüstü arayüz.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Time Machine (sistem)",
+     "use": "Timeshift",
+     "repo": "linuxmint/timeshift",
+     "desc": "Linux sistem anlık görüntüleri ve geri yükleme.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Veeam (sunucu yedekleme)",
+     "use": "UrBackup",
+     "repo": "uroni/urbackup_backend",
+     "desc": "İstemci-sunucu ağ yedekleme sistemi.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Norton Ghost, Macrium Reflect",
+     "use": "Clonezilla",
+     "repo": "stevenshiau/clonezilla",
+     "desc": "Disk klonlama ve imaj alma.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Recuva, EaseUS Data Recovery",
+     "use": "TestDisk & PhotoRec",
+     "repo": "cgsecurity/testdisk",
+     "desc": "Bölüm kurtarma ve silinmiş dosya kurtarma.",
+     "tags": [
+      "cli"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sistem",
+   "title": "Sistem araçları ve sanallaştırma",
+   "items": [
+    {
+     "for": "WinRAR, WinZip",
+     "use": "7-Zip",
+     "repo": "ip7z/7zip",
+     "desc": "Yüksek sıkıştırma oranlı arşivleyici.",
+     "tags": [
+      "masaüstü",
+      "cli"
+     ]
+    },
+    {
+     "for": "WinRAR, WinZip",
+     "use": "PeaZip",
+     "repo": "peazip/PeaZip",
+     "desc": "200+ biçim, şifreli arşiv; şık arayüz.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "WinRAR (Linux)",
+     "use": "Ark",
+     "repo": "KDE/ark",
+     "desc": "KDE arşiv yöneticisi.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "VMware Workstation, Parallels",
+     "use": "VirtualBox",
+     "repo": "VirtualBox/virtualbox",
+     "desc": "Masaüstü sanal makine yazılımı.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "VMware Workstation",
+     "use": "QEMU",
+     "repo": "qemu/qemu",
+     "desc": "Donanım emülatörü ve KVM sanallaştırıcı.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "VMware Workstation (arayüz)",
+     "use": "Quickemu",
+     "repo": "quickemu-project/quickemu",
+     "desc": "Tek komutla Windows/macOS/Linux sanal makinesi.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "VMware vSphere, Hyper-V",
+     "use": "Proxmox VE",
+     "repo": "proxmox/pve-manager",
+     "desc": "KVM ve LXC tabanlı sanallaştırma platformu.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "VMware ESXi",
+     "use": "XCP-ng",
+     "repo": "xcp-ng/xcp",
+     "desc": "Xen tabanlı kurumsal hipervizör.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Docker Desktop",
+     "use": "Podman Desktop",
+     "repo": "podman-desktop/podman-desktop",
+     "desc": "Konteyner ve Kubernetes için masaüstü arayüz.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Docker Desktop",
+     "use": "Rancher Desktop",
+     "repo": "rancher-sandbox/rancher-desktop",
+     "desc": "Masaüstünde konteyner yönetimi ve Kubernetes.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Docker Desktop (macOS)",
+     "use": "Colima",
+     "repo": "abiosoft/colima",
+     "desc": "macOS/Linux için hafif konteyner çalışma ortamı.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "Alfred, Raycast",
+     "use": "Ulauncher",
+     "repo": "Ulauncher/Ulauncher",
+     "desc": "Linux için uygulama başlatıcı ve eklentiler.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Alfred, Raycast (Windows)",
+     "use": "Flow Launcher",
+     "repo": "Flow-Launcher/Flow.Launcher",
+     "desc": "Windows için hızlı başlatıcı ve dosya arama.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Everything Pro, Listary",
+     "use": "FSearch",
+     "repo": "cboxdoerfer/fsearch",
+     "desc": "Linux için anlık dosya adı arama.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Windows yardımcı araçları",
+     "use": "PowerToys",
+     "repo": "microsoft/PowerToys",
+     "desc": "FancyZones, renk seçici, toplu yeniden adlandırma ve fazlası.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Magnet, Rectangle Pro",
+     "use": "Rectangle",
+     "repo": "rxhanson/Rectangle",
+     "desc": "macOS pencere döşeme kısayolları.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Bartender",
+     "use": "Ice",
+     "repo": "jordanbaird/Ice",
+     "desc": "macOS menü çubuğu öğe yöneticisi.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "WinDirStat Pro, DaisyDisk",
+     "use": "gdu",
+     "repo": "dundee/gdu",
+     "desc": "Hızlı disk kullanım çözümleyici.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "Partition Magic, EaseUS Partition",
+     "use": "GParted",
+     "repo": "",
+     "url": "https://gitlab.gnome.org/GNOME/gparted",
+     "desc": "Disk bölümü oluşturma, taşıma, boyutlandırma.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "UltraISO, PowerISO",
+     "use": "Ventoy",
+     "repo": "ventoy/Ventoy",
+     "desc": "Çoklu ISO'yu tek USB'den önyükleme.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "UltraISO",
+     "use": "Impression",
+     "repo": "",
+     "url": "https://gitlab.com/adhami3310/Impression",
+     "desc": "Sade önyüklenebilir USB oluşturucu.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Task Manager Pro, iStat Menus",
+     "use": "btop",
+     "repo": "aristocratos/btop",
+     "desc": "Terminalde şık kaynak izleyici.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "MSI Afterburner (izleme)",
+     "use": "MangoHud",
+     "repo": "flightlessmango/MangoHud",
+     "desc": "Oyunlarda FPS, sıcaklık, yük göstergesi.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Duet Display, Sidecar",
+     "use": "Deskreen",
+     "repo": "pavlobu/deskreen",
+     "desc": "Herhangi bir cihazı ikinci ekran yapar.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Synergy, ShareMouse",
+     "use": "Deskflow",
+     "repo": "deskflow/deskflow",
+     "desc": "Tek klavye/fareyi birden çok bilgisayarda paylaş (Synergy çekirdeği).",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "AirServer, Vysor",
+     "use": "scrcpy",
+     "repo": "Genymobile/scrcpy",
+     "desc": "Android ekranını bilgisayarda yansıt ve kontrol et.",
+     "tags": [
+      "masaüstü",
+      "cli"
+     ]
+    },
+    {
+     "for": "Your Phone, Pushbullet",
+     "use": "KDE Connect",
+     "repo": "KDE/kdeconnect-kde",
+     "desc": "Telefon-bilgisayar bildirim, dosya, pano paylaşımı.",
+     "tags": [
+      "masaüstü",
+      "mobil"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "editor",
+   "title": "Kod editörü ve geliştirici araçları",
+   "items": [
+    {
+     "for": "Visual Studio Code (telemetrisiz)",
+     "use": "VSCodium",
+     "repo": "VSCodium/vscodium",
+     "desc": "Microsoft telemetrisi ve lisansı olmadan VS Code.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Sublime Text, VS Code",
+     "use": "Zed",
+     "repo": "zed-industries/zed",
+     "desc": "Rust ile yazılmış, GPU hızlandırmalı ortak editör.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Sublime Text",
+     "use": "Lapce",
+     "repo": "lapce/lapce",
+     "desc": "Rust ile yazılmış hızlı modal editör.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Sublime Text, Vim",
+     "use": "Neovim",
+     "repo": "neovim/neovim",
+     "desc": "Lua ile genişletilebilir modern Vim.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "Sublime Text",
+     "use": "Helix",
+     "repo": "helix-editor/helix",
+     "desc": "Yerleşik LSP ve tree-sitter ile kurulumsuz modal editör.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "GitHub Codespaces",
+     "use": "code-server",
+     "repo": "coder/code-server",
+     "desc": "VS Code'u tarayıcıda, kendi sunucunda çalıştır.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "GitHub Codespaces, Gitpod",
+     "use": "Coder",
+     "repo": "coder/coder",
+     "desc": "Uzak geliştirme ortamlarını kodla yönet.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "JetBrains IDE'leri (Java)",
+     "use": "NetBeans",
+     "repo": "apache/netbeans",
+     "desc": "Java, PHP, C++ için tam IDE.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Qt Creator (ticari), CLion",
+     "use": "KDevelop",
+     "repo": "KDE/kdevelop",
+     "desc": "C/C++, Python, PHP için IDE.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Postman, Insomnia",
+     "use": "Hoppscotch",
+     "repo": "hoppscotch/hoppscotch",
+     "desc": "Tarayıcıda hızlı API istemcisi; REST, GraphQL, WebSocket.",
+     "tags": [
+      "web",
+      "masaüstü",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Postman",
+     "use": "Bruno",
+     "repo": "usebruno/bruno",
+     "desc": "Koleksiyonları git'te düz metin tutan çevrimdışı API istemcisi.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Postman",
+     "use": "Yaak",
+     "repo": "mountain-loop/yaak",
+     "desc": "Hızlı, yerel öncelikli API istemcisi.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Postman (CLI)",
+     "use": "HTTPie",
+     "repo": "httpie/cli",
+     "desc": "İnsan dostu HTTP komut satırı istemcisi.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "Swagger Hub, Stoplight",
+     "use": "Scalar",
+     "repo": "scalar/scalar",
+     "desc": "OpenAPI'den şık API belgesi ve istemci.",
+     "tags": [
+      "web"
+     ]
+    },
+    {
+     "for": "DataGrip, TablePlus, Navicat",
+     "use": "DBeaver",
+     "repo": "dbeaver/dbeaver",
+     "desc": "Her veritabanı için evrensel SQL istemcisi.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "TablePlus",
+     "use": "Beekeeper Studio",
+     "repo": "beekeeper-studio/beekeeper-studio",
+     "desc": "Sade, modern SQL editörü.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Navicat (web)",
+     "use": "CloudBeaver",
+     "repo": "dbeaver/cloudbeaver",
+     "desc": "Tarayıcıdan veritabanı yönetimi.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Redis Insight, Medis",
+     "use": "Another Redis Desktop Manager",
+     "repo": "qishibo/AnotherRedisDesktopManager",
+     "desc": "Redis için hızlı masaüstü yöneticisi.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "GitKraken, Tower",
+     "use": "GitButler",
+     "repo": "gitbutlerapp/gitbutler",
+     "desc": "Sanal dallarla modern git istemcisi.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "GitKraken, Sourcetree",
+     "use": "lazygit",
+     "repo": "jesseduffield/lazygit",
+     "desc": "Terminalde git arayüzü.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "Kaleidoscope, Beyond Compare",
+     "use": "Meld",
+     "repo": "",
+     "url": "https://gitlab.gnome.org/GNOME/meld",
+     "desc": "Dosya ve klasör karşılaştırma, birleştirme.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "iTerm2 Pro, Warp",
+     "use": "WezTerm",
+     "repo": "wezterm/wezterm",
+     "desc": "GPU hızlandırmalı, Lua yapılandırmalı terminal.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Warp",
+     "use": "kitty",
+     "repo": "kovidgoyal/kitty",
+     "desc": "Hızlı, özellik dolu GPU terminali.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Warp",
+     "use": "Ghostty",
+     "repo": "ghostty-org/ghostty",
+     "desc": "Yerel arayüzlü, hızlı terminal öykünücüsü.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Dash, DevDocs Pro",
+     "use": "DevDocs",
+     "repo": "freeCodeCamp/devdocs",
+     "desc": "Yüzlerce API belgesi tek arayüzde, çevrimdışı.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "DevUtils, Boop",
+     "use": "DevToys",
+     "repo": "DevToys-app/DevToys",
+     "desc": "JSON, Base64, JWT, regex ve 30+ geliştirici aracı.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "DevUtils",
+     "use": "IT Tools",
+     "repo": "CorentinTh/it-tools",
+     "desc": "Tarayıcıda 80+ geliştirici yardımcı aracı.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Hex Workshop, ücretli kodlama araçları",
+     "use": "CyberChef",
+     "repo": "gchq/CyberChef",
+     "desc": "Kodlama, şifreleme, veri dönüştürme için siber İsviçre çakısı.",
+     "tags": [
+      "web"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "git-ci",
+   "title": "Git barındırma ve CI/CD",
+   "items": [
+    {
+     "for": "GitHub, Bitbucket",
+     "use": "Gitea",
+     "repo": "go-gitea/gitea",
+     "desc": "Hafif self-host git servisi; Actions uyumlu CI.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "GitHub",
+     "use": "Forgejo",
+     "repo": "",
+     "url": "https://codeberg.org/forgejo/forgejo",
+     "desc": "Topluluk yönetimli Gitea çatallaması; federasyon hedefli.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "GitHub Enterprise",
+     "use": "GitLab CE",
+     "repo": "",
+     "url": "https://gitlab.com/gitlab-org/gitlab-foss",
+     "desc": "Tam DevOps platformu: git, CI/CD, issue, registry.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "GitHub",
+     "use": "OneDev",
+     "repo": "theonedev/onedev",
+     "desc": "Yerleşik CI/CD ve kod arama ile git sunucusu.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "CircleCI, Travis CI",
+     "use": "Woodpecker CI",
+     "repo": "woodpecker-ci/woodpecker",
+     "desc": "Basit, konteyner tabanlı CI motoru.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "CircleCI, GitHub Actions",
+     "use": "Jenkins",
+     "repo": "jenkinsci/jenkins",
+     "desc": "Binlerce eklentili otomasyon sunucusu.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "CircleCI",
+     "use": "Concourse",
+     "repo": "concourse/concourse",
+     "desc": "Boru hattı odaklı CI.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "GitHub Actions (yerel test)",
+     "use": "act",
+     "repo": "nektos/act",
+     "desc": "GitHub Actions iş akışlarını yerelde çalıştır.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "Argo CD Enterprise, Harness",
+     "use": "Argo CD",
+     "repo": "argoproj/argo-cd",
+     "desc": "Kubernetes için GitOps sürekli teslim.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Harness, Spinnaker",
+     "use": "Flux",
+     "repo": "fluxcd/flux2",
+     "desc": "GitOps araç takımı.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Docker Hub, Artifactory",
+     "use": "Harbor",
+     "repo": "goharbor/harbor",
+     "desc": "İmzalı, taranmış konteyner imaj kayıt defteri.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "JFrog Artifactory",
+     "use": "Verdaccio",
+     "repo": "verdaccio/verdaccio",
+     "desc": "Özel npm kayıt defteri ve vekil.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "SonarQube Enterprise, CodeClimate",
+     "use": "Semgrep",
+     "repo": "semgrep/semgrep",
+     "desc": "Hızlı statik analiz ve güvenlik kuralları.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "Renovate Pro, Dependabot",
+     "use": "Renovate",
+     "repo": "renovatebot/renovate",
+     "desc": "Bağımlılık güncelleme PR'larını otomatikleştirir.",
+     "tags": [
+      "cli",
+      "self-host"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "backend",
+   "title": "Backend, veritabanı ve barındırma",
+   "items": [
+    {
+     "for": "Firebase",
+     "use": "Supabase",
+     "repo": "supabase/supabase",
+     "desc": "Postgres, kimlik, depolama, gerçek zamanlı, edge fonksiyonlar.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Firebase",
+     "use": "Appwrite",
+     "repo": "appwrite/appwrite",
+     "desc": "Web ve mobil için eksiksiz backend sunucusu.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Firebase, Parse",
+     "use": "Parse Server",
+     "repo": "parse-community/parse-server",
+     "desc": "Node.js tabanlı uygulama backend'i.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Hasura Cloud",
+     "use": "Hasura GraphQL Engine",
+     "repo": "hasura/graphql-engine",
+     "desc": "Veritabanından anında GraphQL API.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Heroku, Vercel, Netlify",
+     "use": "Coolify",
+     "repo": "coollabsio/coolify",
+     "desc": "Kendi sunucunda Heroku/Vercel deneyimi.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Heroku",
+     "use": "Dokku",
+     "repo": "dokku/dokku",
+     "desc": "git push ile dağıtım yapan mini PaaS.",
+     "tags": [
+      "self-host",
+      "cli"
+     ]
+    },
+    {
+     "for": "Heroku, Render",
+     "use": "CapRover",
+     "repo": "caprover/caprover",
+     "desc": "Docker tabanlı tek tıkla uygulama sunucusu.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Vercel, Railway",
+     "use": "Dokploy",
+     "repo": "Dokploy/dokploy",
+     "desc": "Docker Compose ve uygulamalar için dağıtım platformu.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Docker Desktop (yönetim), Portainer BE",
+     "use": "Portainer CE",
+     "repo": "portainer/portainer",
+     "desc": "Docker ve Kubernetes yönetim arayüzü.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "cPanel, Plesk",
+     "use": "HestiaCP",
+     "repo": "hestiacp/hestiacp",
+     "desc": "Web, e-posta, DNS barındırma kontrol paneli.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "cPanel (sistem yönetimi)",
+     "use": "Webmin",
+     "repo": "webmin/webmin",
+     "desc": "Linux sunucuyu tarayıcıdan yönetme.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "cPanel",
+     "use": "Cockpit",
+     "repo": "cockpit-project/cockpit",
+     "desc": "Linux sunucu için modern web arayüzü.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Oracle, SQL Server",
+     "use": "PostgreSQL",
+     "repo": "postgres/postgres",
+     "desc": "Gelişmiş ilişkisel veritabanı.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Redis (lisans değişikliği sonrası)",
+     "use": "Valkey",
+     "repo": "valkey-io/valkey",
+     "desc": "Linux Vakfı çatısı altındaki BSD lisanslı Redis çatallaması.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Redis",
+     "use": "Dragonfly",
+     "repo": "dragonflydb/dragonfly",
+     "desc": "Redis/Memcached uyumlu yüksek başarımlı bellek içi veri deposu.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "MongoDB Atlas",
+     "use": "FerretDB",
+     "repo": "FerretDB/FerretDB",
+     "desc": "Postgres üzerinde MongoDB uyumlu veritabanı.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Snowflake, BigQuery",
+     "use": "ClickHouse",
+     "repo": "ClickHouse/ClickHouse",
+     "desc": "Sütun tabanlı analitik veritabanı.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Snowflake (yerel analiz)",
+     "use": "DuckDB",
+     "repo": "duckdb/duckdb",
+     "desc": "Gömülü, süper hızlı analitik SQL motoru.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "Pinecone, Weaviate Cloud",
+     "use": "Qdrant",
+     "repo": "qdrant/qdrant",
+     "desc": "Vektör arama veritabanı.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Pinecone",
+     "use": "Chroma",
+     "repo": "chroma-core/chroma",
+     "desc": "Yapay zekâ uygulamaları için gömülü vektör veritabanı.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Algolia",
+     "use": "Meilisearch",
+     "repo": "meilisearch/meilisearch",
+     "desc": "Yazarken anında sonuç veren arama motoru.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Algolia",
+     "use": "Typesense",
+     "repo": "typesense/typesense",
+     "desc": "Yazım hatası toleranslı hızlı arama.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Elastic Cloud",
+     "use": "OpenSearch",
+     "repo": "opensearch-project/OpenSearch",
+     "desc": "Elasticsearch çatallaması; arama ve günlük analizi.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Kafka (Confluent Cloud)",
+     "use": "NATS",
+     "repo": "nats-io/nats-server",
+     "desc": "Hafif, yüksek başarımlı mesajlaşma sistemi.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Terraform (BSL)",
+     "use": "OpenTofu",
+     "repo": "opentofu/opentofu",
+     "desc": "Terraform'un açık lisanslı çatallaması.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "Terraform Cloud",
+     "use": "Pulumi",
+     "repo": "pulumi/pulumi",
+     "desc": "Gerçek programlama dilleriyle altyapı kodu.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "Ansible Tower",
+     "use": "Semaphore UI",
+     "repo": "semaphoreui/semaphore",
+     "desc": "Ansible, Terraform, OpenTofu için web arayüzü.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "AWS Lambda",
+     "use": "OpenFaaS",
+     "repo": "openfaas/faas",
+     "desc": "Kubernetes üzerinde sunucusuz fonksiyonlar.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "LocalStack Pro",
+     "use": "Moto",
+     "repo": "getmoto/moto",
+     "desc": "AWS servislerini testlerde ve yerel sunucuda taklit eder.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "LaunchDarkly",
+     "use": "Unleash",
+     "repo": "Unleash/unleash",
+     "desc": "Özellik bayrakları ve kademeli yayın.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "LaunchDarkly, Optimizely",
+     "use": "GrowthBook",
+     "repo": "growthbook/growthbook",
+     "desc": "Özellik bayrakları ve A/B testi.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "LaunchDarkly",
+     "use": "Flagsmith",
+     "repo": "Flagsmith/flagsmith",
+     "desc": "Özellik bayrakları ve uzaktan yapılandırma.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Bitly, Rebrandly",
+     "use": "Shlink",
+     "repo": "shlinkio/shlink",
+     "desc": "Kendi alan adınla URL kısaltıcı ve istatistik.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Bitly",
+     "use": "Dub",
+     "repo": "dubinc/dub.link",
+     "desc": "Modern bağlantı yönetimi ve analizi.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "izleme",
+   "title": "Sunucu izleme, günlük ve analitik",
+   "items": [
+    {
+     "for": "Datadog, New Relic",
+     "use": "Grafana",
+     "repo": "grafana/grafana",
+     "desc": "Her veri kaynağından gösterge panoları ve uyarılar.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Datadog",
+     "use": "Prometheus",
+     "repo": "prometheus/prometheus",
+     "desc": "Zaman serisi metrik toplama ve uyarı.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Datadog APM, New Relic",
+     "use": "SigNoz",
+     "repo": "SigNoz/signoz",
+     "desc": "OpenTelemetry tabanlı izler, metrikler, günlükler tek yerde.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Datadog (sunucu izleme)",
+     "use": "Netdata",
+     "repo": "netdata/netdata",
+     "desc": "Saniyelik çözünürlükte sıfır yapılandırmalı izleme.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Splunk, Loggly",
+     "use": "Grafana Loki",
+     "repo": "grafana/loki",
+     "desc": "Etiket tabanlı ölçeklenebilir günlük toplama.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Splunk, Papertrail",
+     "use": "Graylog",
+     "repo": "Graylog2/graylog2-server",
+     "desc": "Merkezi günlük yönetimi ve arama.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Splunk",
+     "use": "OpenObserve",
+     "repo": "openobserve/openobserve",
+     "desc": "Günlük, metrik ve izler için düşük maliyetli depolama.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Sentry (SaaS), Bugsnag",
+     "use": "GlitchTip",
+     "repo": "",
+     "url": "https://gitlab.com/glitchtip/glitchtip-backend",
+     "desc": "Sentry SDK'larıyla uyumlu hata takibi.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Pingdom, UptimeRobot",
+     "use": "Uptime Kuma",
+     "repo": "louislam/uptime-kuma",
+     "desc": "Şık arayüzlü erişilebilirlik izleme ve durum sayfası.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Atlassian Statuspage",
+     "use": "Gatus",
+     "repo": "TwiN/gatus",
+     "desc": "Yapılandırma dosyalı sağlık kontrolü ve durum sayfası.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Atlassian Statuspage",
+     "use": "Upptime",
+     "repo": "upptime/upptime",
+     "desc": "GitHub Actions ile çalışan ücretsiz durum sayfası.",
+     "tags": [
+      "web"
+     ]
+    },
+    {
+     "for": "Pushover, Pushbullet",
+     "use": "ntfy",
+     "repo": "binwiederhier/ntfy",
+     "desc": "HTTP ile telefona ve masaüstüne anlık bildirim.",
+     "tags": [
+      "self-host",
+      "mobil"
+     ]
+    },
+    {
+     "for": "Pushover",
+     "use": "Gotify",
+     "repo": "gotify/server",
+     "desc": "Gerçek zamanlı mesaj gönderme sunucusu.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Google Analytics",
+     "use": "Plausible",
+     "repo": "plausible/analytics",
+     "desc": "Çerezsiz, hafif, KVKK/GDPR dostu web analitiği.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Google Analytics",
+     "use": "Umami",
+     "repo": "umami-software/umami",
+     "desc": "Basit, hızlı, gizlilik odaklı analitik.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Google Analytics",
+     "use": "Matomo",
+     "repo": "matomo-org/matomo",
+     "desc": "Tam özellikli analitik; veriler tamamen sende.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Mixpanel, Amplitude, Hotjar",
+     "use": "PostHog",
+     "repo": "PostHog/posthog",
+     "desc": "Ürün analitiği, oturum kaydı, özellik bayrağı, deney.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Mixpanel",
+     "use": "OpenPanel",
+     "repo": "Openpanel-dev/openpanel",
+     "desc": "Mixpanel benzeri olay analitiği.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Tableau, Power BI",
+     "use": "Metabase",
+     "repo": "metabase/metabase",
+     "desc": "SQL bilmeden soru sor, pano oluştur.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Tableau, Looker",
+     "use": "Apache Superset",
+     "repo": "apache/superset",
+     "desc": "Kurumsal ölçekte veri görselleştirme ve keşif.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Looker Studio",
+     "use": "Evidence",
+     "repo": "evidence-dev/evidence",
+     "desc": "SQL + Markdown ile kod olarak BI raporları.",
+     "tags": [
+      "web",
+      "cli"
+     ]
+    },
+    {
+     "for": "Fivetran, Stitch",
+     "use": "Airbyte",
+     "repo": "airbytehq/airbyte",
+     "desc": "300+ kaynaktan veri ambarına ELT.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Tableau Prep, Alteryx",
+     "use": "OpenRefine",
+     "repo": "OpenRefine/OpenRefine",
+     "desc": "Dağınık veriyi temizleme ve dönüştürme.",
+     "tags": [
+      "masaüstü",
+      "web"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "nocode",
+   "title": "No-code, form ve otomasyon",
+   "items": [
+    {
+     "for": "Airtable",
+     "use": "NocoDB",
+     "repo": "nocodb/nocodb",
+     "desc": "Herhangi bir veritabanını akıllı tabloya çevirir.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Airtable",
+     "use": "Baserow",
+     "repo": "",
+     "url": "https://gitlab.com/baserow/baserow",
+     "desc": "Kodsuz veritabanı ve uygulama oluşturucu.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Airtable",
+     "use": "Teable",
+     "repo": "teableio/teable",
+     "desc": "Postgres üzerinde yüksek başarımlı kodsuz tablo.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Retool",
+     "use": "Appsmith",
+     "repo": "appsmithorg/appsmith",
+     "desc": "Sürükle-bırak iç araç ve yönetim paneli oluşturucu.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Retool",
+     "use": "ToolJet",
+     "repo": "ToolJet/ToolJet",
+     "desc": "Düşük kodlu iç uygulama platformu.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Retool, Airtable",
+     "use": "Budibase",
+     "repo": "Budibase/budibase",
+     "desc": "Formlar, iş akışları ve iç uygulamalar.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Bubble",
+     "use": "Directus",
+     "repo": "directus/directus",
+     "desc": "Her SQL veritabanı için anında API ve yönetim paneli.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Zapier, Make",
+     "use": "n8n",
+     "repo": "n8n-io/n8n",
+     "desc": "400+ entegrasyonlu, kod da yazılabilen iş akışı otomasyonu.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Zapier",
+     "use": "Activepieces",
+     "repo": "activepieces/activepieces",
+     "desc": "Kolay kullanımlı Zapier alternatifi; yapay zekâ adımları.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "IFTTT",
+     "use": "Huginn",
+     "repo": "huginn/huginn",
+     "desc": "Olay izleyen ve tepki veren ajanlar.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Zapier (IoT)",
+     "use": "Node-RED",
+     "repo": "node-red/node-red",
+     "desc": "Akış tabanlı görsel programlama; IoT ve API.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Retool Workflows, Airplane",
+     "use": "Windmill",
+     "repo": "windmill-labs/windmill",
+     "desc": "Betikleri iş akışı ve arayüze dönüştüren platform.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Temporal Cloud",
+     "use": "Kestra",
+     "repo": "kestra-io/kestra",
+     "desc": "Bildirimsel iş akışı orkestrasyonu.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Typeform, Google Forms",
+     "use": "Formbricks",
+     "repo": "formbricks/formbricks",
+     "desc": "Anket ve deneyim yönetimi.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Typeform",
+     "use": "HeyForm",
+     "repo": "heyform/heyform",
+     "desc": "Konuşma tarzı şık formlar.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "SurveyMonkey",
+     "use": "LimeSurvey",
+     "repo": "LimeSurvey/LimeSurvey",
+     "desc": "Gelişmiş anket aracı; 80+ dil.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Linktree",
+     "use": "LittleLink",
+     "repo": "sethcottle/littlelink",
+     "desc": "Tek sayfalık bağlantı listesi.",
+     "tags": [
+      "web"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "cms",
+   "title": "Web sitesi, CMS ve e-ticaret",
+   "items": [
+    {
+     "for": "Wix, Squarespace",
+     "use": "WordPress",
+     "repo": "WordPress/WordPress",
+     "desc": "Web'in %40'ından fazlasını çalıştıran CMS.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Contentful, Sanity",
+     "use": "Strapi",
+     "repo": "strapi/strapi",
+     "desc": "Başsız (headless) CMS; REST ve GraphQL.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Contentful",
+     "use": "Payload",
+     "repo": "payloadcms/payload",
+     "desc": "Next.js içine gömülen TypeScript CMS.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Medium",
+     "use": "WriteFreely",
+     "repo": "writefreely/writefreely",
+     "desc": "Sade, federasyonlu blog platformu.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "GitBook, ReadMe",
+     "use": "Docusaurus",
+     "repo": "meta/docusaurus",
+     "desc": "Belgelendirme siteleri için statik site oluşturucu.",
+     "tags": [
+      "web",
+      "cli"
+     ]
+    },
+    {
+     "for": "GitBook",
+     "use": "Material for MkDocs",
+     "repo": "squidfunk/mkdocs-material",
+     "desc": "Markdown'dan şık belge sitesi.",
+     "tags": [
+      "web",
+      "cli"
+     ]
+    },
+    {
+     "for": "Confluence",
+     "use": "BookStack",
+     "repo": "BookStackApp/BookStack",
+     "desc": "Kitap-bölüm-sayfa düzenli wiki.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Confluence",
+     "use": "Wiki.js",
+     "repo": "requarks/wiki",
+     "desc": "Modern, güçlü wiki; git eşitleme.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Confluence, Notion",
+     "use": "Outline",
+     "repo": "outline/outline",
+     "desc": "Ekipler için hızlı bilgi tabanı.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Shopify",
+     "use": "Medusa",
+     "repo": "medusajs/medusa",
+     "desc": "Modüler, başsız e-ticaret altyapısı.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Shopify Plus",
+     "use": "Saleor",
+     "repo": "saleor/saleor",
+     "desc": "GraphQL öncelikli kurumsal e-ticaret.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Shopify",
+     "use": "WooCommerce",
+     "repo": "woocommerce/woocommerce",
+     "desc": "WordPress için e-ticaret.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Shopify",
+     "use": "PrestaShop",
+     "repo": "PrestaShop/PrestaShop",
+     "desc": "Hazır mağaza yazılımı.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Gumroad",
+     "use": "Hi.Events",
+     "repo": "HiEventsDev/Hi.Events",
+     "desc": "Etkinlik bilet satışı ve yönetimi.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Eventbrite",
+     "use": "pretix",
+     "repo": "pretix/pretix",
+     "desc": "Bilet satış ve giriş kontrolü.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Disqus",
+     "use": "Remark42",
+     "repo": "umputun/remark42",
+     "desc": "İzleyicisiz yorum sistemi.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Disqus",
+     "use": "giscus",
+     "repo": "giscus/giscus",
+     "desc": "GitHub Discussions tabanlı yorumlar.",
+     "tags": [
+      "web"
+     ]
+    },
+    {
+     "for": "Squarespace (portföy)",
+     "use": "Hugo",
+     "repo": "gohugoio/hugo",
+     "desc": "Dünyanın en hızlı statik site oluşturucusu.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "Webflow",
+     "use": "Astro",
+     "repo": "withastro/astro",
+     "desc": "İçerik odaklı hızlı web siteleri.",
+     "tags": [
+      "cli"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "is",
+   "title": "CRM, ERP, finans ve insan kaynakları",
+   "items": [
+    {
+     "for": "Salesforce, HubSpot CRM",
+     "use": "Twenty",
+     "repo": "twentyhq/twenty",
+     "desc": "Modern, Notion hissiyatlı CRM.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Salesforce",
+     "use": "EspoCRM",
+     "repo": "espocrm/espocrm",
+     "desc": "Esnek CRM; satış, müşteri, kampanya.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Salesforce, Microsoft Dynamics",
+     "use": "SuiteCRM",
+     "repo": "SuiteCRM/SuiteCRM",
+     "desc": "Kurumsal düzey CRM.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "SAP, NetSuite",
+     "use": "Odoo Community",
+     "repo": "odoo/odoo",
+     "desc": "Muhasebe, stok, satış, İK, web sitesi modülleri.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "SAP Business One",
+     "use": "ERPNext",
+     "repo": "frappe/erpnext",
+     "desc": "Eksiksiz ERP: üretim, muhasebe, proje.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "SAP (KOBİ)",
+     "use": "Dolibarr",
+     "repo": "Dolibarr/dolibarr",
+     "desc": "KOBİ ve serbest çalışanlar için ERP/CRM.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "QuickBooks, Xero",
+     "use": "Akaunting",
+     "repo": "akaunting/akaunting",
+     "desc": "Çevrimiçi muhasebe ve faturalama.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "FreshBooks",
+     "use": "Invoice Ninja",
+     "repo": "invoiceninja/invoiceninja",
+     "desc": "Fatura, teklif, ödeme, zaman takibi.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "QuickBooks Desktop",
+     "use": "GnuCash",
+     "repo": "Gnucash/gnucash",
+     "desc": "Çift taraflı kişisel/KOBİ muhasebesi.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "YNAB, Mint",
+     "use": "Actual Budget",
+     "repo": "actualbudget/actual",
+     "desc": "Zarf yöntemiyle yerel öncelikli bütçe.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Mint, Monarch",
+     "use": "Firefly III",
+     "repo": "firefly-iii/firefly-iii",
+     "desc": "Kişisel finans yöneticisi.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Splitwise",
+     "use": "Spliit",
+     "repo": "spliit-app/spliit",
+     "desc": "Grup harcama paylaşımı.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Personal Capital, Sharesight",
+     "use": "Ghostfolio",
+     "repo": "ghostfolio/ghostfolio",
+     "desc": "Yatırım portföyü takibi.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Expensify",
+     "use": "Paperless-ngx",
+     "repo": "paperless-ngx/paperless-ngx",
+     "desc": "Belgeleri tarar, OCR yapar, etiketler, arşivler.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "BambooHR",
+     "use": "OrangeHRM",
+     "repo": "orangehrm/orangehrm",
+     "desc": "İnsan kaynakları yönetimi.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Greenhouse, Lever",
+     "use": "OpenCATS",
+     "repo": "opencats/OpenCATS",
+     "desc": "İşe alım ve aday takip sistemi.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Snipe-IT SaaS, Asset Panda",
+     "use": "Snipe-IT",
+     "repo": "grokability/snipe-it",
+     "desc": "BT varlık ve envanter yönetimi.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Sortly",
+     "use": "Homebox",
+     "repo": "sysadminsmedia/homebox",
+     "desc": "Ev ve küçük işletme envanteri.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Grocy Pro, Mealime",
+     "use": "Mealie",
+     "repo": "mealie-recipes/mealie",
+     "desc": "Tarif yöneticisi ve yemek planlayıcı.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ai",
+   "title": "Yapay zekâ ve makine öğrenimi",
+   "items": [
+    {
+     "for": "ChatGPT, Claude (yerel model)",
+     "use": "Ollama",
+     "repo": "ollama/ollama",
+     "desc": "Açık modelleri tek komutla yerelde çalıştır.",
+     "tags": [
+      "cli",
+      "self-host"
+     ]
+    },
+    {
+     "for": "ChatGPT arayüzü",
+     "use": "Open WebUI",
+     "repo": "open-webui/open-webui",
+     "desc": "Ollama ve OpenAI uyumlu API'ler için zengin sohbet arayüzü.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "LM Studio",
+     "use": "Jan",
+     "repo": "janhq/jan",
+     "desc": "Çevrimdışı çalışan masaüstü yapay zekâ asistanı.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "LM Studio",
+     "use": "GPT4All",
+     "repo": "nomic-ai/gpt4all",
+     "desc": "CPU'da bile çalışan yerel sohbet ve belge sorgulama.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "OpenAI API (yerel)",
+     "use": "llama.cpp",
+     "repo": "ggml-org/llama.cpp",
+     "desc": "GGUF modellerini CPU/GPU'da verimli çalıştıran motor.",
+     "tags": [
+      "cli",
+      "self-host"
+     ]
+    },
+    {
+     "for": "OpenAI API (yerel)",
+     "use": "LocalAI",
+     "repo": "mudler/LocalAI",
+     "desc": "OpenAI API uyumlu yerel çıkarım sunucusu.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "OpenAI API (sunucu)",
+     "use": "vLLM",
+     "repo": "vllm-project/vllm",
+     "desc": "Yüksek verimli LLM sunma motoru.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "ChatGPT (belgelerle sohbet)",
+     "use": "AnythingLLM",
+     "repo": "Mintplex-Labs/anything-llm",
+     "desc": "Belgelerinle RAG tabanlı sohbet; ajanlar.",
+     "tags": [
+      "masaüstü",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Perplexity",
+     "use": "Vane (eski Perplexica)",
+     "repo": "ItzCrazyKns/Vane",
+     "desc": "Kaynak gösteren yapay zekâ arama motoru.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "GitHub Copilot",
+     "use": "Continue",
+     "repo": "continuedev/continue",
+     "desc": "VS Code ve JetBrains için açık yapay zekâ kod asistanı.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "GitHub Copilot (sunucu)",
+     "use": "Tabby",
+     "repo": "TabbyML/tabby",
+     "desc": "Self-host kod tamamlama sunucusu.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Cursor, Claude Code",
+     "use": "Aider",
+     "repo": "Aider-AI/aider",
+     "desc": "Terminalde git farkında yapay zekâ ile eşli programlama.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "Cursor",
+     "use": "Cline",
+     "repo": "cline/cline",
+     "desc": "VS Code içinde otonom kodlama ajanı.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Claude Code, Codex CLI",
+     "use": "OpenCode",
+     "repo": "anomalyco/opencode",
+     "desc": "Terminal için açık yapay zekâ kodlama ajanı; her sağlayıcı.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "Midjourney, DALL·E",
+     "use": "ComfyUI",
+     "repo": "Comfy-Org/ComfyUI",
+     "desc": "Düğüm tabanlı Stable Diffusion/Flux görsel üretimi.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Midjourney",
+     "use": "Stable Diffusion WebUI",
+     "repo": "AUTOMATIC1111/stable-diffusion-webui",
+     "desc": "En yaygın Stable Diffusion arayüzü.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Midjourney",
+     "use": "Fooocus",
+     "repo": "lllyasviel/Fooocus",
+     "desc": "Az ayarla Midjourney kalitesinde görsel üretimi.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Adobe Firefly",
+     "use": "InvokeAI",
+     "repo": "invoke-ai/InvokeAI",
+     "desc": "Profesyonel tuval tabanlı yapay zekâ görsel stüdyosu.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Otter.ai, Rev",
+     "use": "Whisper",
+     "repo": "openai/whisper",
+     "desc": "Çok dilli konuşma tanıma modeli.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "Otter.ai",
+     "use": "whisper.cpp",
+     "repo": "ggml-org/whisper.cpp",
+     "desc": "Whisper'ın hızlı C/C++ uygulaması.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "ElevenLabs",
+     "use": "Piper",
+     "repo": "OHF-Voice/piper1-gpl",
+     "desc": "Hızlı, yerel metinden sese (Türkçe ses var).",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "ElevenLabs (ses klonlama)",
+     "use": "GPT-SoVITS",
+     "repo": "RVC-Boss/GPT-SoVITS",
+     "desc": "Birkaç saniyelik örnekle ses klonlama.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "DeepL, Google Translate",
+     "use": "LibreTranslate",
+     "repo": "LibreTranslate/LibreTranslate",
+     "desc": "Çevrimdışı çeviri API'si.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Grammarly",
+     "use": "LanguageTool",
+     "repo": "languagetool-org/languagetool",
+     "desc": "30+ dilde dil bilgisi ve yazım denetimi.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "LangSmith",
+     "use": "Langfuse",
+     "repo": "langfuse/langfuse",
+     "desc": "LLM uygulamaları için izleme, değerlendirme, istem yönetimi.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "OpenAI Assistants, Botpress Cloud",
+     "use": "Dify",
+     "repo": "langgenius/dify",
+     "desc": "LLM uygulamaları ve ajanlar için görsel platform.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "MATLAB Deep Learning Toolbox",
+     "use": "PyTorch",
+     "repo": "pytorch/pytorch",
+     "desc": "Derin öğrenme çatısı.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "Weights & Biases",
+     "use": "MLflow",
+     "repo": "mlflow/mlflow",
+     "desc": "Deney takibi, model kaydı, dağıtım.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Labelbox, Scale AI",
+     "use": "Label Studio",
+     "repo": "HumanSignal/label-studio",
+     "desc": "Metin, görsel, ses veri etiketleme.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "bilim",
+   "title": "Bilim, mühendislik ve eğitim",
+   "items": [
+    {
+     "for": "AutoCAD, SolidWorks",
+     "use": "FreeCAD",
+     "repo": "FreeCAD/FreeCAD",
+     "desc": "Parametrik 3B CAD; mimari, FEM, CAM tezgahları.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "AutoCAD LT",
+     "use": "LibreCAD",
+     "repo": "LibreCAD/LibreCAD",
+     "desc": "2B teknik çizim; DWG/DXF.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Fusion 360 (kodla CAD)",
+     "use": "OpenSCAD",
+     "repo": "openscad/openscad",
+     "desc": "Betikle katı model tasarımı.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Fusion 360",
+     "use": "SolveSpace",
+     "repo": "solvespace/solvespace",
+     "desc": "Kısıt tabanlı parametrik CAD.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Altium, OrCAD, Eagle",
+     "use": "KiCad",
+     "repo": "",
+     "url": "https://gitlab.com/kicad/code/kicad",
+     "desc": "Şema ve PCB tasarımı; profesyonel düzey.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Proteus, Multisim",
+     "use": "Qucs-S",
+     "repo": "ra3xdh/qucs_s",
+     "desc": "Devre simülasyonu (ngspice).",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Cura (Ultimaker), Simplify3D",
+     "use": "PrusaSlicer",
+     "repo": "prusa3d/PrusaSlicer",
+     "desc": "3B yazıcı dilimleyici.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Simplify3D",
+     "use": "OrcaSlicer",
+     "repo": "OrcaSlicer/OrcaSlicer",
+     "desc": "Gelişmiş kalibrasyon araçlı dilimleyici.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "MATLAB",
+     "use": "GNU Octave",
+     "repo": "gnu-octave/octave",
+     "desc": "MATLAB sözdizimiyle büyük ölçüde uyumlu sayısal hesaplama.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "MATLAB, Simulink",
+     "use": "Scilab",
+     "repo": "",
+     "url": "https://gitlab.com/scilab/scilab",
+     "desc": "Sayısal hesap ve Xcos ile blok diyagram simülasyonu.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "MATLAB",
+     "use": "Julia",
+     "repo": "JuliaLang/julia",
+     "desc": "Bilimsel hesaplama için hızlı dil.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "Mathematica, Maple",
+     "use": "SageMath",
+     "repo": "sagemath/sage",
+     "desc": "Sembolik ve sayısal matematik sistemi.",
+     "tags": [
+      "web",
+      "cli"
+     ]
+    },
+    {
+     "for": "Mathematica (defter)",
+     "use": "JupyterLab",
+     "repo": "jupyterlab/jupyterlab",
+     "desc": "Kod, grafik ve metin içeren etkileşimli defterler.",
+     "tags": [
+      "web",
+      "self-host"
+     ]
+    },
+    {
+     "for": "Mathematica (defter)",
+     "use": "marimo",
+     "repo": "marimo-team/marimo",
+     "desc": "Reaktif, git dostu Python defteri.",
+     "tags": [
+      "web"
+     ]
+    },
+    {
+     "for": "SPSS",
+     "use": "JASP",
+     "repo": "jasp-stats/jasp-desktop",
+     "desc": "Menülerle istatistik; Bayes analizleri.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "SPSS, Minitab",
+     "use": "jamovi",
+     "repo": "jamovi/jamovi",
+     "desc": "Tablo arayüzlü istatistik, R tabanlı.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "SAS, Stata",
+     "use": "R",
+     "repo": "wch/r-source",
+     "desc": "İstatistik hesaplama dili (resmi kaynağın aynası).",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "RStudio Pro, Spyder",
+     "use": "Positron",
+     "repo": "posit-dev/positron",
+     "desc": "Veri bilimi için yeni nesil IDE (R ve Python).",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Origin, SigmaPlot",
+     "use": "LabPlot",
+     "repo": "KDE/labplot",
+     "desc": "Veri görselleştirme ve analiz.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "ArcGIS",
+     "use": "QGIS",
+     "repo": "qgis/QGIS",
+     "desc": "Coğrafi bilgi sistemi: harita, analiz, düzenleme.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Google Earth Pro",
+     "use": "Marble",
+     "repo": "KDE/marble",
+     "desc": "Sanal küre ve atlas.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Google Maps",
+     "use": "Organic Maps",
+     "repo": "organicmaps/organicmaps",
+     "desc": "Çevrimdışı harita ve navigasyon; izleyicisiz.",
+     "tags": [
+      "mobil"
+     ]
+    },
+    {
+     "for": "Google Maps",
+     "use": "OsmAnd",
+     "repo": "osmandapp/OsmAnd",
+     "desc": "Çevrimdışı OSM haritaları, rota, yürüyüş.",
+     "tags": [
+      "mobil"
+     ]
+    },
+    {
+     "for": "EndNote, Mendeley",
+     "use": "JabRef",
+     "repo": "JabRef/jabref",
+     "desc": "BibTeX/BibLaTeX kaynakça yöneticisi.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Overleaf Premium",
+     "use": "Overleaf CE",
+     "repo": "overleaf/overleaf",
+     "desc": "Ortak LaTeX editörü; kendi sunucunda.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "LaTeX (hızlı derleme)",
+     "use": "Typst",
+     "repo": "typst/typst",
+     "desc": "LaTeX'e modern, hızlı dizgi alternatifi.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "Canvas, Blackboard",
+     "use": "Moodle",
+     "repo": "moodle/moodle",
+     "desc": "Öğrenme yönetim sistemi.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Udemy Business, Teachable",
+     "use": "Open edX",
+     "repo": "openedx/openedx-platform",
+     "desc": "Büyük ölçekli çevrimiçi kurs platformu.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "SkySafari, Starry Night",
+     "use": "Stellarium",
+     "repo": "Stellarium/stellarium",
+     "desc": "Gerçekçi gökyüzü planetaryumu.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "GeoGebra Pro, Cabri",
+     "use": "Kig",
+     "repo": "KDE/kig",
+     "desc": "Etkileşimli geometri.",
+     "tags": [
+      "masaüstü"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "oyun",
+   "title": "Oyun geliştirme ve oyun araçları",
+   "items": [
+    {
+     "for": "Unity, Unreal Engine",
+     "use": "Godot",
+     "repo": "godotengine/godot",
+     "desc": "2B ve 3B oyun motoru; telif yok, MIT.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Unity",
+     "use": "Bevy",
+     "repo": "bevyengine/bevy",
+     "desc": "Rust ile veri odaklı (ECS) oyun motoru.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "Unity",
+     "use": "Stride",
+     "repo": "stride3d/stride",
+     "desc": "C# ile 3B oyun motoru ve editör.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Unreal Engine",
+     "use": "O3DE",
+     "repo": "o3de/o3de",
+     "desc": "Amazon Lumberyard tabanlı AAA 3B motor.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Unity (2B), GameMaker",
+     "use": "Defold",
+     "repo": "defold/defold",
+     "desc": "Hafif, mobil dostu 2B/3B motor.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "GameMaker, Construct",
+     "use": "GDevelop",
+     "repo": "4ian/GDevelop",
+     "desc": "Kodsuz, olay tabanlı oyun geliştirme.",
+     "tags": [
+      "masaüstü",
+      "web"
+     ]
+    },
+    {
+     "for": "PICO-8",
+     "use": "TIC-80",
+     "repo": "nesbox/TIC-80",
+     "desc": "Fantastik konsol: küçük retro oyunlar.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "RPG Maker",
+     "use": "LÖVE",
+     "repo": "love2d/love",
+     "desc": "Lua ile 2B oyun çatısı.",
+     "tags": [
+      "cli"
+     ]
+    },
+    {
+     "for": "articy:draft, Inklewriter Pro",
+     "use": "Twine",
+     "repo": "klembot/twinejs",
+     "desc": "Etkileşimli, dallanan hikâyeler.",
+     "tags": [
+      "web",
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Aseprite",
+     "use": "LibreSprite",
+     "repo": "LibreSprite/LibreSprite",
+     "desc": "Piksel sanatı ve animasyon editörü.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Aseprite",
+     "use": "Pixelorama",
+     "repo": "Orama-Interactive/Pixelorama",
+     "desc": "Godot ile yazılmış piksel sanatı editörü.",
+     "tags": [
+      "masaüstü",
+      "web"
+     ]
+    },
+    {
+     "for": "Ogmo Pro, Pro Motion",
+     "use": "Tiled",
+     "repo": "mapeditor/tiled",
+     "desc": "Döşemeli harita editörü.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Ogmo Editor Pro",
+     "use": "LDtk",
+     "repo": "deepnight/ldtk",
+     "desc": "Modern 2B seviye editörü.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "FMOD, Wwise (efekt üretimi)",
+     "use": "jsfxr",
+     "repo": "chr15m/jsfxr",
+     "desc": "Retro oyun ses efekti üreteci.",
+     "tags": [
+      "web"
+     ]
+    },
+    {
+     "for": "Steam (Linux başlatıcı), GOG Galaxy",
+     "use": "Heroic Games Launcher",
+     "repo": "Heroic-Games-Launcher/HeroicGamesLauncher",
+     "desc": "Epic, GOG ve Amazon oyunları için başlatıcı.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "GOG Galaxy",
+     "use": "Lutris",
+     "repo": "lutris/lutris",
+     "desc": "Linux'ta tüm oyunlar için birleşik kitaplık.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "GOG Galaxy (Windows)",
+     "use": "Playnite",
+     "repo": "JosefNemec/Playnite",
+     "desc": "Tüm mağazaları tek kitaplıkta toplar.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "CrossOver",
+     "use": "Bottles",
+     "repo": "bottlesdevs/Bottles",
+     "desc": "Wine önekleri ve Windows yazılımlarını kolay yönet.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Ücretli emülatör önyüzleri (LaunchBox Premium)",
+     "use": "RetroArch",
+     "repo": "libretro/RetroArch",
+     "desc": "Çekirdek tabanlı çoklu emülatör.",
+     "tags": [
+      "masaüstü",
+      "mobil"
+     ]
+    },
+    {
+     "for": "Lossless Scaling",
+     "use": "Gamescope",
+     "repo": "ValveSoftware/gamescope",
+     "desc": "Oyunlar için mikro kompozitör: ölçekleme, FPS sınırı.",
+     "tags": [
+      "cli"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "sosyal",
+   "title": "Sosyal medya ve topluluk",
+   "items": [
+    {
+     "for": "Twitter/X",
+     "use": "Mastodon",
+     "repo": "mastodon/mastodon",
+     "desc": "Federasyonlu, reklamsız mikroblog ağı.",
+     "tags": [
+      "self-host",
+      "web",
+      "mobil"
+     ]
+    },
+    {
+     "for": "Twitter/X",
+     "use": "Bluesky Social App",
+     "repo": "bluesky-social/social-app",
+     "desc": "AT Protocol tabanlı açık sosyal ağ istemcisi.",
+     "tags": [
+      "web",
+      "mobil"
+     ]
+    },
+    {
+     "for": "Reddit",
+     "use": "Lemmy",
+     "repo": "LemmyNet/lemmy",
+     "desc": "Federasyonlu bağlantı paylaşımı ve forum.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Instagram",
+     "use": "Pixelfed",
+     "repo": "pixelfed/pixelfed",
+     "desc": "Federasyonlu fotoğraf paylaşımı.",
+     "tags": [
+      "self-host",
+      "web",
+      "mobil"
+     ]
+    },
+    {
+     "for": "YouTube, Vimeo",
+     "use": "PeerTube",
+     "repo": "Chocobozzz/PeerTube",
+     "desc": "Federasyonlu, P2P destekli video platformu.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "vBulletin, Circle.so",
+     "use": "Discourse",
+     "repo": "discourse/discourse",
+     "desc": "Modern topluluk forumu.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "vBulletin, XenForo",
+     "use": "Flarum",
+     "repo": "flarum/framework",
+     "desc": "Hafif, şık forum yazılımı.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Facebook Events, Meetup",
+     "use": "Mobilizon",
+     "repo": "",
+     "url": "https://framagit.org/framasoft/mobilizon",
+     "desc": "Federasyonlu etkinlik ve grup platformu.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Hootsuite, Buffer",
+     "use": "Postiz",
+     "repo": "gitroomhq/postiz-app",
+     "desc": "Sosyal medya gönderisi planlama.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Google Chrome, Microsoft Edge",
+     "use": "Firefox",
+     "repo": "mozilla-firefox/firefox",
+     "desc": "Bağımsız motorlu, eklenti dostu tarayıcı.",
+     "tags": [
+      "masaüstü",
+      "mobil"
+     ]
+    },
+    {
+     "for": "Google Chrome",
+     "use": "Ungoogled Chromium",
+     "repo": "ungoogled-software/ungoogled-chromium",
+     "desc": "Google servislerinden arındırılmış Chromium.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Google Chrome",
+     "use": "Zen Browser",
+     "repo": "zen-browser/desktop",
+     "desc": "Firefox tabanlı, dikey sekmeli şık tarayıcı.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "Google Search",
+     "use": "SearXNG",
+     "repo": "searxng/searxng",
+     "desc": "Gizlilik dostu üst arama motoru.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "AdBlock Plus (ücretli katman)",
+     "use": "uBlock Origin",
+     "repo": "gorhill/uBlock",
+     "desc": "Verimli reklam ve izleyici engelleyici.",
+     "tags": [
+      "web"
+     ]
+    },
+    {
+     "for": "Grammarly, Google Translate eklentisi",
+     "use": "Read Frog",
+     "repo": "mengxi-ream/read-frog",
+     "desc": "Yapay zekâ ile sayfa içi çeviri eklentisi.",
+     "tags": [
+      "web"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ev",
+   "title": "Ev otomasyonu ve kendi sunucun",
+   "items": [
+    {
+     "for": "SmartThings, Google Home",
+     "use": "Home Assistant",
+     "repo": "home-assistant/core",
+     "desc": "Yerel, 3000+ entegrasyonlu ev otomasyonu.",
+     "tags": [
+      "self-host",
+      "web",
+      "mobil"
+     ]
+    },
+    {
+     "for": "SmartThings",
+     "use": "openHAB",
+     "repo": "openhab/openhab-core",
+     "desc": "Üreticiden bağımsız ev otomasyonu.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Philips Hue Bridge, Tuya",
+     "use": "Zigbee2MQTT",
+     "repo": "Koenkk/zigbee2mqtt",
+     "desc": "Zigbee cihazları üretici köprüsü olmadan kullan.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Tuya, Sonoff bulut yazılımı",
+     "use": "ESPHome",
+     "repo": "esphome/esphome",
+     "desc": "ESP kartları için YAML ile özel ürün yazılımı.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Tuya, Sonoff bulut uygulamaları",
+     "use": "Tasmota",
+     "repo": "arendst/Tasmota",
+     "desc": "ESP tabanlı akıllı prizler için yerel ürün yazılımı.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Ring, Nest Cam",
+     "use": "Frigate",
+     "repo": "blakeblackshear/frigate",
+     "desc": "Yerel yapay zekâ nesne tespitli NVR.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Blue Iris",
+     "use": "ZoneMinder",
+     "repo": "ZoneMinder/zoneminder",
+     "desc": "Kamera kayıt ve izleme sistemi.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Alexa, Siri",
+     "use": "Home Assistant Assist (Wyoming)",
+     "repo": "OHF-Voice/wyoming",
+     "desc": "Yerel sesli asistan protokolü.",
+     "tags": [
+      "self-host"
+     ]
+    },
+    {
+     "for": "Synology DSM, QNAP",
+     "use": "TrueNAS",
+     "repo": "truenas/middleware",
+     "desc": "ZFS tabanlı NAS işletim sistemi.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Synology DSM",
+     "use": "OpenMediaVault",
+     "repo": "openmediavault/openmediavault",
+     "desc": "Debian tabanlı NAS çözümü.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Unraid",
+     "use": "CasaOS",
+     "repo": "IceWhaleTech/CasaOS",
+     "desc": "Ev bulutu için basit uygulama mağazalı arayüz.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Unraid, Synology",
+     "use": "YunoHost",
+     "repo": "YunoHost/yunohost",
+     "desc": "Debian üzerinde tek tıkla self-host uygulamaları.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Tarayıcı başlangıç panoları (Start.me, Momentum)",
+     "use": "Homepage",
+     "repo": "gethomepage/homepage",
+     "desc": "Servisler için canlı durumlu ana sayfa.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Start.me, Heimdall Pro",
+     "use": "Homarr",
+     "repo": "homarr-labs/homarr",
+     "desc": "Sürükle-bırak sunucu panosu.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "OurHome, Cozi",
+     "use": "Grocy",
+     "repo": "grocy/grocy",
+     "desc": "Ev stok, alışveriş listesi ve görev yönetimi.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "yerel",
+   "title": "Çeviri ve yerelleştirme",
+   "items": [
+    {
+     "for": "Crowdin, Lokalise, Transifex",
+     "use": "Weblate",
+     "repo": "WeblateOrg/weblate",
+     "desc": "Git ile tümleşik sürekli yerelleştirme.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Lokalise, Phrase",
+     "use": "Tolgee",
+     "repo": "tolgee/tolgee-platform",
+     "desc": "Uygulama içi bağlamsal çeviri düzenleme.",
+     "tags": [
+      "self-host",
+      "web"
+     ]
+    },
+    {
+     "for": "Poedit Pro",
+     "use": "Lokalize",
+     "repo": "KDE/lokalize",
+     "desc": "Gettext/XLIFF çeviri editörü.",
+     "tags": [
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "DeepL (çevrimdışı masaüstü)",
+     "use": "Argos Translate",
+     "repo": "argosopentech/argos-translate",
+     "desc": "Python ile çevrimdışı nöral çeviri.",
+     "tags": [
+      "cli",
+      "masaüstü"
+     ]
+    },
+    {
+     "for": "SDL Trados",
+     "use": "OmegaT",
+     "desc": "Çeviri belleği (CAT) aracı.",
+     "tags": [
+      "masaüstü"
+     ],
+     "url": "https://sourceforge.net/projects/omegat/"
+    }
+   ]
+  }
+ ]
+}

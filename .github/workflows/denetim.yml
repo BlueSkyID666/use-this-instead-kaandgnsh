@@ -1,0 +1,12 @@
+name: Denetim
+
+on:
+  pull_request:
+    paths: ["data/**", "scripts/**"]
+
+jobs:
+  sema:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 scripts/build.py --check

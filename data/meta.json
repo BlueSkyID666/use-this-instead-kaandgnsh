@@ -1,0 +1,3670 @@
+{
+ "4ian/GDevelop": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "4ian/GDevelop",
+  "pushed": "2026-11-27",
+  "stars": 29387
+ },
+ "AUTOMATIC1111/stable-diffusion-webui": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "AUTOMATIC1111/stable-diffusion-webui",
+  "pushed": "2026-03-02",
+  "stars": 165395
+ },
+ "ActivityWatch/activitywatch": {
+  "archived": false,
+  "license": "MPL-2.0",
+  "name": "ActivityWatch/activitywatch",
+  "pushed": "2026-11-22",
+  "stars": 19865
+ },
+ "AdguardTeam/AdGuardHome": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "AdguardTeam/AdGuardHome",
+  "pushed": "2026-11-27",
+  "stars": 38897
+ },
+ "Aider-AI/aider": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "Aider-AI/aider",
+  "pushed": "2026-05-22",
+  "stars": 50289
+ },
+ "Anjok07/ultimatevocalremovergui": {
+  "archived": false,
+  "license": "MIT",
+  "name": "Anjok07/ultimatevocalremovergui",
+  "pushed": "2026-10-06",
+  "stars": 27421
+ },
+ "AntennaPod/AntennaPod": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "AntennaPod/AntennaPod",
+  "pushed": "2026-11-27",
+  "stars": 8369
+ },
+ "AppFlowy-IO/AppFlowy": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "AppFlowy-IO/AppFlowy",
+  "pushed": "2026-11-15",
+  "stars": 79663
+ },
+ "Ardour/ardour": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "Ardour/ardour",
+  "pushed": "2026-11-27",
+  "stars": 5463
+ },
+ "BookStackApp/BookStack": {
+  "archived": false,
+  "license": "MIT",
+  "name": "BookStackApp/BookStack",
+  "pushed": "2026-11-27",
+  "stars": 19157
+ },
+ "Budibase/budibase": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "Budibase/budibase",
+  "pushed": "2026-11-27",
+  "stars": 28456
+ },
+ "CapSoftware/Cap": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "CapSoftware/Cap",
+  "pushed": "2026-11-27",
+  "stars": 25702
+ },
+ "Chatterino/chatterino2": {
+  "archived": false,
+  "license": "MIT",
+  "name": "Chatterino/chatterino2",
+  "pushed": "2026-11-23",
+  "stars": 2612
+ },
+ "Chocobozzz/PeerTube": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "Chocobozzz/PeerTube",
+  "pushed": "2026-11-27",
+  "stars": 15441
+ },
+ "Cisco-Talos/clamav": {
+  "archived": false,
+  "license": "GPL-2.0",
+  "name": "Cisco-Talos/clamav",
+  "pushed": "2026-11-25",
+  "stars": 7759
+ },
+ "ClaperCo/Claper": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "ClaperCo/Claper",
+  "pushed": "2026-11-10",
+  "stars": 835
+ },
+ "ClickHouse/ClickHouse": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "ClickHouse/ClickHouse",
+  "pushed": "2026-11-28",
+  "stars": 51203
+ },
+ "CollaboraOnline/online": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "CollaboraOnline/online",
+  "pushed": "2026-11-21",
+  "stars": 3410
+ },
+ "Comfy-Org/ComfyUI": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "Comfy-Org/ComfyUI",
+  "pushed": "2026-11-28",
+  "stars": 148930
+ },
+ "CorentinTh/it-tools": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "CorentinTh/it-tools",
+  "pushed": "2026-11-25",
+  "stars": 41380
+ },
+ "DevToys-app/DevToys": {
+  "archived": false,
+  "license": "MIT",
+  "name": "DevToys-app/DevToys",
+  "pushed": "2026-09-29",
+  "stars": 32329
+ },
+ "Dokploy/dokploy": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "Dokploy/dokploy",
+  "pushed": "2026-11-27",
+  "stars": 38746
+ },
+ "Dolibarr/dolibarr": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "Dolibarr/dolibarr",
+  "pushed": "2026-11-28",
+  "stars": 7908
+ },
+ "Eugeny/tabby": {
+  "archived": false,
+  "license": "MIT",
+  "name": "Eugeny/tabby",
+  "pushed": "2026-11-27",
+  "stars": 75615
+ },
+ "FFmpeg/FFmpeg": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "FFmpeg/FFmpeg",
+  "pushed": "2026-11-28",
+  "stars": 68285
+ },
+ "FashionFreedom/Seamly2D": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "FashionFreedom/Seamly2D",
+  "pushed": "2026-11-26",
+  "stars": 1062
+ },
+ "FerretDB/FerretDB": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "FerretDB/FerretDB",
+  "pushed": "2026-11-20",
+  "stars": 11115
+ },
+ "FiloSottile/age": {
+  "archived": false,
+  "license": "BSD-3-Clause",
+  "name": "FiloSottile/age",
+  "pushed": "2026-08-29",
+  "stars": 24505
+ },
+ "Flagsmith/flagsmith": {
+  "archived": false,
+  "license": "BSD-3-Clause",
+  "name": "Flagsmith/flagsmith",
+  "pushed": "2026-11-27",
+  "stars": 10427
+ },
+ "Flow-Launcher/Flow.Launcher": {
+  "archived": false,
+  "license": "MIT",
+  "name": "Flow-Launcher/Flow.Launcher",
+  "pushed": "2026-11-26",
+  "stars": 16109
+ },
+ "Foundry376/Mailspring": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "Foundry376/Mailspring",
+  "pushed": "2026-11-26",
+  "stars": 18040
+ },
+ "FreeCAD/FreeCAD": {
+  "archived": false,
+  "license": "LGPL-2.1",
+  "name": "FreeCAD/FreeCAD",
+  "pushed": "2026-11-27",
+  "stars": 35838
+ },
+ "FreeTubeApp/FreeTube": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "FreeTubeApp/FreeTube",
+  "pushed": "2026-11-27",
+  "stars": 22587
+ },
+ "FreshRSS/FreshRSS": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "FreshRSS/FreshRSS",
+  "pushed": "2026-11-28",
+  "stars": 16690
+ },
+ "GNOME/gimp": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "GNOME/gimp",
+  "pushed": "2026-11-28",
+  "stars": 6631
+ },
+ "Genymobile/scrcpy": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "Genymobile/scrcpy",
+  "pushed": "2026-11-26",
+  "stars": 155947
+ },
+ "Gnucash/gnucash": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "Gnucash/gnucash",
+  "pushed": "2026-11-27",
+  "stars": 4432
+ },
+ "GoogleChromeLabs/squoosh": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "GoogleChromeLabs/squoosh",
+  "pushed": "2026-10-22",
+  "stars": 26235
+ },
+ "GrapesJS/grapesjs": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "GrapesJS/grapesjs",
+  "pushed": "2026-11-13",
+  "stars": 26437
+ },
+ "Graylog2/graylog2-server": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "Graylog2/graylog2-server",
+  "pushed": "2026-11-27",
+  "stars": 8188
+ },
+ "HandBrake/HandBrake": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "HandBrake/HandBrake",
+  "pushed": "2026-11-27",
+  "stars": 25160
+ },
+ "Heroic-Games-Launcher/HeroicGamesLauncher": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "Heroic-Games-Launcher/HeroicGamesLauncher",
+  "pushed": "2026-11-28",
+  "stars": 12713
+ },
+ "HiEventsDev/Hi.Events": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "HiEventsDev/Hi.Events",
+  "pushed": "2026-11-27",
+  "stars": 4205
+ },
+ "HumanSignal/label-studio": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "HumanSignal/label-studio",
+  "pushed": "2026-11-27",
+  "stars": 28778
+ },
+ "IceWhaleTech/CasaOS": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "IceWhaleTech/CasaOS",
+  "pushed": "2026-11-17",
+  "stars": 37749
+ },
+ "IgnisDa/ryot": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "IgnisDa/ryot",
+  "pushed": "2026-11-27",
+  "stars": 3679
+ },
+ "Infisical/infisical": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "Infisical/infisical",
+  "pushed": "2026-11-28",
+  "stars": 30849
+ },
+ "ItzCrazyKns/Vane": {
+  "archived": false,
+  "license": "MIT",
+  "name": "ItzCrazyKns/Vane",
+  "pushed": "2026-09-01",
+  "stars": 38334
+ },
+ "JabRef/jabref": {
+  "archived": false,
+  "license": "MIT",
+  "name": "JabRef/jabref",
+  "pushed": "2026-11-27",
+  "stars": 4920
+ },
+ "JosefNemec/Playnite": {
+  "archived": false,
+  "license": "MIT",
+  "name": "JosefNemec/Playnite",
+  "pushed": "2026-11-18",
+  "stars": 14625
+ },
+ "JuliaLang/julia": {
+  "archived": false,
+  "license": "MIT",
+  "name": "JuliaLang/julia",
+  "pushed": "2026-11-27",
+  "stars": 49311
+ },
+ "KDE/ark": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "KDE/ark",
+  "pushed": "2026-11-27",
+  "stars": 143
+ },
+ "KDE/kdeconnect-kde": {
+  "archived": false,
+  "license": null,
+  "name": "KDE/kdeconnect-kde",
+  "pushed": "2026-11-27",
+  "stars": 4201
+ },
+ "KDE/kdenlive": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "KDE/kdenlive",
+  "pushed": "2026-11-27",
+  "stars": 6206
+ },
+ "KDE/kdevelop": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "KDE/kdevelop",
+  "pushed": "2026-11-27",
+  "stars": 599
+ },
+ "KDE/kig": {
+  "archived": false,
+  "license": null,
+  "name": "KDE/kig",
+  "pushed": "2026-11-27",
+  "stars": 17
+ },
+ "KDE/krita": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "KDE/krita",
+  "pushed": "2026-11-27",
+  "stars": 10824
+ },
+ "KDE/labplot": {
+  "archived": false,
+  "license": null,
+  "name": "KDE/labplot",
+  "pushed": "2026-11-27",
+  "stars": 494
+ },
+ "KDE/lokalize": {
+  "archived": false,
+  "license": null,
+  "name": "KDE/lokalize",
+  "pushed": "2026-11-27",
+  "stars": 32
+ },
+ "KDE/marble": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "KDE/marble",
+  "pushed": "2026-11-27",
+  "stars": 169
+ },
+ "KDE/okular": {
+  "archived": false,
+  "license": null,
+  "name": "KDE/okular",
+  "pushed": "2026-11-27",
+  "stars": 1593
+ },
+ "Kareadita/Kavita": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "Kareadita/Kavita",
+  "pushed": "2026-11-25",
+  "stars": 12193
+ },
+ "Koenkk/zigbee2mqtt": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "Koenkk/zigbee2mqtt",
+  "pushed": "2026-11-27",
+  "stars": 15852
+ },
+ "Kozea/Radicale": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "Kozea/Radicale",
+  "pushed": "2026-11-25",
+  "stars": 5262
+ },
+ "Kunzisoft/KeePassDX": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "Kunzisoft/KeePassDX",
+  "pushed": "2026-11-23",
+  "stars": 7764
+ },
+ "LMMS/lmms": {
+  "archived": false,
+  "license": "GPL-2.0",
+  "name": "LMMS/lmms",
+  "pushed": "2026-11-27",
+  "stars": 10744
+ },
+ "Leantime/leantime": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "Leantime/leantime",
+  "pushed": "2026-11-25",
+  "stars": 12152
+ },
+ "LemmyNet/lemmy": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "LemmyNet/lemmy",
+  "pushed": "2026-11-27",
+  "stars": 14694
+ },
+ "LibreCAD/LibreCAD": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "LibreCAD/LibreCAD",
+  "pushed": "2026-11-27",
+  "stars": 6646
+ },
+ "LibreOffice/core": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "LibreOffice/core",
+  "pushed": "2026-11-27",
+  "stars": 4713
+ },
+ "LibreSprite/LibreSprite": {
+  "archived": false,
+  "license": "GPL-2.0",
+  "name": "LibreSprite/LibreSprite",
+  "pushed": "2026-11-21",
+  "stars": 8876
+ },
+ "LibreTranslate/LibreTranslate": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "LibreTranslate/LibreTranslate",
+  "pushed": "2026-11-25",
+  "stars": 17872
+ },
+ "LimeSurvey/LimeSurvey": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "LimeSurvey/LimeSurvey",
+  "pushed": "2026-11-27",
+  "stars": 3807
+ },
+ "LuxCoreRender/LuxCore": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "LuxCoreRender/LuxCore",
+  "pushed": "2026-11-26",
+  "stars": 1354
+ },
+ "Mintplex-Labs/anything-llm": {
+  "archived": false,
+  "license": "MIT",
+  "name": "Mintplex-Labs/anything-llm",
+  "pushed": "2026-11-24",
+  "stars": 68707
+ },
+ "NatronGitHub/Natron": {
+  "archived": false,
+  "license": "GPL-2.0",
+  "name": "NatronGitHub/Natron",
+  "pushed": "2026-11-28",
+  "stars": 5779
+ },
+ "NginxProxyManager/nginx-proxy-manager": {
+  "archived": false,
+  "license": "MIT",
+  "name": "NginxProxyManager/nginx-proxy-manager",
+  "pushed": "2026-11-25",
+  "stars": 34915
+ },
+ "OHF-Voice/piper1-gpl": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "OHF-Voice/piper1-gpl",
+  "pushed": "2026-11-24",
+  "stars": 6433
+ },
+ "OHF-Voice/wyoming": {
+  "archived": false,
+  "license": "MIT",
+  "name": "OHF-Voice/wyoming",
+  "pushed": "2026-11-22",
+  "stars": 422
+ },
+ "OISF/suricata": {
+  "archived": false,
+  "license": "GPL-2.0",
+  "name": "OISF/suricata",
+  "pushed": "2026-11-26",
+  "stars": 6950
+ },
+ "ONLYOFFICE/DocumentServer": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "ONLYOFFICE/DocumentServer",
+  "pushed": "2026-11-13",
+  "stars": 7174
+ },
+ "OpenRefine/OpenRefine": {
+  "archived": false,
+  "license": "BSD-3-Clause",
+  "name": "OpenRefine/OpenRefine",
+  "pushed": "2026-11-27",
+  "stars": 12124
+ },
+ "OpenShot/openshot-qt": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "OpenShot/openshot-qt",
+  "pushed": "2026-11-27",
+  "stars": 6851
+ },
+ "OpenVidu/openvidu": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "OpenVidu/openvidu",
+  "pushed": "2026-11-27",
+  "stars": 2150
+ },
+ "Openpanel-dev/openpanel": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "Openpanel-dev/openpanel",
+  "pushed": "2026-11-25",
+  "stars": 7335
+ },
+ "Orama-Interactive/Pixelorama": {
+  "archived": false,
+  "license": "MIT",
+  "name": "Orama-Interactive/Pixelorama",
+  "pushed": "2026-11-27",
+  "stars": 11227
+ },
+ "OrcaSlicer/OrcaSlicer": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "OrcaSlicer/OrcaSlicer",
+  "pushed": "2026-11-27",
+  "stars": 16673
+ },
+ "PostHog/posthog": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "PostHog/posthog",
+  "pushed": "2026-11-28",
+  "stars": 41206
+ },
+ "PrestaShop/PrestaShop": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "PrestaShop/PrestaShop",
+  "pushed": "2026-11-27",
+  "stars": 9269
+ },
+ "RVC-Boss/GPT-SoVITS": {
+  "archived": false,
+  "license": "MIT",
+  "name": "RVC-Boss/GPT-SoVITS",
+  "pushed": "2026-11-11",
+  "stars": 53
+ },
+ "RawTherapee/RawTherapee": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "RawTherapee/RawTherapee",
+  "pushed": "2026-11-23",
+  "stars": 4313
+ },
+ "RocketChat/Rocket.Chat": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "RocketChat/Rocket.Chat",
+  "pushed": "2026-11-28",
+  "stars": 46517
+ },
+ "RodZill4/material-maker": {
+  "archived": false,
+  "license": "MIT",
+  "name": "RodZill4/material-maker",
+  "pushed": "2026-11-27",
+  "stars": 6345
+ },
+ "SeaDve/Kooha": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "SeaDve/Kooha",
+  "pushed": "2026-11-25",
+  "stars": 3569
+ },
+ "Security-Onion-Solutions/securityonion": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "Security-Onion-Solutions/securityonion",
+  "pushed": "2026-11-27",
+  "stars": 5015
+ },
+ "ShareX/ShareX": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "ShareX/ShareX",
+  "pushed": "2026-11-27",
+  "stars": 41424
+ },
+ "SigNoz/signoz": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "SigNoz/signoz",
+  "pushed": "2026-11-27",
+  "stars": 32752
+ },
+ "Sonarr/Sonarr": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "Sonarr/Sonarr",
+  "pushed": "2026-11-23",
+  "stars": 17872
+ },
+ "Stellarium/stellarium": {
+  "archived": false,
+  "license": "GPL-2.0",
+  "name": "Stellarium/stellarium",
+  "pushed": "2026-11-28",
+  "stars": 10210
+ },
+ "Stirling-Tools/Stirling-PDF": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "Stirling-Tools/Stirling-PDF",
+  "pushed": "2026-11-27",
+  "stars": 97608
+ },
+ "SubtitleEdit/subtitleedit": {
+  "archived": false,
+  "license": "MIT",
+  "name": "SubtitleEdit/subtitleedit",
+  "pushed": "2026-11-27",
+  "stars": 15147
+ },
+ "SuiteCRM/SuiteCRM": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "SuiteCRM/SuiteCRM",
+  "pushed": "2026-11-26",
+  "stars": 5884
+ },
+ "SunshineStream/Sunshine": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "SunshineStream/Sunshine",
+  "pushed": "2026-11-28",
+  "stars": 44009
+ },
+ "TabbyML/tabby": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "TabbyML/tabby",
+  "pushed": "2026-06-30",
+  "stars": 33949
+ },
+ "TeamNewPipe/NewPipe": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "TeamNewPipe/NewPipe",
+  "pushed": "2026-11-27",
+  "stars": 40983
+ },
+ "ToolJet/ToolJet": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "ToolJet/ToolJet",
+  "pushed": "2026-11-27",
+  "stars": 41314
+ },
+ "TriliumNext/Trilium": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "TriliumNext/Trilium",
+  "pushed": "2026-11-27",
+  "stars": 39103
+ },
+ "TryGhost/Ghost": {
+  "archived": false,
+  "license": "MIT",
+  "name": "TryGhost/Ghost",
+  "pushed": "2026-11-28",
+  "stars": 55947
+ },
+ "TwiN/gatus": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "TwiN/gatus",
+  "pushed": "2026-11-23",
+  "stars": 12939
+ },
+ "Ulauncher/Ulauncher": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "Ulauncher/Ulauncher",
+  "pushed": "2026-11-05",
+  "stars": 4538
+ },
+ "Unleash/unleash": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "Unleash/unleash",
+  "pushed": "2026-11-27",
+  "stars": 14346
+ },
+ "VSCodium/vscodium": {
+  "archived": false,
+  "license": "MIT",
+  "name": "VSCodium/vscodium",
+  "pushed": "2026-10-31",
+  "stars": 34300
+ },
+ "ValveSoftware/gamescope": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "ValveSoftware/gamescope",
+  "pushed": "2026-11-27",
+  "stars": 5245
+ },
+ "VirtualBox/virtualbox": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "VirtualBox/virtualbox",
+  "pushed": "2026-10-20",
+  "stars": 1513
+ },
+ "VirusTotal/yara": {
+  "archived": false,
+  "license": "BSD-3-Clause",
+  "name": "VirusTotal/yara",
+  "pushed": "2026-11-24",
+  "stars": 10068
+ },
+ "WeblateOrg/weblate": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "WeblateOrg/weblate",
+  "pushed": "2026-11-27",
+  "stars": 6188
+ },
+ "WordPress/WordPress": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "WordPress/WordPress",
+  "pushed": "2026-11-27",
+  "stars": 21568
+ },
+ "Ylianst/MeshCentral": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "Ylianst/MeshCentral",
+  "pushed": "2026-11-27",
+  "stars": 7772
+ },
+ "YunoHost/yunohost": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "YunoHost/yunohost",
+  "pushed": "2026-11-27",
+  "stars": 3000
+ },
+ "ZoneMinder/zoneminder": {
+  "archived": false,
+  "license": "GPL-2.0",
+  "name": "ZoneMinder/zoneminder",
+  "pushed": "2026-11-28",
+  "stars": 6002
+ },
+ "abiosoft/colima": {
+  "archived": false,
+  "license": "MIT",
+  "name": "abiosoft/colima",
+  "pushed": "2026-10-13",
+  "stars": 31866
+ },
+ "activepieces/activepieces": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "activepieces/activepieces",
+  "pushed": "2026-11-28",
+  "stars": 25758
+ },
+ "actualbudget/actual": {
+  "archived": false,
+  "license": "MIT",
+  "name": "actualbudget/actual",
+  "pushed": "2026-11-27",
+  "stars": 30499
+ },
+ "adefossez/demucs": {
+  "archived": false,
+  "license": "MIT",
+  "name": "adefossez/demucs",
+  "pushed": "2026-10-26",
+  "stars": 3611
+ },
+ "advplyr/audiobookshelf": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "advplyr/audiobookshelf",
+  "pushed": "2026-11-19",
+  "stars": 15139
+ },
+ "airbytehq/airbyte": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "airbytehq/airbyte",
+  "pushed": "2026-11-26",
+  "stars": 22456
+ },
+ "akaunting/akaunting": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "akaunting/akaunting",
+  "pushed": "2026-11-27",
+  "stars": 10352
+ },
+ "alextselegidis/easyappointments": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "alextselegidis/easyappointments",
+  "pushed": "2026-11-27",
+  "stars": 4512
+ },
+ "ankitects/anki": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "ankitects/anki",
+  "pushed": "2026-11-27",
+  "stars": 33073
+ },
+ "anomalyco/opencode": {
+  "archived": false,
+  "license": "MIT",
+  "name": "anomalyco/opencode",
+  "pushed": "2026-11-28",
+  "stars": 229636
+ },
+ "anonaddy/anonaddy": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "anonaddy/anonaddy",
+  "pushed": "2026-11-17",
+  "stars": 4965
+ },
+ "anyproto/anytype-ts": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "anyproto/anytype-ts",
+  "pushed": "2026-11-27",
+  "stars": 9159
+ },
+ "apache/guacamole-server": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "apache/guacamole-server",
+  "pushed": "2026-11-03",
+  "stars": 4059
+ },
+ "apache/netbeans": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "apache/netbeans",
+  "pushed": "2026-11-27",
+  "stars": 3160
+ },
+ "apache/superset": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "apache/superset",
+  "pushed": "2026-11-28",
+  "stars": 75710
+ },
+ "appsmithorg/appsmith": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "appsmithorg/appsmith",
+  "pushed": "2026-11-27",
+  "stars": 41322
+ },
+ "appwrite/appwrite": {
+  "archived": false,
+  "license": "BSD-3-Clause",
+  "name": "appwrite/appwrite",
+  "pushed": "2026-11-28",
+  "stars": 58607
+ },
+ "aquasecurity/trivy": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "aquasecurity/trivy",
+  "pushed": "2026-11-27",
+  "stars": 39833
+ },
+ "arendst/Tasmota": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "arendst/Tasmota",
+  "pushed": "2026-11-27",
+  "stars": 25039
+ },
+ "argoproj/argo-cd": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "argoproj/argo-cd",
+  "pushed": "2026-11-28",
+  "stars": 24706
+ },
+ "argosopentech/argos-translate": {
+  "archived": false,
+  "license": "MIT",
+  "name": "argosopentech/argos-translate",
+  "pushed": "2026-11-17",
+  "stars": 6699
+ },
+ "aristocratos/btop": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "aristocratos/btop",
+  "pushed": "2026-11-25",
+  "stars": 35553
+ },
+ "armory3d/armorpaint": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "armory3d/armorpaint",
+  "pushed": "2026-11-27",
+  "stars": 5540
+ },
+ "audacity/audacity": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "audacity/audacity",
+  "pushed": "2026-11-27",
+  "stars": 19201
+ },
+ "authelia/authelia": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "authelia/authelia",
+  "pushed": "2026-11-27",
+  "stars": 29756
+ },
+ "beekeeper-studio/beekeeper-studio": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "beekeeper-studio/beekeeper-studio",
+  "pushed": "2026-11-27",
+  "stars": 23936
+ },
+ "beemdevelopment/Aegis": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "beemdevelopment/Aegis",
+  "pushed": "2026-11-27",
+  "stars": 13655
+ },
+ "bevyengine/bevy": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "bevyengine/bevy",
+  "pushed": "2026-11-27",
+  "stars": 50054
+ },
+ "bigbluebutton/bigbluebutton": {
+  "archived": false,
+  "license": "LGPL-3.0",
+  "name": "bigbluebutton/bigbluebutton",
+  "pushed": "2026-11-27",
+  "stars": 9294
+ },
+ "binwiederhier/ntfy": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "binwiederhier/ntfy",
+  "pushed": "2026-11-27",
+  "stars": 35792
+ },
+ "bitwarden/clients": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "bitwarden/clients",
+  "pushed": "2026-11-27",
+  "stars": 14346
+ },
+ "blakeblackshear/frigate": {
+  "archived": false,
+  "license": "MIT",
+  "name": "blakeblackshear/frigate",
+  "pushed": "2026-11-27",
+  "stars": 37982
+ },
+ "bleachbit/bleachbit": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "bleachbit/bleachbit",
+  "pushed": "2026-11-19",
+  "stars": 7627
+ },
+ "blender/blender": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "blender/blender",
+  "pushed": "2026-11-27",
+  "stars": 22628
+ },
+ "bluesky-social/social-app": {
+  "archived": false,
+  "license": "MIT",
+  "name": "bluesky-social/social-app",
+  "pushed": "2026-11-26",
+  "stars": 18419
+ },
+ "borgbackup/borg": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "borgbackup/borg",
+  "pushed": "2026-11-24",
+  "stars": 13957
+ },
+ "borgbase/vorta": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "borgbase/vorta",
+  "pushed": "2026-11-25",
+  "stars": 2536
+ },
+ "bottlesdevs/Bottles": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "bottlesdevs/Bottles",
+  "pushed": "2026-11-27",
+  "stars": 9112
+ },
+ "caddyserver/caddy": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "caddyserver/caddy",
+  "pushed": "2026-11-24",
+  "stars": 79635
+ },
+ "calcom/cal.diy": {
+  "archived": false,
+  "license": "MIT",
+  "name": "calcom/cal.diy",
+  "pushed": "2026-11-13",
+  "stars": 50436
+ },
+ "caprover/caprover": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "caprover/caprover",
+  "pushed": "2026-11-22",
+  "stars": 15210
+ },
+ "cboxdoerfer/fsearch": {
+  "archived": false,
+  "license": "GPL-2.0",
+  "name": "cboxdoerfer/fsearch",
+  "pushed": "2026-11-22",
+  "stars": 4567
+ },
+ "cgsecurity/testdisk": {
+  "archived": false,
+  "license": "GPL-2.0",
+  "name": "cgsecurity/testdisk",
+  "pushed": "2026-11-15",
+  "stars": 2704
+ },
+ "chatwoot/chatwoot": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "chatwoot/chatwoot",
+  "pushed": "2026-11-27",
+  "stars": 40695
+ },
+ "chidiwilliams/buzz": {
+  "archived": false,
+  "license": "MIT",
+  "name": "chidiwilliams/buzz",
+  "pushed": "2026-11-26",
+  "stars": 23139
+ },
+ "chr15m/jsfxr": {
+  "archived": false,
+  "license": "Unlicense",
+  "name": "chr15m/jsfxr",
+  "pushed": "2026-05-05",
+  "stars": 472
+ },
+ "chroma-core/chroma": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "chroma-core/chroma",
+  "pushed": "2026-11-27",
+  "stars": 29797
+ },
+ "cline/cline": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "cline/cline",
+  "pushed": "2026-11-27",
+  "stars": 71955
+ },
+ "cockpit-project/cockpit": {
+  "archived": false,
+  "license": null,
+  "name": "cockpit-project/cockpit",
+  "pushed": "2026-11-27",
+  "stars": 15437
+ },
+ "coder/code-server": {
+  "archived": false,
+  "license": "MIT",
+  "name": "coder/code-server",
+  "pushed": "2026-11-25",
+  "stars": 79965
+ },
+ "coder/coder": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "coder/coder",
+  "pushed": "2026-11-28",
+  "stars": 17496
+ },
+ "concourse/concourse": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "concourse/concourse",
+  "pushed": "2026-11-27",
+  "stars": 7945
+ },
+ "continuedev/continue": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "continuedev/continue",
+  "pushed": "2026-11-27",
+  "stars": 36584
+ },
+ "coollabsio/coolify": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "coollabsio/coolify",
+  "pushed": "2026-11-28",
+  "stars": 66830
+ },
+ "crowdsecurity/crowdsec": {
+  "archived": false,
+  "license": "MIT",
+  "name": "crowdsecurity/crowdsec",
+  "pushed": "2026-11-27",
+  "stars": 15828
+ },
+ "cryptomator/cryptomator": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "cryptomator/cryptomator",
+  "pushed": "2026-11-24",
+  "stars": 16607
+ },
+ "dani-garcia/vaultwarden": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "dani-garcia/vaultwarden",
+  "pushed": "2026-11-25",
+  "stars": 71732
+ },
+ "danielgatis/rembg": {
+  "archived": false,
+  "license": "MIT",
+  "name": "danielgatis/rembg",
+  "pushed": "2026-11-24",
+  "stars": 25715
+ },
+ "darktable-org/darktable": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "darktable-org/darktable",
+  "pushed": "2026-11-28",
+  "stars": 13520
+ },
+ "dbeaver/cloudbeaver": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "dbeaver/cloudbeaver",
+  "pushed": "2026-11-27",
+  "stars": 5251
+ },
+ "dbeaver/dbeaver": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "dbeaver/dbeaver",
+  "pushed": "2026-11-27",
+  "stars": 52558
+ },
+ "deepnight/ldtk": {
+  "archived": false,
+  "license": "MIT",
+  "name": "deepnight/ldtk",
+  "pushed": "2026-11-24",
+  "stars": 5030
+ },
+ "defold/defold": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "defold/defold",
+  "pushed": "2026-11-27",
+  "stars": 6497
+ },
+ "deltachat/deltachat-desktop": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "deltachat/deltachat-desktop",
+  "pushed": "2026-11-27",
+  "stars": 1654
+ },
+ "deskflow/deskflow": {
+  "archived": false,
+  "license": "GPL-2.0",
+  "name": "deskflow/deskflow",
+  "pushed": "2026-11-18",
+  "stars": 31809
+ },
+ "directus/directus": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "directus/directus",
+  "pushed": "2026-11-27",
+  "stars": 38713
+ },
+ "discourse/discourse": {
+  "archived": false,
+  "license": "GPL-2.0",
+  "name": "discourse/discourse",
+  "pushed": "2026-11-27",
+  "stars": 48127
+ },
+ "docmost/docmost": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "docmost/docmost",
+  "pushed": "2026-11-28",
+  "stars": 22446
+ },
+ "documenso/documenso": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "documenso/documenso",
+  "pushed": "2026-11-27",
+  "stars": 15937
+ },
+ "docusealco/docuseal": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "docusealco/docuseal",
+  "pushed": "2026-11-23",
+  "stars": 19182
+ },
+ "dokku/dokku": {
+  "archived": false,
+  "license": "MIT",
+  "name": "dokku/dokku",
+  "pushed": "2026-11-27",
+  "stars": 32241
+ },
+ "dragonflydb/dragonfly": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "dragonflydb/dragonfly",
+  "pushed": "2026-11-27",
+  "stars": 31951
+ },
+ "dubinc/dub.link": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "dubinc/dub.link",
+  "pushed": "2026-10-27",
+  "stars": 25238
+ },
+ "duckdb/duckdb": {
+  "archived": false,
+  "license": "MIT",
+  "name": "duckdb/duckdb",
+  "pushed": "2026-11-27",
+  "stars": 43430
+ },
+ "dundee/gdu": {
+  "archived": false,
+  "license": "MIT",
+  "name": "dundee/gdu",
+  "pushed": "2026-11-25",
+  "stars": 6231
+ },
+ "duplicati/duplicati": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "duplicati/duplicati",
+  "pushed": "2026-11-27",
+  "stars": 15230
+ },
+ "element-hq/element-web": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "element-hq/element-web",
+  "pushed": "2026-11-27",
+  "stars": 13684
+ },
+ "element-hq/synapse": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "element-hq/synapse",
+  "pushed": "2026-11-27",
+  "stars": 4827
+ },
+ "ente/ente": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "ente/ente",
+  "pushed": "2026-11-27",
+  "stars": 30576
+ },
+ "esphome/esphome": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "esphome/esphome",
+  "pushed": "2026-11-28",
+  "stars": 12190
+ },
+ "espocrm/espocrm": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "espocrm/espocrm",
+  "pushed": "2026-11-27",
+  "stars": 3676
+ },
+ "ether/etherpad": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "ether/etherpad",
+  "pushed": "2026-11-27",
+  "stars": 18640
+ },
+ "evidence-dev/evidence": {
+  "archived": false,
+  "license": "MIT",
+  "name": "evidence-dev/evidence",
+  "pushed": "2026-11-27",
+  "stars": 7152
+ },
+ "evilsocket/opensnitch": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "evilsocket/opensnitch",
+  "pushed": "2026-07-26",
+  "stars": 14340
+ },
+ "excalidraw/excalidraw": {
+  "archived": false,
+  "license": "MIT",
+  "name": "excalidraw/excalidraw",
+  "pushed": "2026-11-27",
+  "stars": 136408
+ },
+ "fatedier/frp": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "fatedier/frp",
+  "pushed": "2026-11-10",
+  "stars": 110837
+ },
+ "ferdium/ferdium-app": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "ferdium/ferdium-app",
+  "pushed": "2026-10-23",
+  "stars": 4822
+ },
+ "firefly-iii/firefly-iii": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "firefly-iii/firefly-iii",
+  "pushed": "2026-11-27",
+  "stars": 25354
+ },
+ "flameshot-org/flameshot": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "flameshot-org/flameshot",
+  "pushed": "2026-11-23",
+  "stars": 31751
+ },
+ "flarum/framework": {
+  "archived": false,
+  "license": "MIT",
+  "name": "flarum/framework",
+  "pushed": "2026-11-27",
+  "stars": 6772
+ },
+ "flightlessmango/MangoHud": {
+  "archived": false,
+  "license": "MIT",
+  "name": "flightlessmango/MangoHud",
+  "pushed": "2026-11-27",
+  "stars": 9282
+ },
+ "fluxcd/flux2": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "fluxcd/flux2",
+  "pushed": "2026-11-25",
+  "stars": 8557
+ },
+ "formbricks/formbricks": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "formbricks/formbricks",
+  "pushed": "2026-11-27",
+  "stars": 13310
+ },
+ "fosrl/pangolin": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "fosrl/pangolin",
+  "pushed": "2026-11-27",
+  "stars": 24019
+ },
+ "frappe/erpnext": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "frappe/erpnext",
+  "pushed": "2026-11-28",
+  "stars": 41689
+ },
+ "freeCodeCamp/devdocs": {
+  "archived": false,
+  "license": "MPL-2.0",
+  "name": "freeCodeCamp/devdocs",
+  "pushed": "2026-11-26",
+  "stars": 39666
+ },
+ "freescout-help-desk/freescout": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "freescout-help-desk/freescout",
+  "pushed": "2026-11-27",
+  "stars": 4681
+ },
+ "gchq/CyberChef": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "gchq/CyberChef",
+  "pushed": "2026-11-27",
+  "stars": 36590
+ },
+ "gethomepage/homepage": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "gethomepage/homepage",
+  "pushed": "2026-11-28",
+  "stars": 33849
+ },
+ "getmoto/moto": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "getmoto/moto",
+  "pushed": "2026-11-27",
+  "stars": 8758
+ },
+ "ggml-org/llama.cpp": {
+  "archived": false,
+  "license": "MIT",
+  "name": "ggml-org/llama.cpp",
+  "pushed": "2026-11-28",
+  "stars": 136457
+ },
+ "ggml-org/whisper.cpp": {
+  "archived": false,
+  "license": "MIT",
+  "name": "ggml-org/whisper.cpp",
+  "pushed": "2026-11-26",
+  "stars": 55590
+ },
+ "ghostfolio/ghostfolio": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "ghostfolio/ghostfolio",
+  "pushed": "2026-11-27",
+  "stars": 9791
+ },
+ "ghostty-org/ghostty": {
+  "archived": false,
+  "license": "MIT",
+  "name": "ghostty-org/ghostty",
+  "pushed": "2026-11-27",
+  "stars": 64552
+ },
+ "giscus/giscus": {
+  "archived": false,
+  "license": "MIT",
+  "name": "giscus/giscus",
+  "pushed": "2026-05-26",
+  "stars": 12247
+ },
+ "gitbutlerapp/gitbutler": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "gitbutlerapp/gitbutler",
+  "pushed": "2026-11-28",
+  "stars": 22040
+ },
+ "gitleaks/gitleaks": {
+  "archived": false,
+  "license": "MIT",
+  "name": "gitleaks/gitleaks",
+  "pushed": "2026-11-25",
+  "stars": 31394
+ },
+ "gitroomhq/postiz-app": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "gitroomhq/postiz-app",
+  "pushed": "2026-11-27",
+  "stars": 42546
+ },
+ "gnu-octave/octave": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "gnu-octave/octave",
+  "pushed": "2026-11-27",
+  "stars": 684
+ },
+ "go-gitea/gitea": {
+  "archived": false,
+  "license": "MIT",
+  "name": "go-gitea/gitea",
+  "pushed": "2026-11-28",
+  "stars": 59319
+ },
+ "go-vikunja/vikunja": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "go-vikunja/vikunja",
+  "pushed": "2026-11-28",
+  "stars": 6197
+ },
+ "goauthentik/authentik": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "goauthentik/authentik",
+  "pushed": "2026-11-28",
+  "stars": 26501
+ },
+ "godotengine/godot": {
+  "archived": false,
+  "license": "MIT",
+  "name": "godotengine/godot",
+  "pushed": "2026-11-26",
+  "stars": 120950
+ },
+ "goharbor/harbor": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "goharbor/harbor",
+  "pushed": "2026-11-27",
+  "stars": 29817
+ },
+ "gohugoio/hugo": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "gohugoio/hugo",
+  "pushed": "2026-11-27",
+  "stars": 90578
+ },
+ "gorhill/uBlock": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "gorhill/uBlock",
+  "pushed": "2026-11-27",
+  "stars": 69785
+ },
+ "gotify/server": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "gotify/server",
+  "pushed": "2026-11-27",
+  "stars": 16242
+ },
+ "grafana/grafana": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "grafana/grafana",
+  "pushed": "2026-11-28",
+  "stars": 78211
+ },
+ "grafana/loki": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "grafana/loki",
+  "pushed": "2026-11-28",
+  "stars": 29268
+ },
+ "greenbone/openvas-scanner": {
+  "archived": false,
+  "license": "GPL-2.0",
+  "name": "greenbone/openvas-scanner",
+  "pushed": "2026-11-27",
+  "stars": 4967
+ },
+ "gristlabs/grist-core": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "gristlabs/grist-core",
+  "pushed": "2026-11-27",
+  "stars": 12140
+ },
+ "grocy/grocy": {
+  "archived": false,
+  "license": "MIT",
+  "name": "grocy/grocy",
+  "pushed": "2026-11-13",
+  "stars": 9713
+ },
+ "grokability/snipe-it": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "grokability/snipe-it",
+  "pushed": "2026-11-26",
+  "stars": 15276
+ },
+ "growthbook/growthbook": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "growthbook/growthbook",
+  "pushed": "2026-11-27",
+  "stars": 8665
+ },
+ "gtsteffaniak/filebrowser": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "gtsteffaniak/filebrowser",
+  "pushed": "2026-11-28",
+  "stars": 9328
+ },
+ "haiwen/seafile": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "haiwen/seafile",
+  "pushed": "2026-11-25",
+  "stars": 15505
+ },
+ "hakimel/reveal.js": {
+  "archived": false,
+  "license": "MIT",
+  "name": "hakimel/reveal.js",
+  "pushed": "2026-09-30",
+  "stars": 72645
+ },
+ "hasura/graphql-engine": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "hasura/graphql-engine",
+  "pushed": "2026-11-19",
+  "stars": 32129
+ },
+ "hcengineering/platform": {
+  "archived": false,
+  "license": "EPL-2.0",
+  "name": "hcengineering/platform",
+  "pushed": "2026-11-09",
+  "stars": 28216
+ },
+ "hedgedoc/hedgedoc": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "hedgedoc/hedgedoc",
+  "pushed": "2026-11-27",
+  "stars": 7532
+ },
+ "helge17/tuxguitar": {
+  "archived": false,
+  "license": null,
+  "name": "helge17/tuxguitar",
+  "pushed": "2026-11-26",
+  "stars": 1667
+ },
+ "helix-editor/helix": {
+  "archived": false,
+  "license": "MPL-2.0",
+  "name": "helix-editor/helix",
+  "pushed": "2026-11-20",
+  "stars": 47064
+ },
+ "hestiacp/hestiacp": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "hestiacp/hestiacp",
+  "pushed": "2026-11-27",
+  "stars": 4605
+ },
+ "heyform/heyform": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "heyform/heyform",
+  "pushed": "2026-11-25",
+  "stars": 9085
+ },
+ "homarr-labs/homarr": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "homarr-labs/homarr",
+  "pushed": "2026-11-27",
+  "stars": 5452
+ },
+ "home-assistant/core": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "home-assistant/core",
+  "pushed": "2026-11-28",
+  "stars": 92514
+ },
+ "hoppscotch/hoppscotch": {
+  "archived": false,
+  "license": "MIT",
+  "name": "hoppscotch/hoppscotch",
+  "pushed": "2026-11-27",
+  "stars": 80995
+ },
+ "httpie/cli": {
+  "archived": false,
+  "license": "BSD-3-Clause",
+  "name": "httpie/cli",
+  "pushed": "2024-12-17",
+  "stars": 38758
+ },
+ "huginn/huginn": {
+  "archived": false,
+  "license": "MIT",
+  "name": "huginn/huginn",
+  "pushed": "2026-11-27",
+  "stars": 50655
+ },
+ "immich-app/immich": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "immich-app/immich",
+  "pushed": "2026-11-28",
+  "stars": 120275
+ },
+ "invoiceninja/invoiceninja": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "invoiceninja/invoiceninja",
+  "pushed": "2026-11-27",
+  "stars": 10623
+ },
+ "invoke-ai/InvokeAI": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "invoke-ai/InvokeAI",
+  "pushed": "2026-11-27",
+  "stars": 29175
+ },
+ "ip7z/7zip": {
+  "archived": false,
+  "license": null,
+  "name": "ip7z/7zip",
+  "pushed": "2026-11-07",
+  "stars": 4625
+ },
+ "jamovi/jamovi": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "jamovi/jamovi",
+  "pushed": "2026-11-28",
+  "stars": 808
+ },
+ "janeczku/calibre-web": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "janeczku/calibre-web",
+  "pushed": "2026-11-22",
+  "stars": 18631
+ },
+ "janhq/jan": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "janhq/jan",
+  "pushed": "2026-11-23",
+  "stars": 46249
+ },
+ "jasp-stats/jasp-desktop": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "jasp-stats/jasp-desktop",
+  "pushed": "2026-11-27",
+  "stars": 1026
+ },
+ "jellyfin/jellyfin": {
+  "archived": false,
+  "license": "GPL-2.0",
+  "name": "jellyfin/jellyfin",
+  "pushed": "2026-11-27",
+  "stars": 59828
+ },
+ "jenkinsci/jenkins": {
+  "archived": false,
+  "license": "MIT",
+  "name": "jenkinsci/jenkins",
+  "pushed": "2026-11-28",
+  "stars": 26824
+ },
+ "jesseduffield/lazygit": {
+  "archived": false,
+  "license": "MIT",
+  "name": "jesseduffield/lazygit",
+  "pushed": "2026-11-23",
+  "stars": 84138
+ },
+ "jgraph/drawio": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "jgraph/drawio",
+  "pushed": "2026-11-25",
+  "stars": 9621
+ },
+ "jitsi/jitsi-meet": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "jitsi/jitsi-meet",
+  "pushed": "2026-11-27",
+  "stars": 30303
+ },
+ "jordanbaird/Ice": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "jordanbaird/Ice",
+  "pushed": "2026-10-06",
+  "stars": 30121
+ },
+ "juanfont/headscale": {
+  "archived": false,
+  "license": "BSD-3-Clause",
+  "name": "juanfont/headscale",
+  "pushed": "2026-11-27",
+  "stars": 46169
+ },
+ "jupyterlab/jupyterlab": {
+  "archived": false,
+  "license": "BSD-3-Clause",
+  "name": "jupyterlab/jupyterlab",
+  "pushed": "2026-11-27",
+  "stars": 15427
+ },
+ "k4yt3x/video2x": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "k4yt3x/video2x",
+  "pushed": "2026-03-07",
+  "stars": 22915
+ },
+ "kanboard/kanboard": {
+  "archived": false,
+  "license": "MIT",
+  "name": "kanboard/kanboard",
+  "pushed": "2026-11-25",
+  "stars": 9983
+ },
+ "karakeep-app/karakeep": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "karakeep-app/karakeep",
+  "pushed": "2026-11-28",
+  "stars": 30889
+ },
+ "keepassxreboot/keepassxc": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "keepassxreboot/keepassxc",
+  "pushed": "2026-11-24",
+  "stars": 30232
+ },
+ "kestra-io/kestra": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "kestra-io/kestra",
+  "pushed": "2026-11-27",
+  "stars": 30389
+ },
+ "keycloak/keycloak": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "keycloak/keycloak",
+  "pushed": "2026-11-27",
+  "stars": 38093
+ },
+ "kimai/kimai": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "kimai/kimai",
+  "pushed": "2026-11-27",
+  "stars": 5187
+ },
+ "klembot/twinejs": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "klembot/twinejs",
+  "pushed": "2026-10-07",
+  "stars": 2966
+ },
+ "knadh/listmonk": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "knadh/listmonk",
+  "pushed": "2026-11-27",
+  "stars": 24488
+ },
+ "kopia/kopia": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "kopia/kopia",
+  "pushed": "2026-11-25",
+  "stars": 14845
+ },
+ "koreader/koreader": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "koreader/koreader",
+  "pushed": "2026-11-27",
+  "stars": 31377
+ },
+ "kovidgoyal/calibre": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "kovidgoyal/calibre",
+  "pushed": "2026-11-27",
+  "stars": 26544
+ },
+ "kovidgoyal/kitty": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "kovidgoyal/kitty",
+  "pushed": "2026-11-27",
+  "stars": 35890
+ },
+ "ksnip/ksnip": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "ksnip/ksnip",
+  "pushed": "2026-10-21",
+  "stars": 3390
+ },
+ "langfuse/langfuse": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "langfuse/langfuse",
+  "pushed": "2026-11-28",
+  "stars": 37930
+ },
+ "langgenius/dify": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "langgenius/dify",
+  "pushed": "2026-11-27",
+  "stars": 162029
+ },
+ "languagetool-org/languagetool": {
+  "archived": false,
+  "license": "LGPL-2.1",
+  "name": "languagetool-org/languagetool",
+  "pushed": "2026-11-27",
+  "stars": 15311
+ },
+ "lapce/lapce": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "lapce/lapce",
+  "pushed": "2026-11-27",
+  "stars": 39133
+ },
+ "laurent22/joplin": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "laurent22/joplin",
+  "pushed": "2026-11-27",
+  "stars": 57380
+ },
+ "librenms/librenms": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "librenms/librenms",
+  "pushed": "2026-11-28",
+  "stars": 5036
+ },
+ "librespeed/speedtest": {
+  "archived": false,
+  "license": "LGPL-3.0",
+  "name": "librespeed/speedtest",
+  "pushed": "2026-11-27",
+  "stars": 15333
+ },
+ "libretro/RetroArch": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "libretro/RetroArch",
+  "pushed": "2026-11-28",
+  "stars": 14730
+ },
+ "linkwarden/linkwarden": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "linkwarden/linkwarden",
+  "pushed": "2026-11-26",
+  "stars": 20548
+ },
+ "linuxmint/timeshift": {
+  "archived": false,
+  "license": null,
+  "name": "linuxmint/timeshift",
+  "pushed": "2026-11-24",
+  "stars": 4357
+ },
+ "livekit/livekit": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "livekit/livekit",
+  "pushed": "2026-11-27",
+  "stars": 22429
+ },
+ "lllyasviel/Fooocus": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "lllyasviel/Fooocus",
+  "pushed": "2025-12-01",
+  "stars": 53977
+ },
+ "localsend/localsend": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "localsend/localsend",
+  "pushed": "2026-11-24",
+  "stars": 101177
+ },
+ "logseq/logseq": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "logseq/logseq",
+  "pushed": "2026-11-27",
+  "stars": 45729
+ },
+ "louislam/uptime-kuma": {
+  "archived": false,
+  "license": "MIT",
+  "name": "louislam/uptime-kuma",
+  "pushed": "2026-11-28",
+  "stars": 94970
+ },
+ "love2d/love": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "love2d/love",
+  "pushed": "2026-11-05",
+  "stars": 9016
+ },
+ "lucide-icons/lucide": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "lucide-icons/lucide",
+  "pushed": "2026-11-27",
+  "stars": 26048
+ },
+ "lukevella/rallly": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "lukevella/rallly",
+  "pushed": "2026-11-27",
+  "stars": 5375
+ },
+ "lutris/lutris": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "lutris/lutris",
+  "pushed": "2026-11-27",
+  "stars": 10419
+ },
+ "mail-in-a-box/mailinabox": {
+  "archived": false,
+  "license": "CC0-1.0",
+  "name": "mail-in-a-box/mailinabox",
+  "pushed": "2026-11-08",
+  "stars": 15486
+ },
+ "mailcow/mailcow-dockerized": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "mailcow/mailcow-dockerized",
+  "pushed": "2026-11-26",
+  "stars": 13887
+ },
+ "makehumancommunity/makehuman": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "makehumancommunity/makehuman",
+  "pushed": "2024-08-19",
+  "stars": 1669
+ },
+ "makeplane/plane": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "makeplane/plane",
+  "pushed": "2026-11-27",
+  "stars": 63283
+ },
+ "mapeditor/tiled": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "mapeditor/tiled",
+  "pushed": "2026-11-23",
+  "stars": 13098
+ },
+ "marimo-team/marimo": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "marimo-team/marimo",
+  "pushed": "2026-11-26",
+  "stars": 23777
+ },
+ "marktext/marktext": {
+  "archived": false,
+  "license": "MIT",
+  "name": "marktext/marktext",
+  "pushed": "2026-11-25",
+  "stars": 64453
+ },
+ "mastodon/mastodon": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "mastodon/mastodon",
+  "pushed": "2026-11-27",
+  "stars": 50595
+ },
+ "matomo-org/matomo": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "matomo-org/matomo",
+  "pushed": "2026-11-27",
+  "stars": 22070
+ },
+ "mattermost-community/focalboard": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "mattermost-community/focalboard",
+  "pushed": "2026-05-18",
+  "stars": 26575
+ },
+ "mattermost/mattermost": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "mattermost/mattermost",
+  "pushed": "2026-11-27",
+  "stars": 39724
+ },
+ "mautic/mautic": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "mautic/mautic",
+  "pushed": "2026-11-27",
+  "stars": 11129
+ },
+ "mawoka-myblock/ClassQuiz": {
+  "archived": false,
+  "license": "MPL-2.0",
+  "name": "mawoka-myblock/ClassQuiz",
+  "pushed": "2026-11-23",
+  "stars": 739
+ },
+ "mealie-recipes/mealie": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "mealie-recipes/mealie",
+  "pushed": "2026-11-27",
+  "stars": 14019
+ },
+ "medusajs/medusa": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "medusajs/medusa",
+  "pushed": "2026-11-27",
+  "stars": 37462
+ },
+ "meilisearch/meilisearch": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "meilisearch/meilisearch",
+  "pushed": "2026-11-26",
+  "stars": 60026
+ },
+ "mengxi-ream/read-frog": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "mengxi-ream/read-frog",
+  "pushed": "2026-11-27",
+  "stars": 10563
+ },
+ "mermaid-js/mermaid": {
+  "archived": false,
+  "license": "MIT",
+  "name": "mermaid-js/mermaid",
+  "pushed": "2026-11-27",
+  "stars": 91289
+ },
+ "meta/docusaurus": {
+  "archived": false,
+  "license": "MIT",
+  "name": "meta/docusaurus",
+  "pushed": "2026-11-27",
+  "stars": 66818
+ },
+ "metabase/metabase": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "metabase/metabase",
+  "pushed": "2026-11-28",
+  "stars": 50630
+ },
+ "microsoft/PowerToys": {
+  "archived": false,
+  "license": "MIT",
+  "name": "microsoft/PowerToys",
+  "pushed": "2026-11-27",
+  "stars": 141479
+ },
+ "miniflux/v2": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "miniflux/v2",
+  "pushed": "2026-11-28",
+  "stars": 9981
+ },
+ "mitmproxy/mitmproxy": {
+  "archived": false,
+  "license": "MIT",
+  "name": "mitmproxy/mitmproxy",
+  "pushed": "2026-11-23",
+  "stars": 47238
+ },
+ "mlflow/mlflow": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "mlflow/mlflow",
+  "pushed": "2026-11-28",
+  "stars": 28993
+ },
+ "mltframework/shotcut": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "mltframework/shotcut",
+  "pushed": "2026-11-26",
+  "stars": 15819
+ },
+ "moodle/moodle": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "moodle/moodle",
+  "pushed": "2026-11-24",
+  "stars": 7656
+ },
+ "moonlight-stream/moonlight-qt": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "moonlight-stream/moonlight-qt",
+  "pushed": "2026-11-27",
+  "stars": 19818
+ },
+ "mountain-loop/yaak": {
+  "archived": false,
+  "license": "MIT",
+  "name": "mountain-loop/yaak",
+  "pushed": "2026-11-23",
+  "stars": 19566
+ },
+ "mozilla-firefox/firefox": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "mozilla-firefox/firefox",
+  "pushed": "2026-11-28",
+  "stars": 13968
+ },
+ "mpv-player/mpv": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "mpv-player/mpv",
+  "pushed": "2026-11-26",
+  "stars": 38323
+ },
+ "mtytel/vital": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "mtytel/vital",
+  "pushed": "2023-05-25",
+  "stars": 2228
+ },
+ "mudler/LocalAI": {
+  "archived": false,
+  "license": "MIT",
+  "name": "mudler/LocalAI",
+  "pushed": "2026-11-28",
+  "stars": 50591
+ },
+ "mumble-voip/mumble": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "mumble-voip/mumble",
+  "pushed": "2026-11-27",
+  "stars": 8448
+ },
+ "musescore/MuseScore": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "musescore/MuseScore",
+  "pushed": "2026-11-27",
+  "stars": 15502
+ },
+ "n8n-io/n8n": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "n8n-io/n8n",
+  "pushed": "2026-11-27",
+  "stars": 212333
+ },
+ "nats-io/nats-server": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "nats-io/nats-server",
+  "pushed": "2026-11-27",
+  "stars": 21188
+ },
+ "navidrome/navidrome": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "navidrome/navidrome",
+  "pushed": "2026-11-28",
+  "stars": 24993
+ },
+ "nektos/act": {
+  "archived": false,
+  "license": "MIT",
+  "name": "nektos/act",
+  "pushed": "2026-11-27",
+  "stars": 72815
+ },
+ "neovim/neovim": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "neovim/neovim",
+  "pushed": "2026-11-27",
+  "stars": 103907
+ },
+ "nesbox/TIC-80": {
+  "archived": false,
+  "license": "MIT",
+  "name": "nesbox/TIC-80",
+  "pushed": "2026-11-27",
+  "stars": 6201
+ },
+ "netbirdio/netbird": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "netbirdio/netbird",
+  "pushed": "2026-11-27",
+  "stars": 31332
+ },
+ "netdata/netdata": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "netdata/netdata",
+  "pushed": "2026-11-28",
+  "stars": 81667
+ },
+ "nextcloud/server": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "nextcloud/server",
+  "pushed": "2026-11-28",
+  "stars": 37650
+ },
+ "nextcloud/spreed": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "nextcloud/spreed",
+  "pushed": "2026-11-28",
+  "stars": 2235
+ },
+ "nocodb/nocodb": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "nocodb/nocodb",
+  "pushed": "2026-11-27",
+  "stars": 65627
+ },
+ "node-red/node-red": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "node-red/node-red",
+  "pushed": "2026-11-24",
+  "stars": 23894
+ },
+ "noisetorch/NoiseTorch": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "noisetorch/NoiseTorch",
+  "pushed": "2025-01-13",
+  "stars": 10359
+ },
+ "nomacs/nomacs": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "nomacs/nomacs",
+  "pushed": "2026-11-25",
+  "stars": 3362
+ },
+ "nomic-ai/gpt4all": {
+  "archived": false,
+  "license": "MIT",
+  "name": "nomic-ai/gpt4all",
+  "pushed": "2025-05-27",
+  "stars": 77343
+ },
+ "o3de/o3de": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "o3de/o3de",
+  "pushed": "2026-11-27",
+  "stars": 9937
+ },
+ "obsproject/obs-studio": {
+  "archived": false,
+  "license": "GPL-2.0",
+  "name": "obsproject/obs-studio",
+  "pushed": "2026-11-28",
+  "stars": 80155
+ },
+ "ocrmypdf/OCRmyPDF": {
+  "archived": false,
+  "license": "MPL-2.0",
+  "name": "ocrmypdf/OCRmyPDF",
+  "pushed": "2026-11-27",
+  "stars": 35419
+ },
+ "odoo/odoo": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "odoo/odoo",
+  "pushed": "2026-11-28",
+  "stars": 56160
+ },
+ "olive-editor/olive": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "olive-editor/olive",
+  "pushed": "2024-12-05",
+  "stars": 9166
+ },
+ "ollama/ollama": {
+  "archived": false,
+  "license": "MIT",
+  "name": "ollama/ollama",
+  "pushed": "2026-11-27",
+  "stars": 188329
+ },
+ "open-webui/open-webui": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "open-webui/open-webui",
+  "pushed": "2026-11-27",
+  "stars": 159700
+ },
+ "openai/whisper": {
+  "archived": false,
+  "license": "MIT",
+  "name": "openai/whisper",
+  "pushed": "2026-08-31",
+  "stars": 113582
+ },
+ "openbao/openbao": {
+  "archived": false,
+  "license": "MPL-2.0",
+  "name": "openbao/openbao",
+  "pushed": "2026-11-26",
+  "stars": 9285
+ },
+ "opencats/OpenCATS": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "opencats/OpenCATS",
+  "pushed": "2026-11-26",
+  "stars": 789
+ },
+ "opencloud-eu/opencloud": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "opencloud-eu/opencloud",
+  "pushed": "2026-11-27",
+  "stars": 6409
+ },
+ "openedx/openedx-platform": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "openedx/openedx-platform",
+  "pushed": "2026-11-27",
+  "stars": 8257
+ },
+ "openfaas/faas": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "openfaas/faas",
+  "pushed": "2026-10-23",
+  "stars": 26274
+ },
+ "openhab/openhab-core": {
+  "archived": false,
+  "license": "EPL-2.0",
+  "name": "openhab/openhab-core",
+  "pushed": "2026-11-26",
+  "stars": 1166
+ },
+ "openmediavault/openmediavault": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "openmediavault/openmediavault",
+  "pushed": "2026-11-27",
+  "stars": 7118
+ },
+ "openobserve/openobserve": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "openobserve/openobserve",
+  "pushed": "2026-11-28",
+  "stars": 23199
+ },
+ "openscad/openscad": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "openscad/openscad",
+  "pushed": "2026-11-27",
+  "stars": 10755
+ },
+ "opensearch-project/OpenSearch": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "opensearch-project/OpenSearch",
+  "pushed": "2026-11-28",
+  "stars": 14084
+ },
+ "opentofu/opentofu": {
+  "archived": false,
+  "license": "MPL-2.0",
+  "name": "opentofu/opentofu",
+  "pushed": "2026-11-27",
+  "stars": 31023
+ },
+ "opentoonz/opentoonz": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "opentoonz/opentoonz",
+  "pushed": "2026-11-26",
+  "stars": 8396
+ },
+ "openwrt/openwrt": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "openwrt/openwrt",
+  "pushed": "2026-11-27",
+  "stars": 29383
+ },
+ "openziti/zrok": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "openziti/zrok",
+  "pushed": "2026-11-19",
+  "stars": 4836
+ },
+ "opf/openproject": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "opf/openproject",
+  "pushed": "2026-11-28",
+  "stars": 17801
+ },
+ "opnsense/core": {
+  "archived": false,
+  "license": "BSD-2-Clause",
+  "name": "opnsense/core",
+  "pushed": "2026-11-27",
+  "stars": 4828
+ },
+ "orangehrm/orangehrm": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "orangehrm/orangehrm",
+  "pushed": "2026-11-20",
+  "stars": 1163
+ },
+ "organicmaps/organicmaps": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "organicmaps/organicmaps",
+  "pushed": "2026-11-27",
+  "stars": 16167
+ },
+ "osTicket/osTicket": {
+  "archived": false,
+  "license": "GPL-2.0",
+  "name": "osTicket/osTicket",
+  "pushed": "2026-06-17",
+  "stars": 4016
+ },
+ "osmandapp/OsmAnd": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "osmandapp/OsmAnd",
+  "pushed": "2026-11-27",
+  "stars": 6167
+ },
+ "outline/outline": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "outline/outline",
+  "pushed": "2026-11-27",
+  "stars": 41402
+ },
+ "overleaf/overleaf": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "overleaf/overleaf",
+  "pushed": "2026-09-17",
+  "stars": 18373
+ },
+ "owncast/owncast": {
+  "archived": false,
+  "license": "MIT",
+  "name": "owncast/owncast",
+  "pushed": "2026-11-28",
+  "stars": 11706
+ },
+ "padloc/padloc": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "padloc/padloc",
+  "pushed": "2026-11-27",
+  "stars": 2945
+ },
+ "paperless-ngx/paperless-ngx": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "paperless-ngx/paperless-ngx",
+  "pushed": "2026-11-28",
+  "stars": 48718
+ },
+ "parse-community/parse-server": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "parse-community/parse-server",
+  "pushed": "2026-11-27",
+  "stars": 21401
+ },
+ "pavlobu/deskreen": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "pavlobu/deskreen",
+  "pushed": "2026-07-08",
+  "stars": 21827
+ },
+ "payloadcms/payload": {
+  "archived": false,
+  "license": "MIT",
+  "name": "payloadcms/payload",
+  "pushed": "2026-11-27",
+  "stars": 46036
+ },
+ "pdfarranger/pdfarranger": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "pdfarranger/pdfarranger",
+  "pushed": "2026-11-13",
+  "stars": 6086
+ },
+ "peazip/PeaZip": {
+  "archived": false,
+  "license": "LGPL-3.0",
+  "name": "peazip/PeaZip",
+  "pushed": "2026-11-21",
+  "stars": 8205
+ },
+ "pencil2d/pencil": {
+  "archived": false,
+  "license": "GPL-2.0",
+  "name": "pencil2d/pencil",
+  "pushed": "2026-11-23",
+  "stars": 1934
+ },
+ "penpot/penpot": {
+  "archived": false,
+  "license": "MPL-2.0",
+  "name": "penpot/penpot",
+  "pushed": "2026-11-27",
+  "stars": 62833
+ },
+ "photoprism/photoprism": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "photoprism/photoprism",
+  "pushed": "2026-11-27",
+  "stars": 40484
+ },
+ "pi-hole/pi-hole": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "pi-hole/pi-hole",
+  "pushed": "2026-11-25",
+  "stars": 62258
+ },
+ "pixelfed/pixelfed": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "pixelfed/pixelfed",
+  "pushed": "2026-11-27",
+  "stars": 7155
+ },
+ "plankanban/planka": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "plankanban/planka",
+  "pushed": "2026-11-24",
+  "stars": 12717
+ },
+ "plausible/analytics": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "plausible/analytics",
+  "pushed": "2026-11-27",
+  "stars": 29953
+ },
+ "podman-desktop/podman-desktop": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "podman-desktop/podman-desktop",
+  "pushed": "2026-11-27",
+  "stars": 8218
+ },
+ "portainer/portainer": {
+  "archived": false,
+  "license": "Zlib",
+  "name": "portainer/portainer",
+  "pushed": "2026-11-27",
+  "stars": 38922
+ },
+ "posit-dev/positron": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "posit-dev/positron",
+  "pushed": "2026-11-27",
+  "stars": 4361
+ },
+ "postalserver/postal": {
+  "archived": false,
+  "license": "MIT",
+  "name": "postalserver/postal",
+  "pushed": "2026-11-20",
+  "stars": 16987
+ },
+ "postgres/postgres": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "postgres/postgres",
+  "pushed": "2026-11-27",
+  "stars": 22971
+ },
+ "pretix/pretix": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "pretix/pretix",
+  "pushed": "2026-11-27",
+  "stars": 2582
+ },
+ "prometheus/prometheus": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "prometheus/prometheus",
+  "pushed": "2026-11-27",
+  "stars": 67906
+ },
+ "proxmox/pve-manager": {
+  "archived": false,
+  "license": null,
+  "name": "proxmox/pve-manager",
+  "pushed": "2026-11-26",
+  "stars": 111
+ },
+ "prusa3d/PrusaSlicer": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "prusa3d/PrusaSlicer",
+  "pushed": "2026-11-24",
+  "stars": 9526
+ },
+ "psi-4ward/psitransfer": {
+  "archived": false,
+  "license": "BSD-2-Clause",
+  "name": "psi-4ward/psitransfer",
+  "pushed": "2026-11-10",
+  "stars": 1985
+ },
+ "pulumi/pulumi": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "pulumi/pulumi",
+  "pushed": "2026-11-28",
+  "stars": 25950
+ },
+ "pytorch/pytorch": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "pytorch/pytorch",
+  "pushed": "2026-11-28",
+  "stars": 105707
+ },
+ "qbittorrent/qBittorrent": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "qbittorrent/qBittorrent",
+  "pushed": "2026-11-24",
+  "stars": 41999
+ },
+ "qdrant/qdrant": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "qdrant/qdrant",
+  "pushed": "2026-11-27",
+  "stars": 35745
+ },
+ "qemu/qemu": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "qemu/qemu",
+  "pushed": "2026-11-26",
+  "stars": 14097
+ },
+ "qgis/QGIS": {
+  "archived": false,
+  "license": "GPL-2.0",
+  "name": "qgis/QGIS",
+  "pushed": "2026-11-27",
+  "stars": 14901
+ },
+ "qishibo/AnotherRedisDesktopManager": {
+  "archived": false,
+  "license": "MIT",
+  "name": "qishibo/AnotherRedisDesktopManager",
+  "pushed": "2026-11-28",
+  "stars": 34862
+ },
+ "quickemu-project/quickemu": {
+  "archived": false,
+  "license": "MIT",
+  "name": "quickemu-project/quickemu",
+  "pushed": "2026-11-27",
+  "stars": 16812
+ },
+ "ra3xdh/qucs_s": {
+  "archived": false,
+  "license": "GPL-2.0",
+  "name": "ra3xdh/qucs_s",
+  "pushed": "2026-11-27",
+  "stars": 1475
+ },
+ "rancher-sandbox/rancher-desktop": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "rancher-sandbox/rancher-desktop",
+  "pushed": "2026-11-27",
+  "stars": 7427
+ },
+ "rclone/rclone": {
+  "archived": false,
+  "license": "MIT",
+  "name": "rclone/rclone",
+  "pushed": "2026-11-27",
+  "stars": 61331
+ },
+ "remotion-dev/remotion": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "remotion-dev/remotion",
+  "pushed": "2026-11-27",
+  "stars": 76180
+ },
+ "renovatebot/renovate": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "renovatebot/renovate",
+  "pushed": "2026-11-27",
+  "stars": 23313
+ },
+ "requarks/wiki": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "requarks/wiki",
+  "pushed": "2026-11-23",
+  "stars": 29402
+ },
+ "restic/restic": {
+  "archived": false,
+  "license": "BSD-2-Clause",
+  "name": "restic/restic",
+  "pushed": "2026-11-27",
+  "stars": 37515
+ },
+ "roundcube/roundcubemail": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "roundcube/roundcubemail",
+  "pushed": "2026-11-26",
+  "stars": 7302
+ },
+ "rustdesk/rustdesk": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "rustdesk/rustdesk",
+  "pushed": "2026-11-27",
+  "stars": 131834
+ },
+ "rustfs/rustfs": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "rustfs/rustfs",
+  "pushed": "2026-11-28",
+  "stars": 36589
+ },
+ "rxhanson/Rectangle": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "rxhanson/Rectangle",
+  "pushed": "2026-11-20",
+  "stars": 30358
+ },
+ "safing/portmaster": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "safing/portmaster",
+  "pushed": "2026-11-27",
+  "stars": 14163
+ },
+ "sagemath/sage": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "sagemath/sage",
+  "pushed": "2026-11-25",
+  "stars": 2656
+ },
+ "saleor/saleor": {
+  "archived": false,
+  "license": "BSD-3-Clause",
+  "name": "saleor/saleor",
+  "pushed": "2026-11-27",
+  "stars": 23614
+ },
+ "scalar/scalar": {
+  "archived": false,
+  "license": "MIT",
+  "name": "scalar/scalar",
+  "pushed": "2026-11-28",
+  "stars": 16469
+ },
+ "schlagmichdoch/PairDrop": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "schlagmichdoch/PairDrop",
+  "pushed": "2026-11-26",
+  "stars": 11913
+ },
+ "scribusproject/scribus": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "scribusproject/scribus",
+  "pushed": "2026-11-26",
+  "stars": 658
+ },
+ "searxng/searxng": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "searxng/searxng",
+  "pushed": "2026-11-27",
+  "stars": 39955
+ },
+ "seaweedfs/seaweedfs": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "seaweedfs/seaweedfs",
+  "pushed": "2026-11-28",
+  "stars": 36297
+ },
+ "semaphoreui/semaphore": {
+  "archived": false,
+  "license": "MIT",
+  "name": "semaphoreui/semaphore",
+  "pushed": "2026-11-27",
+  "stars": 14469
+ },
+ "semgrep/semgrep": {
+  "archived": false,
+  "license": "LGPL-2.1",
+  "name": "semgrep/semgrep",
+  "pushed": "2026-11-27",
+  "stars": 18021
+ },
+ "session-foundation/session-android": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "session-foundation/session-android",
+  "pushed": "2026-11-25",
+  "stars": 968
+ },
+ "sethcottle/littlelink": {
+  "archived": false,
+  "license": "MIT",
+  "name": "sethcottle/littlelink",
+  "pushed": "2026-07-29",
+  "stars": 3142
+ },
+ "shlinkio/shlink": {
+  "archived": false,
+  "license": "MIT",
+  "name": "shlinkio/shlink",
+  "pushed": "2026-11-22",
+  "stars": 5450
+ },
+ "signalapp/Signal-Android": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "signalapp/Signal-Android",
+  "pushed": "2026-11-23",
+  "stars": 29707
+ },
+ "simplex-chat/simplex-chat": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "simplex-chat/simplex-chat",
+  "pushed": "2026-11-27",
+  "stars": 19786
+ },
+ "siyuan-note/siyuan": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "siyuan-note/siyuan",
+  "pushed": "2026-11-28",
+  "stars": 47437
+ },
+ "slackhq/nebula": {
+  "archived": false,
+  "license": "MIT",
+  "name": "slackhq/nebula",
+  "pushed": "2026-11-24",
+  "stars": 18580
+ },
+ "slidevjs/slidev": {
+  "archived": false,
+  "license": "MIT",
+  "name": "slidevjs/slidev",
+  "pushed": "2026-11-27",
+  "stars": 49661
+ },
+ "solidtime-io/solidtime": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "solidtime-io/solidtime",
+  "pushed": "2026-11-26",
+  "stars": 9152
+ },
+ "solvespace/solvespace": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "solvespace/solvespace",
+  "pushed": "2026-11-23",
+  "stars": 4275
+ },
+ "spliit-app/spliit": {
+  "archived": false,
+  "license": "MIT",
+  "name": "spliit-app/spliit",
+  "pushed": "2026-11-26",
+  "stars": 3093
+ },
+ "squidfunk/mkdocs-material": {
+  "archived": false,
+  "license": "MIT",
+  "name": "squidfunk/mkdocs-material",
+  "pushed": "2026-11-19",
+  "stars": 27653
+ },
+ "stalwartlabs/stalwart": {
+  "archived": false,
+  "license": null,
+  "name": "stalwartlabs/stalwart",
+  "pushed": "2026-11-25",
+  "stars": 16472
+ },
+ "standardnotes/app": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "standardnotes/app",
+  "pushed": "2026-11-27",
+  "stars": 6738
+ },
+ "stevenshiau/clonezilla": {
+  "archived": false,
+  "license": "GPL-2.0",
+  "name": "stevenshiau/clonezilla",
+  "pushed": "2026-11-26",
+  "stars": 1038
+ },
+ "stoatchat/stoatchat": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "stoatchat/stoatchat",
+  "pushed": "2026-11-27",
+  "stars": 3486
+ },
+ "strapi/strapi": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "strapi/strapi",
+  "pushed": "2026-11-27",
+  "stars": 73570
+ },
+ "strawberrymusicplayer/strawberry": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "strawberrymusicplayer/strawberry",
+  "pushed": "2026-11-22",
+  "stars": 4105
+ },
+ "stride3d/stride": {
+  "archived": false,
+  "license": "MIT",
+  "name": "stride3d/stride",
+  "pushed": "2026-11-27",
+  "stars": 7973
+ },
+ "sumatrapdfreader/sumatrapdf": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "sumatrapdfreader/sumatrapdf",
+  "pushed": "2026-11-28",
+  "stars": 18077
+ },
+ "supabase/supabase": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "supabase/supabase",
+  "pushed": "2026-11-27",
+  "stars": 115491
+ },
+ "super-productivity/super-productivity": {
+  "archived": false,
+  "license": "MIT",
+  "name": "super-productivity/super-productivity",
+  "pushed": "2026-11-27",
+  "stars": 24141
+ },
+ "supertokens/supertokens-core": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "supertokens/supertokens-core",
+  "pushed": "2026-11-27",
+  "stars": 15344
+ },
+ "surge-synthesizer/surge": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "surge-synthesizer/surge",
+  "pushed": "2026-11-27",
+  "stars": 4175
+ },
+ "syncthing/syncthing": {
+  "archived": false,
+  "license": "MPL-2.0",
+  "name": "syncthing/syncthing",
+  "pushed": "2026-11-26",
+  "stars": 90929
+ },
+ "synfig/synfig": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "synfig/synfig",
+  "pushed": "2026-11-22",
+  "stars": 2482
+ },
+ "sysadminsmedia/homebox": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "sysadminsmedia/homebox",
+  "pushed": "2026-11-21",
+  "stars": 7991
+ },
+ "taigaio/taiga-back": {
+  "archived": false,
+  "license": "MPL-2.0",
+  "name": "taigaio/taiga-back",
+  "pushed": "2026-11-26",
+  "stars": 858
+ },
+ "tasks/tasks": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "tasks/tasks",
+  "pushed": "2026-11-27",
+  "stars": 5813
+ },
+ "teableio/teable": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "teableio/teable",
+  "pushed": "2026-11-27",
+  "stars": 22029
+ },
+ "tesseract-ocr/tesseract": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "tesseract-ocr/tesseract",
+  "pushed": "2026-11-26",
+  "stars": 77695
+ },
+ "the-djmaze/snappymail": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "the-djmaze/snappymail",
+  "pushed": "2026-11-27",
+  "stars": 1771
+ },
+ "theonedev/onedev": {
+  "archived": false,
+  "license": "MIT",
+  "name": "theonedev/onedev",
+  "pushed": "2026-11-27",
+  "stars": 15384
+ },
+ "thunderbird/thunderbird-android": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "thunderbird/thunderbird-android",
+  "pushed": "2026-11-27",
+  "stars": 14307
+ },
+ "timvisee/send": {
+  "archived": false,
+  "license": "MPL-2.0",
+  "name": "timvisee/send",
+  "pushed": "2026-11-02",
+  "stars": 5959
+ },
+ "toeverything/AFFiNE": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "toeverything/AFFiNE",
+  "pushed": "2026-11-28",
+  "stars": 79451
+ },
+ "tolgee/tolgee-platform": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "tolgee/tolgee-platform",
+  "pushed": "2026-11-27",
+  "stars": 4166
+ },
+ "traefik/traefik": {
+  "archived": false,
+  "license": "MIT",
+  "name": "traefik/traefik",
+  "pushed": "2026-11-27",
+  "stars": 65762
+ },
+ "truenas/middleware": {
+  "archived": false,
+  "license": "LGPL-3.0",
+  "name": "truenas/middleware",
+  "pushed": "2026-11-26",
+  "stars": 2621
+ },
+ "twentyhq/twenty": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "twentyhq/twenty",
+  "pushed": "2026-11-27",
+  "stars": 61569
+ },
+ "twofas/2fas-android": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "twofas/2fas-android",
+  "pushed": "2026-10-31",
+  "stars": 1585
+ },
+ "typesense/typesense": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "typesense/typesense",
+  "pushed": "2026-11-27",
+  "stars": 27182
+ },
+ "typst/typst": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "typst/typst",
+  "pushed": "2026-11-27",
+  "stars": 57480
+ },
+ "umami-software/umami": {
+  "archived": false,
+  "license": "MIT",
+  "name": "umami-software/umami",
+  "pushed": "2026-11-27",
+  "stars": 40441
+ },
+ "umputun/remark42": {
+  "archived": false,
+  "license": "MIT",
+  "name": "umputun/remark42",
+  "pushed": "2026-11-28",
+  "stars": 5654
+ },
+ "undergroundwires/privacy.sexy": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "undergroundwires/privacy.sexy",
+  "pushed": "2026-02-13",
+  "stars": 6192
+ },
+ "ungoogled-software/ungoogled-chromium": {
+  "archived": false,
+  "license": "BSD-3-Clause",
+  "name": "ungoogled-software/ungoogled-chromium",
+  "pushed": "2026-11-25",
+  "stars": 28376
+ },
+ "upptime/upptime": {
+  "archived": false,
+  "license": "MIT",
+  "name": "upptime/upptime",
+  "pushed": "2026-11-27",
+  "stars": 17215
+ },
+ "upscayl/upscayl": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "upscayl/upscayl",
+  "pushed": "2026-11-26",
+  "stars": 53344
+ },
+ "uroni/urbackup_backend": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "uroni/urbackup_backend",
+  "pushed": "2026-11-16",
+  "stars": 956
+ },
+ "usebruno/bruno": {
+  "archived": false,
+  "license": "MIT",
+  "name": "usebruno/bruno",
+  "pushed": "2026-11-27",
+  "stars": 48620
+ },
+ "usememos/memos": {
+  "archived": false,
+  "license": "MIT",
+  "name": "usememos/memos",
+  "pushed": "2026-11-27",
+  "stars": 64747
+ },
+ "valkey-io/valkey": {
+  "archived": false,
+  "license": "BSD-3-Clause",
+  "name": "valkey-io/valkey",
+  "pushed": "2026-11-27",
+  "stars": 27908
+ },
+ "ventoy/Ventoy": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "ventoy/Ventoy",
+  "pushed": "2026-11-24",
+  "stars": 81165
+ },
+ "veracrypt/VeraCrypt": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "veracrypt/VeraCrypt",
+  "pushed": "2026-11-18",
+  "stars": 12224
+ },
+ "verdaccio/verdaccio": {
+  "archived": false,
+  "license": "MIT",
+  "name": "verdaccio/verdaccio",
+  "pushed": "2026-11-27",
+  "stars": 18020
+ },
+ "viliusle/miniPaint": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "viliusle/miniPaint",
+  "pushed": "2026-11-09",
+  "stars": 3507
+ },
+ "vllm-project/vllm": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "vllm-project/vllm",
+  "pushed": "2026-11-28",
+  "stars": 97715
+ },
+ "wallabag/wallabag": {
+  "archived": false,
+  "license": "MIT",
+  "name": "wallabag/wallabag",
+  "pushed": "2026-11-27",
+  "stars": 13070
+ },
+ "wazuh/wazuh": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "wazuh/wazuh",
+  "pushed": "2026-11-28",
+  "stars": 17938
+ },
+ "wch/r-source": {
+  "archived": false,
+  "license": "GPL-2.0",
+  "name": "wch/r-source",
+  "pushed": "2026-11-27",
+  "stars": 1264
+ },
+ "webmin/webmin": {
+  "archived": false,
+  "license": "BSD-3-Clause",
+  "name": "webmin/webmin",
+  "pushed": "2026-11-28",
+  "stars": 6149
+ },
+ "webstudio-is/webstudio": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "webstudio-is/webstudio",
+  "pushed": "2026-11-27",
+  "stars": 9199
+ },
+ "wekan/wekan": {
+  "archived": false,
+  "license": "MIT",
+  "name": "wekan/wekan",
+  "pushed": "2026-11-27",
+  "stars": 21178
+ },
+ "wezterm/wezterm": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "wezterm/wezterm",
+  "pushed": "2026-11-27",
+  "stars": 29718
+ },
+ "wg-easy/wg-easy": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "wg-easy/wg-easy",
+  "pushed": "2026-11-27",
+  "stars": 27601
+ },
+ "windmill-labs/windmill": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "windmill-labs/windmill",
+  "pushed": "2026-11-27",
+  "stars": 18750
+ },
+ "withastro/astro": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "withastro/astro",
+  "pushed": "2026-11-27",
+  "stars": 64266
+ },
+ "woocommerce/woocommerce": {
+  "archived": false,
+  "license": "GPL-2.0",
+  "name": "woocommerce/woocommerce",
+  "pushed": "2026-11-28",
+  "stars": 10611
+ },
+ "woodpecker-ci/woodpecker": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "woodpecker-ci/woodpecker",
+  "pushed": "2026-11-27",
+  "stars": 8296
+ },
+ "writefreely/writefreely": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "writefreely/writefreely",
+  "pushed": "2026-11-26",
+  "stars": 5298
+ },
+ "wwmm/easyeffects": {
+  "archived": false,
+  "license": "GPL-3.0",
+  "name": "wwmm/easyeffects",
+  "pushed": "2026-11-25",
+  "stars": 10556
+ },
+ "xcp-ng/xcp": {
+  "archived": false,
+  "license": "GPL-2.0",
+  "name": "xcp-ng/xcp",
+  "pushed": "2026-11-24",
+  "stars": 1636
+ },
+ "xournalpp/xournalpp": {
+  "archived": false,
+  "license": "GPL-2.0",
+  "name": "xournalpp/xournalpp",
+  "pushed": "2026-11-26",
+  "stars": 15740
+ },
+ "yt-dlp/yt-dlp": {
+  "archived": false,
+  "license": "Unlicense",
+  "name": "yt-dlp/yt-dlp",
+  "pushed": "2026-11-24",
+  "stars": 211212
+ },
+ "zammad/zammad": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "zammad/zammad",
+  "pushed": "2026-11-27",
+  "stars": 6156
+ },
+ "zaproxy/zaproxy": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "zaproxy/zaproxy",
+  "pushed": "2026-11-27",
+  "stars": 16299
+ },
+ "zed-industries/zed": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "zed-industries/zed",
+  "pushed": "2026-11-27",
+  "stars": 95856
+ },
+ "zen-browser/desktop": {
+  "archived": false,
+  "license": "MPL-2.0",
+  "name": "zen-browser/desktop",
+  "pushed": "2026-11-27",
+  "stars": 46054
+ },
+ "zitadel/zitadel": {
+  "archived": false,
+  "license": "AGPL-3.0",
+  "name": "zitadel/zitadel",
+  "pushed": "2026-11-27",
+  "stars": 15669
+ },
+ "zotero/zotero": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "zotero/zotero",
+  "pushed": "2026-11-26",
+  "stars": 16062
+ },
+ "zrythm/zrythm": {
+  "archived": false,
+  "license": "Di\u011fer",
+  "name": "zrythm/zrythm",
+  "pushed": "2026-11-27",
+  "stars": 3225
+ },
+ "zulip/zulip": {
+  "archived": false,
+  "license": "Apache-2.0",
+  "name": "zulip/zulip",
+  "pushed": "2026-11-27",
+  "stars": 26317
+ }
+}
