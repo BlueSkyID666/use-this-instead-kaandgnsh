@@ -169,10 +169,10 @@
 | [**Price Per Unit**](https://github.com/brentvollebregt/price-per-unit) | Find the best deal for the same item at different prices. | — | 28 | Apache-2.0 | `Mob` |
 | [**Quits**](https://github.com/SeineEloquenz/quits) | Quits is a privacy-preserving expense splitting application | — | 28 | AGPL-3.0 | `Mob` |
 | [**Encointer Wallet**](https://github.com/encointer/encointer-wallet-flutter) | Interact with the Encointer Blockchain | — | 27 | Apache-2.0 | `Mob` |
+| [**MetroVault**](https://github.com/gorunjinian/MetroVault) | Air-gapped Bitcoin signer for offline cold storage. QR-only, no network. | — | 27 | GPL-3.0 | `Mob` |
 | [**Money Tracker**](https://github.com/xorum-io/open_money_tracker) | Track your money easily and fully free | — | 27 | MIT | `Mob` |
 | [**Watermarking**](https://github.com/free-watermark/mobile-app) | Easy watermarking tool for your sensitive images | — | 27 | MIT | `Mob` |
 | [**Cone**](https://github.com/bradyt/cone) | Data entry tool for the plain text accounting ledger format | — | 26 | — | `Mob` |
-| [**MetroVault**](https://github.com/gorunjinian/MetroVault) | Air-gapped Bitcoin signer for offline cold storage. QR-only, no network. | — | 26 | GPL-3.0 | `Mob` |
 | [**Bold Bitcoin Wallet**](https://github.com/BoldBitcoinWallet/BoldWallet) | Seedless, secure Bitcoin wallet using Threshold Signatures. | — | 24 | Apache-2.0 | `Mob` |
 | [**Goldcoin**](https://github.com/goldcoin/goldcoin) | Discover the Gold Standard of Digital Currency | — | 24 | MIT | `D` |
 | [**My Price Log**](https://github.com/ZornsLemma/my-price-log) | Track and compare prices at local shops, offline | — | 24 | MIT | `Mob` |

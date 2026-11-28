@@ -725,8 +725,8 @@
 | [**luajit**](https://github.com/LuaJIT/LuaJIT) | Just-In-Time Compiler (JIT) for the Lua programming language | — | 5.9k | Other | `CLI` |
 | [**garble**](https://github.com/burrowers/garble) | Obfuscate Go builds | — | 5.8k | BSD-3-Clause | `CLI` |
 | [**tinyxml2**](https://github.com/leethomason/tinyxml2) | Improved tinyxml (in memory efficiency and size) | — | 5.8k | Zlib | `CLI` |
-| [**kcat**](https://github.com/edenhill/kcat) | Generic command-line non-JVM Apache Kafka producer and consumer | — | 5.8k | Other | `CLI` |
 | [**imessage-exporter**](https://github.com/ReagentX/imessage-exporter) | Command-line tool to export and inspect local iMessage database | — | 5.8k | GPL-3.0 | `CLI` |
+| [**kcat**](https://github.com/edenhill/kcat) | Generic command-line non-JVM Apache Kafka producer and consumer | — | 5.8k | Other | `CLI` |
 | [**adr-tools**](https://github.com/npryce/adr-tools) | CLI tool for working with Architecture Decision Records | — | 5.8k | Other | `CLI` |
 | [**karmadactl**](https://github.com/karmada-io/karmada) | CLI for Karmada control plane | — | 5.8k | Apache-2.0 | `CLI` |
 | [**git-absorb**](https://github.com/tummychow/git-absorb) | Automatic git commit --fixup | — | 5.8k | BSD-3-Clause | `CLI` |
