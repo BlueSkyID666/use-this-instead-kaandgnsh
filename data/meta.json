@@ -151,7 +151,7 @@
   "license": "Di\u011fer",
   "name": "Dokploy/dokploy",
   "pushed": "2026-11-27",
-  "stars": 38746
+  "stars": 38747
  },
  "Dolibarr/dolibarr": {
   "archived": false,
@@ -249,7 +249,7 @@
   "license": "Apache-2.0",
   "name": "Genymobile/scrcpy",
   "pushed": "2026-11-26",
-  "stars": 155947
+  "stars": 155948
  },
  "Gnucash/gnucash": {
   "archived": false,
@@ -494,7 +494,7 @@
   "license": "GPL-2.0",
   "name": "LibreSprite/LibreSprite",
   "pushed": "2026-11-21",
-  "stars": 8876
+  "stars": 8877
  },
  "LibreTranslate/LibreTranslate": {
   "archived": false,
@@ -654,7 +654,7 @@
   "archived": false,
   "license": "GPL-3.0",
   "name": "SeaDve/Kooha",
-  "pushed": "2026-11-25",
+  "pushed": "2026-11-28",
   "stars": 3569
  },
  "Security-Onion-Solutions/securityonion": {
@@ -1144,7 +1144,7 @@
   "archived": false,
   "license": "Di\u011fer",
   "name": "chatwoot/chatwoot",
-  "pushed": "2026-11-27",
+  "pushed": "2026-11-28",
   "stars": 40695
  },
  "chidiwilliams/buzz": {
@@ -1473,7 +1473,7 @@
   "archived": false,
   "license": "MIT",
   "name": "flightlessmango/MangoHud",
-  "pushed": "2026-11-27",
+  "pushed": "2026-11-28",
   "stars": 9282
  },
  "fluxcd/flux2": {
@@ -1487,7 +1487,7 @@
   "archived": false,
   "license": "Di\u011fer",
   "name": "formbricks/formbricks",
-  "pushed": "2026-11-27",
+  "pushed": "2026-11-28",
   "stars": 13310
  },
  "fosrl/pangolin": {
@@ -1621,7 +1621,7 @@
   "license": "Di\u011fer",
   "name": "goauthentik/authentik",
   "pushed": "2026-11-28",
-  "stars": 26501
+  "stars": 26502
  },
  "godotengine/godot": {
   "archived": false,
@@ -1712,7 +1712,7 @@
   "license": "Apache-2.0",
   "name": "gtsteffaniak/filebrowser",
   "pushed": "2026-11-28",
-  "stars": 9328
+  "stars": 9329
  },
  "haiwen/seafile": {
   "archived": false,
@@ -2033,7 +2033,7 @@
   "archived": false,
   "license": "Di\u011fer",
   "name": "langgenius/dify",
-  "pushed": "2026-11-27",
+  "pushed": "2026-11-28",
   "stars": 162029
  },
  "languagetool-org/languagetool": {
@@ -2111,13 +2111,13 @@
   "license": "Apache-2.0",
   "name": "localsend/localsend",
   "pushed": "2026-11-24",
-  "stars": 101177
+  "stars": 101178
  },
  "logseq/logseq": {
   "archived": false,
   "license": "AGPL-3.0",
   "name": "logseq/logseq",
-  "pushed": "2026-11-27",
+  "pushed": "2026-11-28",
   "stars": 45729
  },
  "louislam/uptime-kuma": {
@@ -2293,7 +2293,7 @@
   "license": "Di\u011fer",
   "name": "metabase/metabase",
   "pushed": "2026-11-28",
-  "stars": 50630
+  "stars": 50631
  },
  "microsoft/PowerToys": {
   "archived": false,
@@ -2440,7 +2440,7 @@
   "license": "Di\u011fer",
   "name": "netbirdio/netbird",
   "pushed": "2026-11-27",
-  "stars": 31332
+  "stars": 31333
  },
  "netdata/netdata": {
   "archived": false,
@@ -2461,7 +2461,7 @@
   "license": "AGPL-3.0",
   "name": "nextcloud/spreed",
   "pushed": "2026-11-28",
-  "stars": 2235
+  "stars": 2236
  },
  "nocodb/nocodb": {
   "archived": false,
@@ -2552,7 +2552,7 @@
   "license": "MIT",
   "name": "openai/whisper",
   "pushed": "2026-08-31",
-  "stars": 113582
+  "stars": 113583
  },
  "openbao/openbao": {
   "archived": false,
@@ -3336,7 +3336,7 @@
   "license": "Di\u011fer",
   "name": "toeverything/AFFiNE",
   "pushed": "2026-11-28",
-  "stars": 79451
+  "stars": 79452
  },
  "tolgee/tolgee-platform": {
   "archived": false,
