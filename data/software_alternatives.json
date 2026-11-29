@@ -4862,6 +4862,17 @@
      ]
     },
     {
+     "for": "Claude Cowork (desktop project workflows)",
+     "for_tr": "Claude Cowork (masaüstünde proje iş akışları)",
+     "use": "Orkas",
+     "repo": "Orkas-AI/Orkas",
+     "desc": "Coordinate specialist AI agents around local project files and reusable workflows in a desktop workspace.",
+     "desc_tr": "Masaüstü çalışma alanında, yerel proje dosyaları ve yeniden kullanılabilir iş akışlarıyla uzman yapay zekâ ajanlarını koordine et.",
+     "tags": [
+      "desktop"
+     ]
+    },
+    {
      "for": "Perplexity",
      "use": "Vane (formerly Perplexica)",
      "use_tr": "Vane (eski Perplexica)",
